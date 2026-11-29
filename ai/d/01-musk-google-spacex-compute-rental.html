@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>马斯克称谷歌已表示有意租用更多 SpaceX 算力，大块训练集群租金明显上涨 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">行业</div>
+    <h1>马斯克称谷歌已表示有意租用更多 SpaceX 算力，大块训练集群租金明显上涨</h1>
+    <p class="lede">马斯克 11 月 28 日在 X 上说，谷歌已表达向 SpaceX 租用更多算力的意向，但没有公布容量、价格或是否已经签约。他同时表示，面向高带宽训练的大块连续算力租金有时涨得很明显，大约 5000 块 GPU 以下的小规模租用反而在降，平均每卡租金总体在上升。</p>
+    <div class="meta">
+      <span>2026-11-29</span>
+      <span class="dot"></span>
+      <span>行业</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>11 月 28 日下午（上海时间约 14 时 52 分），马斯克在 X 上回复用户 XFreeze 时写道：「不确定谁会租得更多，但谷歌已经表示有意向我们租用更多算力。」几分钟后他又补了一句：面向高带宽训练、成块且规模较大的算力，租金「有时涨得很明显」；大约 5000 块 GPU 以下的小规模租用反而在降价；「总体上看，SpaceX 算力的平均每卡租金在上升。」这两条都是他本人的原话。他没有给出增量的价格、容量、交割时间，也没有说已经签了新合同。</p>
+<p>这条言论出现在一条猜测帖下面。发帖人认为，谷歌向 SpaceX 采购的超智能算力有可能超过 Anthropic。马斯克只确认了「有意向」，并明确说还拿不准最终谁租得更多。CNBC 在美东时间当天上午 5 时 50 分（上海时间约 18 时 50 分）据此报道，并写明马斯克、SpaceX 和谷歌均未立即回应路透社的置评请求。安纳多卢通讯社 11 月 29 日的报道同样只转述了这句原话。因此，眼下能确定的只有马斯克的公开表述，还不能把它写成已经谈妥的新合同。</p>
+<p>关于既有合作，CNBC 在同一篇报道里回顾了今年 6 月已经披露过的安排：SpaceX 在上市前与谷歌签有多年云计算服务协议。按当时公布的条款，谷歌从今年 10 月到 2029 年 6 月每月向 SpaceX 支付 9.20 亿美元，覆盖约 11 万块英伟达 GPU，以及处理器、内存等相关部件。报道还提到，Anthropic 今年 5 月也达成使用 SpaceX 算力的协议；SpaceX 6 月的监管文件称，与 Anthropic 和谷歌的算力协议合计超过 700 亿美元。这些都是旧安排，只说明「再租一些」是在已有合同之上，而不是从零开始。</p>
+<p>CNBC 还写到，SpaceX 正在把算力从现有的孟菲斯枢纽向外扩展，并在本月宣布将在得克萨斯州星舰基地（Starbase）和亚利桑那州科奇斯县的新超级计算设施上投入超过 740 亿美元。这是该公司自己的扩产计划，并不能用来证明谷歌这次「有意再租一些」已经落实。把马斯克的两句话放在一起看，更稳妥的读法是：既有大客户还在询问增量，同时面向训练的大块算力更紧、价格在走高；至于最终成交多少，仍要等合同或正式公告。</p>
+<p>马斯克把大块训练集群和小规模租用拆开来说，这一点值得单独记下，但他没有解释涨降幅度，也没有给出统计口径，不能外推成整个市场的价格指数。在没有新的合同文本或公司公告之前，不宜把意向写成成交，也不宜猜测会挤占谁的配额。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：马斯克原帖、CNBC 和安纳多卢通讯社都只确认「谷歌已表示有意租用更多算力」，三方都没有把这句话写成已经签约。</li>
+<li>背景来自既有披露：每月 9.20 亿美元、约 11 万块 GPU、与 Anthropic 及谷歌合计超过 700 亿美元等数字，来自 CNBC 对今年 6 月已公布协议的回顾，不是本次新宣布的条款。</li>
+<li>待确认：增量的容量、价格、交割时间，以及谷歌、SpaceX 是否会发表正式说明。马斯克、SpaceX 和谷歌当时都未回应路透社置评。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html" target="_blank" rel="noopener">CNBC</a><span class="role">主来源</span></li>
+        <li><a href="https://x.com/elonmusk/status/2126569877221621795" target="_blank" rel="noopener">Elon Musk on X</a><span class="role">官方</span></li>
+        <li><a href="https://x.com/elonmusk/status/2126572259896623544" target="_blank" rel="noopener">Elon Musk on X</a><span class="role">官方</span></li>
+        <li><a href="https://www.aa.com.tr/en/americas/musk-says-google-interested-in-renting-more-computing-power-from-spacex/4141722" target="_blank" rel="noopener">Anadolu Agency</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
