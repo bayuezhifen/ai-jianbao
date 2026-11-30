@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cacti 网络监控软件曝出可远程执行命令的漏洞链，维护方已合入补丁（昨报未收补录） · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>Cacti 网络监控软件曝出可远程执行命令的漏洞链，维护方已合入补丁（昨报未收补录）</h1>
+    <p class="lede">研究人员11月27日公开了名为4HTTP2SHELL的利用链：在访客账户开启时，不必登录，四次请求即可在Cacti服务器上执行命令，并附带了概念验证。维护方11月28日确认补丁已合入1.2.31维护分支，官方安全通告于11月29日发布。昨报未收，本期补上。</p>
+    <div class="meta">
+      <span>2026-11-30</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>开源网络监控软件Cacti的一轮安全问题，在上周末已经公开，昨日报过的两期窗口都没有收入，本期补上。11月27日，BleepingComputer和The Hacker News先后报道，化名ek0ms savi0r的研究人员公开了一条被称作4HTTP2SHELL（也曾叫4HTTP2ROOT）的利用链，并附上概念验证和演示视频。按研究人员的说法，面对默认开放的访客界面，从一次未登录的HTTP会话出发，只需四次请求，就可以用Cacti服务器进程的身份执行命令：不必先登录，也不需要合法的接口密钥。</p>
+<p>这条链的技术路径，两家媒体写得比较一致。访客可以把本应是数字的图表显示设置写成任意字符串，并存进个人配置；Cacti随后在预览图表时，把这个未经验证的值拼进SQL的LIMIT子句，再因为数据库连接允许一次执行多条语句，形成二次注入。攻击者据此改写轮询器（poller）表里的命令，最后触发实时轮询接口，让保存在库里的字符串进入PHP的popen()。watchTowr提醒，演示环境里有时能看到root，但实际权限取决于网站和轮询进程用哪个系统账户，很多部署只是权限较低的Web账户，并不能直接等于拿到整机管理员。</p>
+<p>利用的前提很关键。The Hacker News写明，这条无需登录的路径要求访客账户处于开启状态；而从Cacti 0.8.7起，访客账户默认是关闭的。换句话说，它打的是「打开了访客」的站点，不是所有默认安装都会自动可打。Cacti常被用来盯交换机、防火墙和服务器，库里还可能存着SNMP口令和设备凭据，一旦监控机被进，影响往往不只这一台。截至11月27日的报道，还没有出现已经在真实攻击中使用的公开信息。研究人员称，漏洞在公开前没有按常规渠道先报给项目组，并对多年来漏洞报告被轻描淡写的做法表示不满。</p>
+<p>补丁来得并不慢。11月28日，Cacti开发者Sean Mancini联系BleepingComputer确认：安全修复当天已合入1.2.31维护分支，补丁会禁止访客保存个人资料或图表显示偏好，并加强对图表设置的校验。The Hacker News随后也写到，修复已合入1.2.31维护分支、1.2.x分支和开发分支，正式修复计划放进即将发布的1.2.32；在此之前，运行1.2.31的管理员可以手工打上提交8910e2aa42bf，同时关闭访客、把管理界面限制在可信网络，并检查轮询配置里是否出现异常命令。项目组建议先在测试环境验证，再用于生产。</p>
+<p>11月29日，Cacti在GitHub上又发布了编号GHSA-5x85-g4vc-gq53的安全通告。这篇通告描述的是同一处「个人资料设置写入图表预览LIMIT子句」的注入，但前提写成：已登录且具备默认「普通用户」权限（查看图表、更新个人资料）的人，就可以把自己提成管理员；受影响版本为1.2.31及更早，修复版本为1.2.32。它和公开概念验证里「未登录、靠访客」的路径，打的是同一类缺陷，权限前提并不完全相同。到本稿为止，这条链还没有见到被广泛采用的CVE编号。CISA已知被利用目录在本窗口没有新增条目；此前11月27日列入的GeoServer与Drupal问题，已在前报写过，这里不重复。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：BleepingComputer与The Hacker News均报道11月27日公开的4HTTP2SHELL/4HTTP2ROOT利用链，要点包括访客界面、四次请求、二次SQL注入改写轮询命令并调用popen()；两家也都写到11月28日维护方确认补丁已合入相关分支，正式修复指向1.2.32。</li>
+<li>需区分的前提：公开概念验证强调无需登录、但要求访客账户开启（The Hacker News注明自0.8.7起默认关闭）。11月29日官方通告GHSA-5x85-g4vc-gq53则描述已登录的默认「普通用户」可将自己提权为管理员。两者指向同一类输入校验问题，不可混成同一条利用条件。</li>
+<li>待确认：截至11月27日的报道，未见真实攻击中已被利用的公开证据；也尚未见到广泛采用的CVE编号。实际能得到的系统权限取决于服务进程账户，不能把演示中的root推广到所有部署。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/" target="_blank" rel="noopener">BleepingComputer</a><span class="role">主来源</span></li>
+        <li><a href="https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html" target="_blank" rel="noopener">The Hacker News</a><span class="role">次要</span></li>
+        <li><a href="https://github.com/Cacti/cacti/security/advisories/GHSA-5x85-g4vc-gq53" target="_blank" rel="noopener">Cacti GitHub 安全通告 GHSA-5x85-g4vc-gq53</a><span class="role">官方</span></li>
+        <li><a href="https://github.com/Cacti/cacti/commit/8910e2aa42bf30d313bdce91c562cb377f3442eb" target="_blank" rel="noopener">Cacti 修复提交 8910e2aa42bf</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
