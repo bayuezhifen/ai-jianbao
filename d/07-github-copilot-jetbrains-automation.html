@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Copilot for JetBrains 增加定时自动化（预览），并停更 2025.2 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">开发者工具</div>
+    <h1>GitHub Copilot for JetBrains 增加定时自动化（预览），并停更 2025.2</h1>
+    <p class="lede">GitHub 星期一更新了 JetBrains 平台上的 Copilot：可按计划定时执行自动化任务（预览），智能体也可选用 Microsoft Foundry 和 Azure OpenAI 的模型。插件不再支持 JetBrains 2025.2，需升到 2025.3 或更高版本才能继续收到更新。</p>
+    <div class="meta">
+      <span>2026-12-01</span>
+      <span class="dot"></span>
+      <span>开发者工具</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>11 月 30 日，GitHub 在官方更新说明里发布了 Copilot 在 JetBrains 系列开发工具中的一轮更新。最醒目的是名为「自动化」的预览功能：可以在 Copilot for JetBrains 里创建自动化任务，并按固定周期执行。对习惯在 IDE 里把重复工作交给智能体的人来说，这等于把「现在跑一次」扩展成「到点再跑」。说明没有列出可支持的任务种类、最短间隔，也没有写预览面向哪些套餐，使用前仍要看插件里的实际选项和文档。</p>
+<p>模型方面，这次允许在 Copilot 智能体里配置 Microsoft Foundry 和 Azure OpenAI 的模型，并选择思考力度。自定义智能体会自动使用其首选列表里第一个可用的模型。另外，从 Copilot 应用里打开的会话，可以在 IntelliJ IDEA 中直接接着做，不必重新交代上下文。内置的 JetBrains MCP 服务器集成，在 JetBrains IDE 2026.1 及之后的版本里改为正式提供；打开或导入 Maven 项目时，自动漏洞检查会再次把依赖坐标送到 GitHub Advisory Database。这些都是面向 JetBrains 用户的功能调整，并不涉及 Cursor 或 VS Code 的同步变更。</p>
+<p>使用体验上，更新说明列了一批界面和稳定性修改。行内对话里的 Copilot Fusion 会更清楚地显示模型和令牌信息，模型选择更稳妥，组织默认模型会标出「组织默认」；语音听写的麦克风列表更宽，设备和语言信息也更清楚；设置项改成分组页面。已完成的思考过程和子智能体活动，再次打开时会从开头显示，并记住滚动位置。插件更新提示会带上「查看发行说明」的链接。斜杠命令的建议为命令和技能使用不同图标，搜索改成模糊匹配，「#」选择器也会边输入边过滤。质量修复包括：避免误删已保存的聊天记录、避免在恢复大型会话时卡住、修复经 HTTPS 代理登录失败，以及让后台智能体改过的文件更容易追踪；云沙箱里的回复如果在你离开后才完成，未读标记也会恢复。</p>
+<p>需要单独记住的是停更范围：GitHub Copilot 不再支持 JetBrains IDE 2025.2，要继续收到 Copilot 更新，需要升到 2025.3 或更高版本。这是官方更新说明里写明的兼容性变化，不是对 2025.3 本身的评价。本稿主要依据 GitHub 官方日志；截稿时尚未读到 JetBrains 方面就同一天更新发出的对等说明。若要核对这些能力是否已出现在自己的插件里，仍应以已安装版本的说明和设置页为准。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：GitHub 11 月 30 日官方更新说明写明，JetBrains 版 Copilot 新增可定时执行的自动化任务（预览），智能体可配置 Microsoft Foundry 与 Azure OpenAI 模型，并可在 IntelliJ IDEA 中接续 Copilot 应用里的会话；同时停止支持 JetBrains 2025.2。</li>
+<li>说明：任务种类、周期和预览适用的套餐，官方说明未列出，本文不补写。</li>
+<li>待核对：截稿时未见 JetBrains 官方就同一天更新发出的对等说明，细节以 GitHub 日志和已安装插件为准。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/" target="_blank" rel="noopener">GitHub Changelog</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

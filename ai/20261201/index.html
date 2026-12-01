@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT 行业简报 · 2026-12-01 08:20</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  header { margin-bottom: 1.25rem; }
+  .when {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: .45rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  h1 {
+    font-size: 1.7rem;
+    letter-spacing: -.02em;
+    line-height: 1.25;
+    margin: 0;
+  }
+  .sec {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .75rem;
+    margin: 1.6rem 0 .7rem;
+  }
+  .sec h2 {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    margin: 0;
+    color: var(--muted);
+  }
+  .badge {
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .5rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .badge.warn { background: #ffedd5; color: var(--accent); }
+  .badge.ok { background: #ecfccb; color: var(--ok); }
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1rem 1.05rem 1.05rem;
+    box-shadow: var(--shadow);
+    margin: 0 0 .7rem;
+  }
+  .card h3 {
+    font-size: 1.05rem;
+    line-height: 1.4;
+    margin: 0 0 .4rem;
+  }
+  .card p {
+    margin: 0;
+    color: #3f3a36;
+    font-size: .95rem;
+  }
+  .src {
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+    margin-top: .7rem;
+    font-size: .8rem;
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .src:hover { text-decoration: underline; }
+  .src::after { content: "↗"; font-size: .75em; opacity: .7; }
+  /* Detail pages: card title + .src.detail → d/NN-slug.html (no external arrow) */
+  .src.detail::after { content: "→"; font-size: .75em; opacity: .7; }
+  .card h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .card h3 a:hover { color: var(--accent); }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="when">
+        <span>2026-12-01</span>
+        <span class="dot"></span>
+        <span>周二 08:20</span>
+        <span class="dot"></span>
+        <span>上海</span>
+      </div>
+      <h1>IT 行业简报</h1>
+    </header>
+    <div class="sec"><h2>行业</h2></div>
+    <article class="card">
+      <h3><a href="d/01-nvidia-israel-ai-factories-200k-gpus.html">英伟达与合作伙伴将在以色列部署逾 20 万颗 GPU，分阶段至 2030 年投运</a></h3>
+      <p>英伟达星期一在特拉维夫宣布，与 Crusoe、Highrise AI、Nebius 和 SDS AI 合作，在以色列建设人工智能工厂，分阶段至 2030 年部署逾 20 万颗 Blackwell 与 Rubin GPU，并配套 Grace、Vera 处理器及 Spectrum-X、Quantum-X800 网络。公司称建设已经启动，供当地开展训练和推理。</p>
+      <a class="src detail" href="d/01-nvidia-israel-ai-factories-200k-gpus.html" data-original="https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout">阅读详情</a>
+    </article>
+    <div class="sec"><h2>OpenAI</h2></div>
+    <article class="card">
+      <h3><a href="d/02-openai-people-must-remain-in-control.html">奥特曼与布罗克曼发文：应对超级智能相对人类的能力差距设动态上限</a></h3>
+      <p>奥特曼、布罗克曼与 OpenAI 星期一联合发文，主张对人与超级智能的能力差距设立可随安全把握程度调整的上限，并在跨过每一道能力门槛前证明已有足够防护。文章以困惑度作为可能的衡量尺度之一，并披露公司曾在 9 月暂停最强模型的训练和评测；文中没有提出由政府来执行这些限制。</p>
+      <a class="src detail" href="d/02-openai-people-must-remain-in-control.html" data-original="https://openai.com/index/people-must-remain-in-control-of-the-future/">阅读详情</a>
+    </article>
+    <div class="sec"><h2>Claude / Anthropic</h2></div>
+    <article class="card">
+      <h3><a href="d/03-anthropic-delays-pretraining-to-january.html">阿莫代宣布将下一代模型预训练推迟至明年 1 月，并试行 14 天等待期</a></h3>
+      <p>Anthropic 首席执行官阿莫代星期一发表长文，称已将下一代模型的预训练从 11 月推迟到明年 1 月，至少六周，并说若届时对安全进展不满意还会再延。公司同时试行：前沿模型训练完成后的头 14 天，不把它用于提升后续模型能力的研究。文中还提出五项可供立法参考的原则。</p>
+      <a class="src detail" href="d/03-anthropic-delays-pretraining-to-january.html" data-original="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">阅读详情</a>
+    </article>
+    <div class="sec"><h2>英伟达 / NVIDIA</h2></div>
+    <article class="card">
+      <h3><a href="d/04-nvidia-expands-export-compliance-fleet-intelligence.html">英伟达扩大出口管制合规，境外新兴云须用 Fleet Intelligence 核验芯片位置</a></h3>
+      <p>英伟达星期一宣布扩大出口管制合规：美国以外的新兴云服务商须使用 Fleet Intelligence，以便在美国商务部工业与安全局审计时核验芯片身份和位置。公司同时新设向首席执行官和董事会汇报的首席合规官，以及直接向首席执行官汇报的首席安全官、全球情报与国家安全副总裁。</p>
+      <a class="src detail" href="d/04-nvidia-expands-export-compliance-fleet-intelligence.html" data-original="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>Grok / xAI</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>Cursor 更名为 Grok Build，见本期 Cursor 栏。本窗口检索了马斯克在 X 上的帖子与 x.ai/news，无训练、版本阶梯或发布时点的新主张。</p>
+    </article>
+    <div class="sec"><h2>Cursor</h2></div>
+    <article class="card">
+      <h3><a href="d/05-cursor-is-now-grok-build.html">Cursor 正式更名为 Grok Build，12 月 7 日起在 Slack 等处改用 @Build</a></h3>
+      <p>SpaceXSI 与 Cursor 星期一宣布，将双方的编程产品统一到 Grok Build 品牌下：Cursor 桌面应用改为 Grok Build 桌面版，原有的集成开发环境、智能体会话和第三方模型仍可使用。从 12 月 7 日起，在 Slack、GitHub 等处的 @Cursor 需改成 @Build；命令行和接口自动化可继续按原样调用。</p>
+      <a class="src detail" href="d/05-cursor-is-now-grok-build.html" data-original="https://grok.com/news/cursor-is-now-grok-build">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>CPU / 服务器</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口无新的主条。</p>
+    </article>
+    <div class="sec"><h2>手机与端侧 SoC</h2></div>
+    <article class="card">
+      <h3><a href="d/06-mediatek-seeks-nt45b-loan-for-ai-chips.html">彭博称联发科正洽谈约 450 亿新台币银团贷款，加码数据中心定制芯片</a></h3>
+      <p>彭博援引知情人士报道，联发科正与银行洽谈约 450 亿新台币（约 13.7 亿美元）的银团贷款，用作一般营运资金，以配合其加码数据中心定制人工智能芯片。报道写明谈判仍在进行、细节可能变化；联发科不予置评。</p>
+      <a class="src detail" href="d/06-mediatek-seeks-nt45b-loan-for-ai-chips.html" data-original="https://www.taipeitimes.com/News/biz/archives/2026/12/01/2003868649">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>存储与网络硬件</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口无新的主条。</p>
+    </article>
+    <div class="sec">
+      <h2>群晖 / Synology</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>SA-26:22 PHP 通告见前报；SA-26:20/21 见前报。今日中英文通告列表无再更新。</p>
+    </article>
+    <div class="sec">
+      <h2>操作系统与桌面</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口无新的主条。</p>
+    </article>
+    <div class="sec">
+      <h2>语言 / 运行时 / 框架</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口无新的主条。</p>
+    </article>
+    <div class="sec">
+      <h2>开源治理与许可证</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口无新的主条。</p>
+    </article>
+    <div class="sec"><h2>开发者工具</h2></div>
+    <article class="card">
+      <h3><a href="d/07-github-copilot-jetbrains-automation.html">GitHub Copilot for JetBrains 增加定时自动化（预览），并停更 2025.2</a></h3>
+      <p>GitHub 星期一更新了 JetBrains 平台上的 Copilot：可按计划定时执行自动化任务（预览），智能体也可选用 Microsoft Foundry 和 Azure OpenAI 的模型。插件不再支持 JetBrains 2025.2，需升到 2025.3 或更高版本才能继续收到更新。</p>
+      <a class="src detail" href="d/07-github-copilot-jetbrains-automation.html" data-original="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/">阅读详情</a>
+    </article>
+    <div class="sec"><h2>漏洞与勒索</h2></div>
+    <article class="card">
+      <h3><a href="d/08-cisa-kev-rejetto-hfs-typo3.html">CISA 将 Rejetto HFS 与 TYPO3 CMS 两则漏洞列入已知被利用目录</a></h3>
+      <p>美国网络安全与基础设施安全局 11 月 30 日将两则漏洞列入已知被利用目录：Rejetto HTTP 文件服务器的 CVE-2026-61500，以及 TYPO3 内容管理系统的 CVE-2026-125160。前者可被用来伪造管理员会话并执行代码，修复见于 3.2.1 版；后者在表单上传失败时会泄露存储路径，厂方已于本月中旬发布补丁。</p>
+      <a class="src detail" href="d/08-cisa-kev-rejetto-hfs-typo3.html" data-original="https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>身份与访问</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>1Password 事件见前报。本窗口无新的主条。</p>
+    </article>
+    <div class="sec">
+      <h2>隐私与监管</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>英伟达扩大出口管制合规，见本期「英伟达」栏；阿莫代提出的立法原则，见本期「Claude / Anthropic」栏。</p>
+    </article>
+    <div class="sec">
+      <h2>消费电子</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口无新的主条。</p>
+    </article>
+    <div class="sec">
+      <h2>大厂平台政策</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口无新的主条。</p>
+    </article>
+    <footer>搜打撤 · 每天 08:20 / 14:00 更新 · HTML 在我电脑上</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英伟达扩大出口管制合规，境外新兴云须用 Fleet Intelligence 核验芯片位置 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">英伟达 / NVIDIA</div>
+    <h1>英伟达扩大出口管制合规，境外新兴云须用 Fleet Intelligence 核验芯片位置</h1>
+    <p class="lede">英伟达星期一宣布扩大国家安全和出口管制合规：美国以外的新兴云服务商须使用 Fleet Intelligence，以便在美国商务部工业与安全局审计时核验产品身份和位置。公司同时新设向首席执行官和董事会汇报的合规与安全高层职位。</p>
+    <div class="meta">
+      <span>2026-12-01</span>
+      <span class="dot"></span>
+      <span>英伟达 / NVIDIA</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>11 月 30 日，英伟达发布公告，宣布扩大国家安全和出口管制合规安排，加强对其技术在全球销售、部署和访问方式的监督。黄仁勋在公告中说，保护美国国家安全、巩固美国的技术领先地位，是公司的核心优先事项；英伟达正在扩展合规项目和保障措施，同时与国会和政府合作，保护美国技术，并维持美国竞争和领先的能力。公告还重申，公司支持美国及盟国客户优先、优先获得领先芯片，并对国会与政府划定「哪些芯片可以出口到受关注国家、出口多少」持配合态度。</p>
+<p>在技术措施上，为应对可能的走私和转运，英伟达将要求美国以外的新兴云服务商使用 Fleet Intelligence。这是一套用于在工业与安全局审计时核验产品身份和位置的工具。公告说，该工具 2025 年推出，目前已覆盖现场逾 10 万颗数据中心 GPU，数量还在增加。公司同时表示，将继续在客户现场做装运后核查，确认产品仍在被允许停留的地点；并在全球落实美国商务部新的远程访问规则，支持国会为此制定成文法授权。The Register 随后解释，Fleet Intelligence 本身是库存与遥测服务，也可配合芯片上的证明机制，在运行时采集并送回远程验证，以确认设备未经篡改、仍在授权位置；更进一步的追踪能力主要适用于 Blackwell、Rubin 及更新一代。该报向英伟达询问：这一要求是只针对今后出货，还是也追溯已有部署，以及客户是否需要付费。英伟达没有回答。</p>
+<p>在组织上，英伟达说，董事会已成立国家安全与出口管制监督委员会，并在此基础上新设三个高层职位。新的首席合规官将向首席执行官和董事会汇报，统管包括出口管制和贸易合规在内的全公司合规，人选正在外部考察；首席安全官直接向首席执行官汇报；新的全球情报与国家安全副总裁同样向首席执行官汇报，领导一支国家安全团队，与情报和国安界接触，并对产品、服务和客户做国家安全风险评估。IT之家当晚按公告做了中文转述。《联合早报》援引路透社报道，写到这三个职位都直接向黄仁勋汇报，改变了此前经由委员会汇报的安排，引发了治理层面的讨论；英伟达没有解释为何这样设计。早报还写到，黄仁勋定于 12 月 1 日出席国会听证会。听证会本身如何进行，本稿截稿时不以猜测代替后续报道。</p>
+<p>需要把这条和同一天的另一则英伟达新闻分开。以色列人工智能工厂、逾 20 万颗 GPU 的部署计划，见本期「行业」栏。合规公告针对的是核验位置、远程访问和内部职责，并没有点名某一处海外机房，也没有宣布对特定国家停售。目前可以确定的，是官方把 Fleet Intelligence 定为美国以外新兴云服务商的要求，以及三个新职位的汇报关系；要求是否追溯、费用如何分担、对霍普代等更早产品覆盖到什么程度，仍有待公司补充说明。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：英伟达 11 月 30 日公告要求美国以外新兴云服务商使用 Fleet Intelligence，以便在工业与安全局审计时核验身份和位置；同时新设首席合规官、首席安全官和全球情报与国家安全副总裁。IT之家、《联合早报》和 The Register 均报道了这些要点。</li>
+<li>分工：Fleet Intelligence 的证明机制、以及更进一步追踪主要适用于 Blackwell 与 Rubin 及更新一代，来自 The Register 对既有技术说明的解释，不是当天公告逐字写出的条款。直接向黄仁勋汇报引发治理讨论、以及 12 月 1 日国会听证会，来自《联合早报》对路透社的转述。</li>
+<li>待确认：要求是否追溯已有部署、客户是否付费，英伟达未回答 The Register 的提问。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs" target="_blank" rel="noopener">NVIDIA Newsroom</a><span class="role">官方</span></li>
+        <li><a href="https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464" target="_blank" rel="noopener">The Register</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/034/723.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://www.zaobao.com.sg/news/world/story20261201-10083942" target="_blank" rel="noopener">联合早报</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

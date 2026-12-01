@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>阿莫代宣布将下一代模型预训练推迟至明年 1 月，并试行 14 天等待期 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Claude / Anthropic</div>
+    <h1>阿莫代宣布将下一代模型预训练推迟至明年 1 月，并试行 14 天等待期</h1>
+    <p class="lede">Anthropic 首席执行官阿莫代星期一发表长文，称已将下一代模型的预训练从 11 月推迟到明年 1 月，至少六周，并说若届时对安全进展不满意还会再延。公司同时试行：前沿模型训练完成后的头 14 天，不把它用于提升后续模型能力的研究。</p>
+    <div class="meta">
+      <span>2026-12-01</span>
+      <span class="dot"></span>
+      <span>Claude / Anthropic</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>11 月 30 日，Anthropic 首席执行官达里奥·阿莫代发表长文《我们必须把握前沿推进的节奏（第二篇）》，英文原题是 We Must Pace the Frontier, Part 2，刊于他的个人网站。这是对今秋前文的展开。文中最具体的行动是：公司认定，要训练下一代模型，需要达到比当时更高的对齐和安全标准，因此把下一代模型的预训练从 11 月推迟到明年 1 月，至少六周。他写明，这次推迟不是因为已经发生安全或防护事故，也不是因为有可靠迹象表明这类事故即将发生，而是主动把标准提高；如果到 1 月仍不满意安全和防护方面的进展，还会再延。他同时说明，较小规模的内部研发并未停下，可以补回一部分、但远不是全部的进度。</p>
+<p>在「给递归自我改进设限」这一点上，阿莫代区分了两端：一端是公司多年来已经在做的、用模型去改进芯片运算或过滤数据这类日常工作；另一端是他称为「完全的递归自我改进」——模型在无人介入、也无人真正理解的情况下，自主做出下一代。他认为后一种做法危险且不明智。作为立法设想，他提出可先设 60 到 90 天的等待期，由合格机构视情况再延长，在此期间，能力明显更强的前沿模型不得被用来提升后续前沿模型的能力，安全、对齐和防护测试可作严格限定的例外。Anthropic 自己先做了一个更短的试验：对每一款把能力边界往前推的模型，训练完成后的头 14 天，不把它用于提升后续模型能力的研究；一旦确认可内部使用，仍应尽快用在安全和对齐工作上。他写明，等待期的天数以后还可能调整，并会公布更新。</p>
+<p>文章还提出五项可供立法参考的原则：对训练和内部部署做风险评估并披露严重事故；由政府机构或受其许可的第三方做强制测试和审计，并有权按明确程序阻断商业发布或内部前沿训练；派驻近似员工权限的独立评估人员；为防止完全的递归自我改进设立速度限制；以及从行业层面放慢前沿推进的节奏。与这些原则相对应，他列举了公司已经采取的步骤：曾暂停新前沿模型的普遍发布，以便改进滥用分类器，认为其尚未达到更强模型所需要的标准；也曾推迟一款前沿模型的完整内部部署，在继续测试并加强监测的同时限制使用范围。近几个月，公司已把数十名技术人员从强化学习、预训练和推理等能力团队，长期转到对齐、安全、监测和防护，现在还要再转一百多人，其中包括若干资深的能力团队负责人。文中还说，已在内部系统中发现并修复逾 1.8 万个安全问题，并开始要求最敏感的前沿模型在受限计算集群上做推理和训练，以增加模型权重被窃取的难度。</p>
+<p>CNBC 和 Axios 当天都报道了这篇文章。CNBC 还写到，作为已上市的人工智能实验室，Anthropic 周一收盘上涨近 16%，股价自上市以来首次重新站上 100 美元；这一市场反应与长文本身是两件事，不宜直接写成「因为发文而大涨」。Axios 确认了推迟至 1 月和 14 天等待期，并转述阿莫代的说法：联邦立法应主要作为安全监管的底线而非上限，各州在多数领域仍可制定更严的规则。需要说明的是，这篇长文发在阿莫代个人网站，Anthropic 官网新闻列表在本稿核对时，公司新闻最新一条仍停在 11 月 9 日。OpenAI 同日晚些时候的文章与此形成对照，见本期 OpenAI 栏。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：阿莫代长文写明将下一代预训练从 11 月推迟到 1 月、至少六周，可再延长；试行 14 天等待期；并提出五项立法原则。CNBC、Axios 的报道与这些要点相符，并强调推迟并非回应已发生的事故。</li>
+<li>分工：立法建议中的 60 至 90 天等待期，是对未来规则的设想；公司目前自愿试行的是 14 天。股价收盘涨幅来自 CNBC，不是长文本身的内容。</li>
+<li>说明：长文发布在阿莫代个人网站，Anthropic 官网新闻列表在核对时未见同步条目。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener">Dario Amodei</a><span class="role">官方</span></li>
+        <li><a href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html" target="_blank" rel="noopener">CNBC</a><span class="role">主来源</span></li>
+        <li><a href="https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay" target="_blank" rel="noopener">Axios</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
