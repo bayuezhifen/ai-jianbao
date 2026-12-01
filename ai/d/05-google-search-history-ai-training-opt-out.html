@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>谷歌把搜索记录与生成式人工智能训练分开，用户可保留历史并单独退出训练 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">隐私与监管</div>
+    <h1>谷歌把搜索记录与生成式人工智能训练分开，用户可保留历史并单独退出训练</h1>
+    <p class="lede">谷歌11月30日宣布，将推出一项更细的设置：用户可以继续保存搜索服务历史，同时选择不让今后在搜索、地图和购物等服务中的活动，被用来训练生成式人工智能模型。该设置将在未来数月向全球陆续开放。今晨简报未收录。</p>
+    <div class="meta">
+      <span>2026-11-30</span>
+      <span class="dot"></span>
+      <span>隐私与监管</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>谷歌在11月30日的官方博客中说，正在为「搜索服务历史」增加一项模型训练控制。有了这项设置，用户可以继续打开历史记录，同时选择不让今后在搜索服务中的活动被用来训练生成式人工智能模型。公司点名的服务包括谷歌搜索、地图和购物。新设置将在未来数月向全球陆续推出，用户可到搜索服务历史页面查看和管理。TechCrunch 于当天8:44（美国太平洋时间）报道，The Hacker News 在12月1日也作了介绍。</p>
+<p>这是对今年早先一项做法的调整。此前，若不想让搜索相关历史进入生成式模型的训练，往往只能把历史记录整项关掉，等于在「留下可用的搜索历史」和「退出训练」之间二选一。TechCrunch 写明，旧政策还覆盖地图、购物、航班、酒店、新闻和翻译等服务相关的历史。谷歌此番把「保存历史」和「今后活动是否用于训练」拆开，但官方表述强调的是「今后的活动」，对于已经收集、可能已被用于训练的历史数据，这篇博客没有另作说明。</p>
+<p>谷歌没有解释为何现在改口。TechCrunch 提到，电子前线基金会、美国消费者联合会等组织，曾批评把退出训练和关闭历史绑在一起，加重了用户的负担。报道还写到，消费者保护律师事务所 Migliaccio & Rathod LLP 在8月26日宣布调查谷歌的搜索服务历史做法，关注用户上传的图片、文件、录音和视频等，是否在用户并未清楚理解或明确同意的情况下，被用来训练或改进生成式模型。这是律师事务所自己的调查声明，不等于已经立案或有了结论。</p>
+<p>The Hacker News 还写到，搜索服务历史一旦打开，可能保存的内容并不止文字查询，也包括人工智能模式下的回答、语音和实时搜索的录音与转写、用镜头或试穿功能上传的图片、在地图里查看过的地点，以及航班、酒店预订和新闻阅读记录等。新设置要把这类今后活动从训练里拿出来，并不等于这些内容不再被保存，也不等于过去已经进入模型的数据会被撤回。用户如果既想保留历史以便查用，又不希望今后的活动继续用于训练，需要等到设置出现后再单独关闭训练选项。</p>
+<p>需要提醒的是：设置仍在全球分批推出，现在打开页面，不一定立刻看得到选项；退出的是今后活动用于训练，不是自动删除已有历史。本稿写作时，谷歌没有给出各市场的具体开通时间。今晨8:20简报未收入这条，午报补上。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：谷歌官方博客、TechCrunch 和 The Hacker News 均报道，新设置允许保留搜索服务历史，同时退出今后活动用于生成式模型训练，并将在未来数月向全球推出。</li>
+<li>分工：官方点名的服务是搜索、地图和购物。TechCrunch 补充了旧政策还涉及航班、酒店、新闻和翻译等历史，并报道了倡导组织和律师事务所调查的背景。The Hacker News 对搜索服务历史里可能保存的内容类型作了更细的列举。</li>
+<li>待确认：各市场开通时间、已收集历史是否仍可能被用于既有模型，官方均未说明。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" target="_blank" rel="noopener">Google 官方博客</a><span class="role">官方</span></li>
+        <li><a href="https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/" target="_blank" rel="noopener">TechCrunch</a><span class="role">主来源</span></li>
+        <li><a href="https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html" target="_blank" rel="noopener">The Hacker News</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
