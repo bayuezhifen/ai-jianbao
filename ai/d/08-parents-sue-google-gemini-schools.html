@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美国家长就学校产品接入 Gemini 起诉谷歌，要求限制学生接触 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">隐私与监管</div>
+    <h1>美国家长就学校产品接入 Gemini 起诉谷歌，要求限制学生接触</h1>
+    <p class="lede">多名家长12月1日在得克萨斯州联邦法院起诉谷歌，称其把 Gemini 等人工智能功能推向中小学，并请求法院责令从教育产品中移除，或让学校和家长决定是否使用。这是寻求禁令救济的集体诉讼，法院尚未审理结果。</p>
+    <div class="meta">
+      <span>2026-12-02</span>
+      <span class="dot"></span>
+      <span>隐私与监管</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>彭博社12月1日20:10世界时（合上海时间12月2日04:10）报道，多名家长于当天在得克萨斯州联邦法院起诉谷歌，要求限制该公司向中小学学生推广人工智能工具。时间落在昨午简报之后、今晨08:20之前，属今晨未收、本窗补录。报道称，原告诉称谷歌把 Gemini 推向学龄儿童，尽管他们认为这会损害学习和情绪发展；诉请是责令谷歌从教育产品中去掉该模型，或者让学校和家长来决定学生是否与之互动。</p>
+<p>麦库尔·史密斯律师事务所同日发表声明，称已联合 Tech Justice Law、EdTech Law Center 和 Social Media Victims Law Center，在得克萨斯东区联邦法院（马歇尔）提起诉讼，被告为 Google LLC、DeepMind Technologies Limited 和 Alphabet Inc.。新闻稿把案件写成针对美国学生和家长的集体诉讼，寻求确认判决和禁令救济，要求谷歌关闭其教育产品中的多种人工智能功能。声明称，Chromebook 约占课堂设备的八成，拟议集体涵盖所有当前和未来在美国公立或私立中小学被发放、指派或被要求使用学校 Chromebook 的学生。律所负责人称，谷歌借帮助教育之名，把被他们称为危险的人工智能产品强行推进学校。</p>
+<p>诉状还主张，谷歌自2012年以来持续深耕教育市场，并利用其在该领域的地位，迫使学校使用其人工智能产品；原告列举的伤害范围包括身心、隐私、经济以及更广泛的社会影响。需要强调，这些都是起诉一方的主张。彭博社可见稿件在说明原告诉请后被截断，本窗未能核对谷歌是否已在该报道中作出完整回应，因此不以转述方式为其“代答”。把这场官司写成法院已经认定谷歌违法，或写成所有学校已被迫无法关闭相关功能，目前都没有依据。</p>
+<p>教育场景中的人工智能功能，往往同时涉及默认开关、学校管理员控制和家长知情同意。本案的核心请求是禁令而不是高额赔偿，关注点在于学生能否、以及由谁来决定接触这些功能。后续要看法院是否受理集体资格、谷歌如何答辩，以及学区现有管理选项在事实上能把功能关到什么程度。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：彭博社与麦库尔·史密斯新闻稿均确认12月1日在得克萨斯州联邦法院起诉，对象是谷歌及其关联公司，核心是学校产品中的 Gemini 等人工智能功能，诉请以禁令、限制使用为主。</li>
+<li>表述：彭博社写诉请为移除或让学校与家长控制；律所新闻稿写关闭教育产品中的多种人工智能功能，并给出 Chromebook 市场占比和集体范围。两者方向一致，具体措辞以各自原文为准。</li>
+<li>时间：彭博社署期12月1日20:10世界时，合上海时间12月2日04:10，属今晨窗口未收。</li>
+<li>待确认：谷歌的正式答辩、集体诉讼是否获批，以及学区现有控制选项的实际效果，目前都还没有法院结论。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://news.bloomberglaw.com/litigation/google-sued-by-parents-trying-to-keep-ai-out-of-schools" target="_blank" rel="noopener">Bloomberg Law</a><span class="role">主来源</span></li>
+        <li><a href="https://www.mckoolsmith.com/newsroom-pressreleases-398" target="_blank" rel="noopener">McKool Smith</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

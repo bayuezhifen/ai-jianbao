@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>微软商店出现伪装成验证器和人工智能工具的应用，研究称其会安装后门 · IT 行业简报</title>
+<title>Anthropic 推出面向 Apple Watch 的 Claude 应用 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,36 +171,36 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">漏洞与勒索</div>
-    <h1>微软商店出现伪装成验证器和人工智能工具的应用，研究称其会安装后门</h1>
-    <p class="lede">BleepingComputer 12月1日报道，Palo Alto Networks Unit 42 在微软商店发现四款带木马的应用，伪装成本地双重验证工具或人工智能图像放大软件，在今年9月至11月期间可被下载。研究称这些应用会绕过沙箱并安装持久后门，微软已将其下架。</p>
+    <div class="sec-label">Claude / Anthropic</div>
+    <h1>Anthropic 推出面向 Apple Watch 的 Claude 应用</h1>
+    <p class="lede">Anthropic 为 Apple Watch 上线了原生 Claude 应用，免费到企业各档均可使用。应用以语音对话为主，可在手表上切换模型、语音、语言和语速，也能接着最近的会话继续聊。</p>
     <div class="meta">
       <span>2026-12-02</span>
       <span class="dot"></span>
-      <span>漏洞与勒索</span>
+      <span>Claude / Anthropic</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>BleepingComputer 12月1日根据 Unit 42 的发现报道：今年9月至11月，微软商店上架过四款被植入木马的应用，在研究人员通报并协调下架前，已有数百次下载。主要引流手段是恶意广告和搜索污染，用「验证器」一类关键词把人带到微软商店的安装页面。四款应用分别是：2FA Code Engine、Velora Auth、Vespera Auth，以及人工智能图像放大工具 Ascalora。</p>
-<p>据报道，行动分两波。第一波是 Win32 形态的 2FA Code Engine，安装程序由 FILIP KOZJAK 和 Caphyon SRL 签名，而不是微软。下架之后，出现了第二波以 MSIX 打包、基于 Electron 的 Ascalora、Velora Auth 和 Vespera Auth，其中三款使用了微软签名的安装程序。第二波应用会完成表面上的功能，同时在后台执行恶意代码。恶意逻辑被放在约 182MB 的 <code>resources\app.asar</code> 包里，并申请 <code>runFullTrust</code> 权限，从而离开 Windows AppContainer 沙箱。</p>
-<p>Unit 42 观察到的行为包括：给计算机做指纹识别，借助 Telegram 寻找控制服务器；在第二波验证器里，生成验证码本身就可能触发一次回连。若检测到第三方杀毒软件，恶意代码会暂缓后续动作；在只启用微软 Defender 的系统上，它会弹出管理员权限请求，试图把 C 盘加入排除列表，再用 PowerShell 从 GitHub 或攻击者服务器拉取更多载荷。后门通过计划任务和注册表项维持，伪装成 Boost Note 或 GitHub Desktop。研究人员还看到过一个伪装成 Fileside 的备用植入。</p>
-<p>对用过这三款验证器给账户绑定过一次性密码的人，Unit 42 的建议很明确：把相关账户视为可能已经暴露，更换密码，并在一台可信设备上，用可信的验证器重新绑定。只安装过图像放大工具的人，也应检查是否出现过异常的权限请求、计划任务或陌生启动项，并考虑重装受影响系统后再处理账户。</p>
-<p>Unit 42 的技术记录日期是11月29日，更完整的大众媒体报道出现在12月1日下午，昨晨和昨午简报都没有收录。微软商店会审核应用，但这次说明，带有完整信任权限的桌面应用仍可能把恶意逻辑夹在大体积前端包里。本稿依据的是 BleepingComputer 对 Unit 42 发现的转述；若官方随后发布自己的说明，应以官方文本为准。</p></div>
+      <div class="body"><p>Anthropic 已经为 Apple Watch 推出 Claude 应用。官方帮助文档写明，该功能适用于免费、Pro、Max、Ultra 以及团队和企业各档。9to5Mac 12月1日上午11:22太平洋时间（合上海时间12月2日03:22）报道，这是 Claude 的 iPhone 应用首次附带 watchOS 支持，用户需要先在 iPhone 上更新 Claude，才能在手表上使用。该时间落在昨午简报之后、今晨08:20之前，属今晨未收、本窗补录。</p>
+<p>按照官方说明，应用打开后进入语音对话，手表屏幕会显示正在聆听、思考还是在回答。用户可以静音、调节音量、结束会话，或在设置里改语音、语言、语速和模型。也可以从最近会话列表里点开一条，带着上下文继续聊。若通话或音乐打断后会话没有自动恢复，可点“继续”。手表在无线网络或蜂窝网络下，不必始终挨着 iPhone 也能使用；大约每14天需要 iPhone 在附近重新完成一次登录。</p>
+<p>当 Claude 需要调用工具时，手表会弹出卡片，用户可选择“允许一次”“始终允许”或“拒绝”。定位、日历和提醒事项只提供“允许一次”或“拒绝”。定位、日历和提醒是否可用，取决于 iPhone 上 Claude 的连接器设置；团队和企业档没有定位功能，日历也须在手机端选中全部日历后，手表才能读取。Claude 不能在手表上新建或修改日历事件和提醒。官方还提供表盘组件，方便从表盘直接唤起语音模式。首次把手表登录到 Claude 时，用户会收到一封提示邮件，发件说明里的地点可能显示为“未知位置”，官方称这是预期现象。</p>
+<p>从使用上看，这更像把已经在 iPhone 上的语音对话和权限体系延伸到手腕，而不是单独做了一套新的手表大模型。登录、连接器和“始终允许”的选择会跟手机端打通：在手表上对某个已连接工具选择“始终允许”，会作用于你使用 Claude 的其他地方。若只想停用手表、不退出手机上的 Claude，官方建议在 iPhone 的手表应用里移除 Claude。这些细节决定了它适合短暂提问和续聊，并不替代电脑或手机上的长文操作。</p>
+<p>9to5Mac 把这次发布写成 Anthropic 在手表应用上比 OpenAI 更早一步，并提到 Meta 此前已把 Muse 助理带到 Apple Watch。这是产品形态上的跟进报道，并不改变官方文档里关于功能和权限的具体说明。本窗口未检索到 Anthropic 另行发表长篇产品稿，功能细节以帮助中心为准。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
       <ul>
-<li>一致：BleepingComputer 详细转述了 Unit 42 发现的四款应用名称、两波行动、runFullTrust 绕过沙箱、Telegram 寻控以及建议轮换验证器绑定。</li>
-<li>时间：研究人员记录署期11月29日，BleepingComputer 的公开报道在12月1日，落入本窗口；昨午简报未收。</li>
-<li>未独立复核：我们没有复现这些样本，技术细节以研究报告的新闻转述为准。</li>
-<li>待确认：完整下载量和是否仍有未下架的关联应用，以及微软是否会就此调整商店审核规则。</li>
+<li>一致：官方帮助中心与 9to5Mac 均确认存在原生 Apple Watch 应用，以语音为主，可切换模型及相关设置，并可续聊最近会话。</li>
+<li>来源分工：权限、登录周期、连接器限制和表盘组件，以 Anthropic 帮助文档为准；发布时间与“需先更新 iPhone 应用”的安装路径，以 9to5Mac 为准。</li>
+<li>时间：9to5Mac 标注12月1日11:22太平洋时间，合上海时间12月2日03:22，属今晨窗口未收条目。</li>
+<li>待确认：Anthropic 未另发独立新闻稿；各档在手表上的模型选择范围，帮助文档未逐一列举。</li>
 </ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/" target="_blank" rel="noopener">BleepingComputer</a><span class="role">主来源</span></li>
-        <li><a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-29-Trojanized-applications-in-app-store.txt" target="_blank" rel="noopener">Unit 42 timely threat intel（GitHub）</a><span class="role">官方</span></li>
+        <li><a href="https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch" target="_blank" rel="noopener">Claude Help Center</a><span class="role">官方</span></li>
+        <li><a href="https://www.9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/" target="_blank" rel="noopener">9to5Mac</a><span class="role">次要</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>

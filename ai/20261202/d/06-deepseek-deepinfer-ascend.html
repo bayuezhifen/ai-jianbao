@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeepSeek 开源昇腾平台生产级推理代码 DeepInfer · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">语言 / 运行时 / 框架</div>
+    <h1>DeepSeek 开源昇腾平台生产级推理代码 DeepInfer</h1>
+    <p class="lede">DeepSeek 12月1日晚开源自研推理框架 DeepInfer 在华为昇腾上的生产级代码，并称相关路径已承接 V4.1 Flash 的大规模线上流量。公开仓库目前以离线推理为主，在线调度等组件并未一并放出。</p>
+    <div class="meta">
+      <span>2026-12-02</span>
+      <span class="dot"></span>
+      <span>语言 / 运行时 / 框架</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>财新12月2日07:08报道，DeepSeek 于12月1日晚开源自研推理框架 DeepInfer 在华为昇腾平台上的生产级推理代码。这一时间靠近今晨简报截稿，属今晨未收、本窗补录。财新转述 DeepSeek 的说法称，此次开源针对核心算子、通信与内存管理、推理流程和任务调度做了系统优化，相关平台已在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，并称推理时延和经济性进入全球第一梯队。开源之后，国内厂商可以在自有昇腾卡上用这套代码部署同等质量的 DeepSeek 模型。财新还提到，按接口闲时价格测算，单卡每小时收入约118元。</p>
+<p>新浪财经、每日经济新闻等12月1日亦报道了同一宣布，并指向官方代码仓库 github.com/deepseek-ai/DeepInfer。仓库简介将其定位为面向 DeepSeek 模型的高性能、大规模推理框架。对打算自行部署的人来说，更关键的是公开代码实际覆盖了哪些环节。七牛云等技术整理文章写到，昇腾环境需要 aarch64 主机和 CANN 9.3 等条件，构建时设置 <code>DEEPINFER_ACCELERATOR=ascend</code> 后运行构建脚本，再执行离线推理示例；同时明确指出，公开版本尚未包含 KV 缓存、Prefill 与 Decode 分离，以及副本负载均衡等在线服务常见组件，因此不能直接当作一套完整的线上推理系统来用。</p>
+<p>把两边合在一起看，更稳妥的理解是：DeepSeek 声称自己内部的昇腾推理路径已经在生产中跑大规模流量，并把其中生产级代码开源出来，供其他厂商对照和部署；但开源包与完整在线服务之间仍有缺口，需要使用方自己补齐缓存、调度和灰度等能力。在美国持续收紧先进人工智能芯片对华出口的背景下，这件事的意义主要在于，国产算力栈上开始出现可核验的生产级推理实现，而不只是演示或评测数字。</p>
+<p>目前 DeepSeek 没有同步发布一份详尽的官方中文新闻稿供对照，财新等报道中的“第一梯队”和单卡收入，均来自公司或记者按接口闲时价格所做的测算，不宜当成独立第三方评测。开源许可证、性能复现数据和完整在线组件是否后续补齐，仍需看仓库和后续说明。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：财新、新浪财经、每日经济新闻均报道12月1日开源 DeepInfer 昇腾生产级推理代码，并指向 deepseek-ai/DeepInfer 仓库；均转述其已用于 V4.1 Flash 生产流量的说法。</li>
+<li>差别：财新突出时延、经济性和按闲时价格测算的单卡收入；技术整理文章则强调公开代码目前是离线推理路径，KV 缓存、Prefill/Decode 分离和负载均衡并未包含。</li>
+<li>时间：宣布在12月1日晚间，财新稿件时间为12月2日07:08，属今晨窗口未收。</li>
+<li>待确认：第三方能否复现其生产性能，开源许可证与在线组件补齐计划，官方尚未给出完整说明。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.caixin.com/2026-12-02/102510689.html" target="_blank" rel="noopener">财新</a><span class="role">主来源</span></li>
+        <li><a href="https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxcw7326129.shtml" target="_blank" rel="noopener">新浪财经</a><span class="role">次要</span></li>
+        <li><a href="https://github.com/deepseek-ai/DeepInfer/" target="_blank" rel="noopener">GitHub / deepseek-ai/DeepInfer</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
