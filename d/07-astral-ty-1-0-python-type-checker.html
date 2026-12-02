@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astral 发布 ty 1.0，建议把这款用 Rust 编写的 Python 类型检查器用于生产环境 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">语言 / 运行时 / 框架</div>
+    <h1>Astral 发布 ty 1.0，建议把这款用 Rust 编写的 Python 类型检查器用于生产环境</h1>
+    <p class="lede">以 uv 和 Ruff 为人所知的 Astral，12月1日宣布 Python 类型检查器兼语言服务器 ty 进入 1.0，并表示可以向所有用户推荐用于生产环境。GitHub 上的 1.0.0 发布说明时间是当天 16:48（世界时）。</p>
+    <div class="meta">
+      <span>2026-12-02</span>
+      <span class="dot"></span>
+      <span>语言 / 运行时 / 框架</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Astral 12月1日在公司博客宣布，ty 迎来 1.0。这是一款用 Rust 编写的 Python 类型检查器，同时也是语言服务器，定位是 mypy、Pyright 和 Pyrefly 之外的另一个选择。创始人查理·马什写道，团队已经愿意向所有用户推荐它用于生产环境。同一天，GitHub 发布仓库打出 1.0.0 标签，发布时间是 16:48（世界时，合上海时间 12月2日 0:48），落在本窗口。</p>
+<p>博客里有一组来自公司自己的数字，需要标明出处。Astral 称，ty 目前是 OpenAI 默认、部署面最广的类型检查器，覆盖「数百万行」关键 Python 代码；内部迁移后，中位速度提升约 24 倍，峰值内存下降约 73%。在他们给出的命令行基准里，ty 在 18 个生态项目中的 16 个是最快的，几何平均比同样用 Rust 编写的 Pyrefly 快约 1.46 倍，比 Zuban 快约 3.56 倍；编辑器里的增量更新也给出了类似对比。这些都是厂商基准，不是独立实验室的评测。</p>
+<p>功能方面，1.0 强调更稳的类型推断、新的泛型求解，以及对 Pydantic、Django、pytest 和 attrs 的内置支持。发布说明还写了自动修复（<code>--fix</code>）、生成忽略注释，以及预览中的诊断基线。在 Python 类型一致性测试套件上，Astral 称 ty 现在只有 14 个假阳性和 13 个假阴性，远低于测试版时的数量，也低于他们列出的 mypy 数字。公司同时提醒，这套套件只是不完美的代理，不能等同于真实项目里的体验。</p>
+<p>安装方式是 <code>uv tool install ty@latest</code>，或使用官方的 VS Code 扩展。Hacker News 当天出现了发布帖，有人说测试版阶段已经从 Pyright 迁过来，也有人提到更早时候曾因体验不够好而改用 Pyrefly，准备再拿 1.0 对比。这类讨论说明工具已经进入可比较的阶段，但不能代替各团队在自己代码库里的验证。</p>
+<p>ty 1.0 是 Python 工具链里一个明确的节点：作者愿意把它从测试版推进到「可以上生产」。它是否会在更多项目里取代 mypy 或 Pyright，还要看生态库的适配和实际误报情况。对已经在用 uv 和 Ruff 的团队，这是同一家公司补齐类型检查这一环；对刚接触的人，仍建议先在持续集成里并行跑一段时间，再决定是否切换。</p>
+<p>还需要记住的是，Python 的类型系统本身是渐进式的，不同检查器对同一段代码给出的结论可能不同。Astral 在博客里用几个例子说明 ty 如何做双向推断和集合意义上的类型运算，并承认一致性套件只能大致反映对错。1.0 同时公布了版本政策：补丁版只修缺陷，次版本允许引入新的类型错误。这意味着升级次版本时，持续集成里可能会多出一批原来没有的报错，需要团队自己评估。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：Astral 官方博客与 GitHub 1.0.0 发布说明都把 12月1日定为正式版，并推荐用于生产环境；安装方式与编辑器扩展的说法一致。</li>
+<li>性能与采用数据（24 倍、内存下降 73%、OpenAI 默认等）均来自 Astral 自身披露，未见同期独立评测复核。</li>
+<li>社区：Hacker News 出现发布讨论，反馈冷热不一，属使用体验而非对版本号的争议。</li>
+<li>待确认：在大型私有代码库中的误报率，以及与 Pyrefly、Pyright 在真实项目中的对比。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://astral.sh/blog/ty-1.0" target="_blank" rel="noopener">Astral Blog</a><span class="role">官方</span></li>
+        <li><a href="https://github.com/astral-sh/ty/releases" target="_blank" rel="noopener">GitHub: astral-sh/ty releases</a><span class="role">官方</span></li>
+        <li><a href="https://news.ycombinator.com/item?id=50717444" target="_blank" rel="noopener">Hacker News</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

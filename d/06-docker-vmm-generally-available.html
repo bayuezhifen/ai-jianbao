@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docker VMM 在 Docker Desktop 中正式可用，常见任务约快一倍，空闲内存可退回主机 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面</div>
+    <h1>Docker VMM 在 Docker Desktop 中正式可用，常见任务约快一倍，空闲内存可退回主机</h1>
+    <p class="lede">Docker 12月1日宣布，为容器负载优化的新虚拟化层 Docker VMM 结束测试，随 Docker Desktop 4.101 在 macOS、Windows（x86）和 Linux 上正式可用。官方称常见实际任务大约快一倍，容器结束后占用的内存会自动还给主机。</p>
+    <div class="meta">
+      <span>2026-12-02</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Docker 在12月1日的官方博客中宣布，Docker VMM 正式可用。这是 Docker Desktop 底下一层面向容器负载优化的新虚拟化层，出现在 Docker Desktop 4.101 里，支持 macOS、Windows 的 x86 版本，以及 Linux。博客写道，它已经过数月测试，用于打磨稳定性和性能；现在可以供所有桌面用户选用。</p>
+<p>官方给出的主要改进有两条。一是常见的实际任务大约快一倍，尤其是共享文件夹这类在桌面虚拟机里经常变慢的路径。二是容器运行结束后，虚拟机占用的内存会自动退还给主机，减少「容器已经停了，内存却还挂在虚拟机里」的情况。这些数字来自 Docker 自己的说明和对比，独立评测在本稿写作时还不多，因此应视为厂商宣称，而不是已经由第三方全面复核的结论。</p>
+<p>在默认策略上，Docker 写得比较克制：它会逐步把 Docker VMM 变成新安装的默认后端；已经在用 Docker Desktop 的人不会被马上切换，仍停留在当前后端，只有在自己选择时才会改过去。对日常开发来说，这意味着 4.101 首先是「可以选用」，而不是一次强制搬家。发布说明还提到，4.100.0 和 4.100.1 曾出现更新后容器和镜像被隐藏的问题，4.101 已修复。</p>
+<p>Docker VMM 仍运行在桌面虚拟机模型之上，并不是把容器直接裸跑在主机内核里。它要解决的是桌面开发环境里的速度和内存占用，不是服务器端编排。Windows 方面，官方目前写明的是 x86；是否以及何时覆盖 Windows on Arm，博客这次没有作为正式可用范围列出，不宜自行补上。</p>
+<p>对在 macOS 或 Windows 上长期开着 Docker Desktop 的人，这条更新的实际意义在于：多了一个官方支持的后端，文件同步和内存回收有望改善，但需要自己决定是否切换，并在切换后检查现有容器和卷是否工作如常。</p>
+<p>从位置上看，Docker VMM 仍然是桌面虚拟机里的一层，不是把容器直接跑在主机内核上，也不替代服务器上的 containerd 或 Kubernetes。它要对付的，是开发者在笔记本上长期开着 Docker Desktop 时最常见的两种别扭：共享目录读写偏慢，以及虚拟机把内存占住不还。官方还提到，4.100.0 和 4.100.1 更新后曾把容器和镜像「藏起来」而不是删除，4.101 已修补；若有人停在那两个版本，应先升级再评估是否切换后端。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：Docker 官方博客与 Desktop 发布说明均将 Docker VMM 正式可用与 4.101 联系在一起，平台范围为 macOS、Windows x86 和 Linux。</li>
+<li>性能与内存：约快一倍、容器结束后回收内存，目前主要是官方表述；独立对比尚少。</li>
+<li>默认策略：新安装将逐步默认启用，现有用户需自行切换，这一点以博客为准。</li>
+<li>待确认：Windows on Arm 是否随后纳入正式支持，以及在不同文件系统和共享目录场景下的实际加速幅度。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.docker.com/blog/announcing-docker-vmm-ga/" target="_blank" rel="noopener">Docker Blog</a><span class="role">官方</span></li>
+        <li><a href="https://docs.docker.com/desktop/release-notes/" target="_blank" rel="noopener">Docker Desktop 发布说明</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

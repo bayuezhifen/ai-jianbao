@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英伟达发布面向轨道数据中心的 Kyber Galaxy 平台，与 SpaceX 合作设计，外媒称计划 2027 年发射 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">英伟达 / NVIDIA</div>
+    <h1>英伟达发布面向轨道数据中心的 Kyber Galaxy 平台，与 SpaceX 合作设计，外媒称计划 2027 年发射</h1>
+    <p class="lede">英伟达12月1日在华盛顿开发者大会上宣布 Space Computing 平台，核心是与 SpaceX 共同设计的 Kyber Galaxy 基础设施。官方说明，该系统把 Vera Rubin NVL72 做成符合航天要求的紧凑设计，连接 72 颗 Rubin GPU 和 36 颗 Vera CPU，体积约为地面同类机柜的三分之一。</p>
+    <div class="meta">
+      <span>2026-12-02</span>
+      <span class="dot"></span>
+      <span>英伟达 / NVIDIA</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>英伟达12月1日在华盛顿举行的开发者大会上宣布推出 NVIDIA Space Computing 平台，并介绍其中的 Kyber Galaxy 基础设施。官方新闻稿写明，这套系统与 SpaceX 共同设计，目标是把加速计算延伸到轨道数据中心，既为地面上的推理需求提供补充，也让卫星采集的数据可以更靠近源头完成处理。英伟达超大规模与高性能计算副总裁伊恩·巴克说，太空是加速计算的下一片领域；SpaceX 首席执行官马斯克在新闻稿中称，把计算放在太空「在经济上最有说服力」，并提到完全复用的星舰将使大规模部署成为可能。</p>
+<p>关于规格，应以官方文本为准。新闻稿写明：Kyber Galaxy 以 Vera Rubin NVL72 为计算核心，通过 NVLink 把 72 颗 Rubin GPU 和 36 颗 Vera CPU 连成一套加速系统；它针对辐射耐受、单粒子翻转恢复和低放气材料做了航天化设计，并采用紧凑、无缆的结构，在保持与地面系统相同计算密度的同时，把体积缩到约三分之一。官方还写道，轨道数据中心计划与完全靠太阳能供电、部署在近地轨道的 SpaceX 卫星结合，并通过液冷回路和可展开辐射器向真空散热。开发者博客补充称，单颗卫星的 NVFP4 推理性能最高约 3.6 exaflops。部分财经报道把 Vera CPU 数量写成 32 颗，与官方不符，本稿采用英伟达自己公布的 36 颗。</p>
+<p>发射时间并不写在新闻稿的主段落里。CNBC 和路透社报道，英伟达称该系统计划于 2027 年随 SpaceX 进入轨道。新闻稿本身更多使用「将」「计划」这类前瞻表述，并在免责声明中写明，许多产品和功能仍处于不同阶段，交付时间可能变化。马斯克当天在 X 上转发相关说明，并写道：「把计算放在太空，将是经济上最有说服力的选择。」他另有帖子称，轨道版性能「显著高于」地面标准的 Vera Rubin 机柜，但没有给出具体倍数。</p>
+<p>路透社同时提醒，轨道数据中心仍面临辐射、空间碎片、散热和时延等技术难题，经济账也不清晰，多位专家认为距离真正落地还有数年。英伟达把这次发布定位为给航天生态提供可参考的架构，而不是宣布一座已经在轨的数据中心。读者宜把「2027 年发射」理解为公司和媒体转述的计划节点，而不是已经排入确定航次的发射安排。</p>
+<p>这条产品消息与黄仁勋当天出席国会问询发生在同一天，但内容上应分开处理。问询见本期行业栏。到本稿为止，可以核对的是官方规格、合作关系和航天化设计目标；入轨时间、实际性能对比和商业可行性，仍有待后续验证。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：英伟达官方新闻稿、开发者博客、CNBC 和路透社均报道 Kyber Galaxy 与 SpaceX 合作，基于 Vera Rubin NVL72，并把体积缩到约三分之一。</li>
+<li>规格：官方明确为 72 颗 Rubin GPU、36 颗 Vera CPU。CNBC 一度写 32 颗 Vera CPU，与官方不符，以官方为准。</li>
+<li>时间：2027 年发射见于 CNBC、路透社对英伟达的转述，官方新闻稿未在正文中同样明确地给出年份，且附有前瞻声明。</li>
+<li>待确认：实际发射窗口、在轨性能是否如马斯克所说「显著更高」，以及轨道数据中心的经济性和工程风险。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex" target="_blank" rel="noopener">NVIDIA Newsroom</a><span class="role">官方</span></li>
+        <li><a href="https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents" target="_blank" rel="noopener">NVIDIA Technical Blog</a><span class="role">官方</span></li>
+        <li><a href="https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html" target="_blank" rel="noopener">CNBC</a><span class="role">主来源</span></li>
+        <li><a href="https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842" target="_blank" rel="noopener">Reuters（Investing.com 转载）</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

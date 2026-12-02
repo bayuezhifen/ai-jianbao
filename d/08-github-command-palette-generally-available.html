@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub 重建后的命令面板结束五年预览，正式向所有用户开放 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">开发者工具</div>
+    <h1>GitHub 重建后的命令面板结束五年预览，正式向所有用户开放</h1>
+    <p class="lede">GitHub 12月1日在更新日志中宣布，经过五年功能预览之后，重建过的命令面板现在正式可用。用户可以在 GitHub.com 的任意页面用快捷键打开它，搜索仓库、议题、拉取请求、文件、项目和团队，也可以切换到命令模式执行操作。</p>
+    <div class="meta">
+      <span>2026-12-02</span>
+      <span class="dot"></span>
+      <span>开发者工具</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>GitHub 在12月1日的更新日志中写明：命令面板已经从头重建，并正式向所有用户开放。旧版在功能预览里停留了五年。官方强调，这次不只是把预览开关打开，而是重做了键盘优先的导航和搜索，并修补了旧版在无障碍方面的明显问题，包括屏幕阅读器和纯键盘操作时遇到的障碍。</p>
+<p>按照官方说明，用户可以在 GitHub.com 的任意页面按下 Ctrl+K（Windows 和 Linux）或 Command+K（Mac）打开命令面板。它能搜索并跳转到仓库、用户、组织、议题、拉取请求、文件、项目、讨论和团队；输入 <code>&gt;</code> 可进入命令模式，用来切换主题、创建议题或仓库等，而不必离开键盘。结果还可以复制链接、在新标签页打开，或把搜索范围限定在某个仓库、所有者或整个 GitHub。快捷键也可以自行改掉。</p>
+<p>对每天在网页上处理大量仓库和拉取请求的人来说，这减少了层层点菜单的次数。它解决的是 GitHub 网站本身的导航效率，并不改变 Actions、Copilot 或代码托管的计费和权限模型。更新日志篇幅很短，没有列出分阶段灰度的地区或账户类型，而是直接写「正式可用」。更细的用法写在 GitHub Docs 的命令面板说明里。</p>
+<p>需要避免的是把它写成「GitHub 新上线了人工智能助手」或与昨天已经报道过的 Copilot for JetBrains 更新混为一谈。这是网站交互层的一次定稿。旧版预览用户如果已经自定义过快捷键或习惯了旧的结果排序，切换后可能要重新适应，官方并没有保证旧预览的全部行为原样保留。</p>
+<p>到本稿为止，可以核对的是官方更新日志和帮助文档。第三方评测不多，也没有出现大范围故障的报道。若打开后看不到新面板，应先确认快捷键是否被浏览器或其他扩展占用，并以文档中的自定义方式为准。</p>
+<p>命令面板在预览里停了五年，许多账号可能从未打开过相应开关。正式可用之后，它成为网站上的默认能力，而不再取决于是否参加预览。官方特别提到，重建是为了解决旧版在屏幕阅读器和纯键盘操作里的障碍，这一点对依赖辅助功能的人比「又多了一个快捷键」更重要。至于搜索结果是否覆盖企业里所有私有仓库、权限不足时如何提示，更新日志没有展开，需要以实际账号和文档为准。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：GitHub Changelog 与官方文档均确认重建后的命令面板于12月1日正式可用，默认快捷键为 Ctrl+K 或 Command+K，并支持命令模式。</li>
+<li>范围：官方列明可搜索仓库、议题、拉取请求、文件、项目、讨论和团队等；本稿不把未在更新日志出现的功能写进去。</li>
+<li>定位：这是网站导航与无障碍改进，与 Copilot 等开发者人工智能功能不是同一件事。</li>
+<li>待确认：旧预览配置是否完全迁移，以及在大型组织、大量仓库场景下的搜索完整性。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/" target="_blank" rel="noopener">GitHub Changelog</a><span class="role">官方</span></li>
+        <li><a href="https://docs.github.com/en/get-started/accessibility/github-command-palette" target="_blank" rel="noopener">GitHub Docs</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

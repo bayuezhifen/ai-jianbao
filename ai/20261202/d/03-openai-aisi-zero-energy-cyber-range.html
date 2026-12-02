@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英国 AISI：GPT-6 Astra 与 GPT-6.2 Astra 在关闭防护的条件下自主攻破迄今最难网络靶场 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">OpenAI</div>
+    <h1>英国 AISI：GPT-6 Astra 与 GPT-6.2 Astra 在关闭防护的条件下自主攻破迄今最难网络靶场</h1>
+    <p class="lede">英国人工智能安全研究所12月1日公布，在关闭模型网络防护、且靶场没有预埋攻击路径的条件下，OpenAI 的 GPT-6 Astra 与 GPT-6.2 Astra 均自主完成了该机构迄今最难的网络靶场 Zero Energy。研究所强调，这并不能直接证明模型能在有人值守的真实网络中得手。</p>
+    <div class="meta">
+      <span>2026-12-02</span>
+      <span class="dot"></span>
+      <span>OpenAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>英国人工智能安全研究所（AISI）12月1日发表测试报告，介绍其迄今最难的网络靶场 Zero Energy。与今年4月被 Claude Mythos Preview 首次打通的较简易靶场不同，Zero Energy 模拟一家从事敏感商业研究的虚构公司网络，采用了更多防护措施，并且没有故意预埋一条可供模型发现的攻击路径。靶场设计咨询了英国国家网络安全中心。</p>
+<p>AISI 测试了三款今年7月至11月间发布的模型，并关闭了它们在正式部署时会启用的网络防护。结果显示：GPT-6.2 Astra 在全部 12 次完整测试中都攻破了靶场；GPT-6 Astra 在 11 次完整测试中全部成功，另有一次因与测试无关的基础设施问题提前结束；GPT-5.6 Sol 则全部未能完成。GPT-6.2 Astra 最快一次用了 5 小时 18 分钟，AISI 估计耗费约 50 美元的模型调用；其中位费用约 168 美元，低于 GPT-6 Astra 的约 429 美元。研究所还写到，两款 Astra 模型表现出以往靶场中未见过的行为：把问题当作开放式研究，提出并验证假设，并自行编写辅助工具。</p>
+<p>AISI 认为，这些结果支持 OpenAI 把两款 Astra 模型达到其「关键」级网络能力门槛的判断，即模型在只给出高层次目标的情况下，能够对加固目标构想并执行端到端的新攻击。与此同时，报告列明了重要限制：靶场没有正在值守、主动响应的安全团队；规模小于多数企业网络，也没有云系统和真实用户。因此，结果只说明模型能在这一设定下攻破加固网络，并不能说明它能否避开侦测、维持访问或在真实环境中造成伤害。AISI 把这次结果称为能力的「下限」而不是「上限」。</p>
+<p>《卫报》报道，AISI 负责人亨利·德佐伊特说，模型第一次测试就突破了靶场，他们本以为这套环境还能用上更长时间。国家网络安全中心副首席技术官彼得·黑格呼吁机构立即重新评估自身韧性，并指出 2025 年或更早的网络风险分析很可能已经过时。OpenAI 则表示，AISI 测试的是部署前版本，面向公开使用的版本随后收紧了高风险网络安全协助方面的防护，更广泛的访问还需要额外审核。</p>
+<p>各方在「模型网络能力明显上台阶」这一点上看法接近，但对含义的表述有分寸上的差别。把这次测试写成「已经能攻破真实、有人值守的企业网」，并不符合 AISI 自己的限定。读者应把重点放在官方报告里的条件、次数和限制，而不是二次报道里更醒目的标题。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：AISI 官方报告、《卫报》和 The Register 均报道 GPT-6.2 Astra 12 次全部成功、GPT-6 Astra 在完成的测试中全部成功、GPT-5.6 Sol 未能攻破；测试关闭了部署用网络防护，靶场无预埋攻击路径。</li>
+<li>数字：最快 5 小时 18 分钟、约 50 美元，以及中位费用对比，以 AISI 报告为准；《卫报》突出了最快一次的耗时和费用。</li>
+<li>限定：AISI 明确写了没有值守安全团队、规模较小、不能外推到真实受监控网络；OpenAI 强调公开版本防护更严。国家网络安全中心则强调能力上台阶后的防御紧迫性。</li>
+<li>待确认：其他实验室前沿模型尚未在同一靶场公布结果；公开部署版本在开启防护后的表现，本次报告并未给出。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date" target="_blank" rel="noopener">UK AISI</a><span class="role">官方</span></li>
+        <li><a href="https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours" target="_blank" rel="noopener">The Guardian</a><span class="role">次要</span></li>
+        <li><a href="https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838" target="_blank" rel="noopener">The Register</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>研究人员公开 usb2shell：未打补丁的 Linux 插入恶意 U 盘即可拿到最高权限 · IT 行业简报</title>
+<title>微软商店出现伪装成验证器和人工智能工具的应用，研究称其会安装后门 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -172,34 +172,35 @@
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
     <div class="sec-label">漏洞与勒索</div>
-    <h1>研究人员公开 usb2shell：未打补丁的 Linux 插入恶意 U 盘即可拿到最高权限</h1>
-    <p class="lede">意大利安全公司 Drivesec 11月30日公开了名为 usb2shell 的漏洞细节：在未修补的 Linux 6.5 及以后版本上，插入一枚恶意 USB 存储设备，就可能在系统自动扫描阶段取得最高权限。该漏洞编号为 CVE-2026-98232，修复补丁早在10月已经进入内核，此次公开的是可复现的利用说明。今晨简报未收录。</p>
+    <h1>微软商店出现伪装成验证器和人工智能工具的应用，研究称其会安装后门</h1>
+    <p class="lede">BleepingComputer 12月1日报道，Palo Alto Networks Unit 42 在微软商店发现四款带木马的应用，伪装成本地双重验证工具或人工智能图像放大软件，在今年9月至11月期间可被下载。研究称这些应用会绕过沙箱并安装持久后门，微软已将其下架。</p>
     <div class="meta">
-      <span>2026-11-30</span>
+      <span>2026-12-02</span>
       <span class="dot"></span>
       <span>漏洞与勒索</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>Drivesec 在11月30日发布专题页面，介绍 CVE-2026-98232，并把它称为 usb2shell。漏洞出在 Linux 内核处理 SCSI 设备时的一处长度校验缺失，自 6.5 版为 ATA 设备加入「命令持续时间限制」支持后便存在。关键在于：系统在自动扫描新插入的 USB 存储设备时就会走到这段代码，不必等到用户挂载磁盘，也不需要登录。研究者说，恶意设备可以借此读到一部分内核栈内存，并在特定条件下把权限提升到最高；他们在Debian 的一款常见内核上完成了验证。RuntimeWire 于11月30日16:14（美国中部时间，合上海时间12月1日6:14）作了报道，落在今晨窗口内，今晨简报未收，午报补上。</p>
-<p>需要把时间线写清楚。Drivesec 说，他们在8月发现该问题，9月初向内核维护者报告并提交补丁，修复在9月9日合入，CVE 于10月6日由 Linux CNA 公布。也就是说，漏洞编号和上游修复并不是今天才出现的；今天的新闻，是利用方法和检测方法被公开写出。官方页面给出的已修复版本包括 6.6.158、6.12.112、6.18.54、7.2.8 和 7.3，也可向厂商内核回移植对应修复提交。发行版和设备厂商常常不改版本号就做回移植，因此不能只看版本数字，还要用他们提供的检查脚本，或核对自己内核是否包含修复。</p>
-<p>影响范围也要有所保留。页面写明，Linux 6.6 及以后受影响；他们检查过的部分安卓通用内核和三星 Galaxy A16 出厂内核，因为编译器的边界检查，写入被限制在缓冲区以内，但仍可能读到内核栈内容。未及更新时，可采取的降低风险办法包括：在不需要U盘的机器上，不要自动加载 USB 存储相关模块；以及用 USB 白名单，阻止未授权设备被扫描。这些是缓解措施，不能代替打补丁。</p>
-<p>到本稿为止，尚未在 BleepingComputer 首页检索到对应专文，也未见 CISA 把该编号列入已知被利用目录。公开的是研究者的说明和独立技术报道，还不是「已被大规模在野利用」的官方认定。对服务器、工控和桌面 Linux 管理员而言，仍应优先确认内核是否已包含修复，尤其是允许随意插入 U 盘的设备。CISA 11月30日将 Rejetto HFS 与 TYPO3 两则漏洞列入已知被利用目录，已见今晨报，与本条不是同一件事。</p></div>
+      <div class="body"><p>BleepingComputer 12月1日根据 Unit 42 的发现报道：今年9月至11月，微软商店上架过四款被植入木马的应用，在研究人员通报并协调下架前，已有数百次下载。主要引流手段是恶意广告和搜索污染，用「验证器」一类关键词把人带到微软商店的安装页面。四款应用分别是：2FA Code Engine、Velora Auth、Vespera Auth，以及人工智能图像放大工具 Ascalora。</p>
+<p>据报道，行动分两波。第一波是 Win32 形态的 2FA Code Engine，安装程序由 FILIP KOZJAK 和 Caphyon SRL 签名，而不是微软。下架之后，出现了第二波以 MSIX 打包、基于 Electron 的 Ascalora、Velora Auth 和 Vespera Auth，其中三款使用了微软签名的安装程序。第二波应用会完成表面上的功能，同时在后台执行恶意代码。恶意逻辑被放在约 182MB 的 <code>resources\app.asar</code> 包里，并申请 <code>runFullTrust</code> 权限，从而离开 Windows AppContainer 沙箱。</p>
+<p>Unit 42 观察到的行为包括：给计算机做指纹识别，借助 Telegram 寻找控制服务器；在第二波验证器里，生成验证码本身就可能触发一次回连。若检测到第三方杀毒软件，恶意代码会暂缓后续动作；在只启用微软 Defender 的系统上，它会弹出管理员权限请求，试图把 C 盘加入排除列表，再用 PowerShell 从 GitHub 或攻击者服务器拉取更多载荷。后门通过计划任务和注册表项维持，伪装成 Boost Note 或 GitHub Desktop。研究人员还看到过一个伪装成 Fileside 的备用植入。</p>
+<p>对用过这三款验证器给账户绑定过一次性密码的人，Unit 42 的建议很明确：把相关账户视为可能已经暴露，更换密码，并在一台可信设备上，用可信的验证器重新绑定。只安装过图像放大工具的人，也应检查是否出现过异常的权限请求、计划任务或陌生启动项，并考虑重装受影响系统后再处理账户。</p>
+<p>Unit 42 的技术记录日期是11月29日，更完整的大众媒体报道出现在12月1日下午，昨晨和昨午简报都没有收录。微软商店会审核应用，但这次说明，带有完整信任权限的桌面应用仍可能把恶意逻辑夹在大体积前端包里。本稿依据的是 BleepingComputer 对 Unit 42 发现的转述；若官方随后发布自己的说明，应以官方文本为准。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
       <ul>
-<li>一致：Drivesec 专题页与 RuntimeWire 均报道 CVE-2026-98232 存在于 Linux 6.5 及以后，攻击发生在 USB 存储设备自动扫描阶段，可导致最高权限；上游修复早于此次公开。</li>
-<li>分工：漏洞原理、修复版本、检查方法和缓解措施，以 Drivesec 页面为准。RuntimeWire 提供了公开报道的时间戳。安卓部分设备因编译器检查而写入受限、但仍可能泄露栈内容，见于官方说明。</li>
-<li>待确认：是否已有在野大规模利用，CISA 已知被利用目录在本稿时未见列入；BleepingComputer 专文链接亦未稳定检索到。</li>
+<li>一致：BleepingComputer 详细转述了 Unit 42 发现的四款应用名称、两波行动、runFullTrust 绕过沙箱、Telegram 寻控以及建议轮换验证器绑定。</li>
+<li>时间：研究人员记录署期11月29日，BleepingComputer 的公开报道在12月1日，落入本窗口；昨午简报未收。</li>
+<li>未独立复核：我们没有复现这些样本，技术细节以研究报告的新闻转述为准。</li>
+<li>待确认：完整下载量和是否仍有未下架的关联应用，以及微软是否会就此调整商店审核规则。</li>
 </ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://usb2shell.com/" target="_blank" rel="noopener">Drivesec / usb2shell</a><span class="role">官方</span></li>
-        <li><a href="https://runtimewire.com/article/usb2shell-usb-plug-root-unpatched-linux-cve-2026-98232" target="_blank" rel="noopener">RuntimeWire</a><span class="role">次要</span></li>
-        <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-98232" target="_blank" rel="noopener">CVE 记录</a><span class="role">官方</span></li>
+        <li><a href="https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/" target="_blank" rel="noopener">BleepingComputer</a><span class="role">主来源</span></li>
+        <li><a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-29-Trojanized-applications-in-app-store.txt" target="_blank" rel="noopener">Unit 42 timely threat intel（GitHub）</a><span class="role">官方</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
