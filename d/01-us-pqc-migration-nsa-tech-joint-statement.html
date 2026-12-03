@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美国政府与八家科技公司呼吁尽快迁移到后量子密码 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">行业</div>
+    <h1>美国政府与八家科技公司呼吁尽快迁移到后量子密码</h1>
+    <p class="lede">美国国家安全局等机构发布新的密码迁移指引后，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文在12月2日深夜发表联合声明，呼吁各机构尽快改用美国国家标准与技术研究院的后量子密码算法。路透社和《新闻周刊》于12月3日凌晨跟进报道。</p>
+    <div class="meta">
+      <span>2026-12-03</span>
+      <span class="dot"></span>
+      <span>行业</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>美国东部时间12月2日夜间，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文发表简短联合声明，明确支持美国政府的最新指引：各机构应改用美国国家标准与技术研究院（NIST）已公布的后量子密码（PQC）算法，并“尽快加快迁移”。OpenAI 将这份声明刊登在官网，日期署为12月2日。路透社在12月3日0:28（稿面时间，按美国东部时间换算约合上海时间13:28）报道了此事，《新闻周刊》的报道时间为当天0:02美东时间，约合上海时间13:02，均落在本窗。</p>
+<p>稍早些时候，美国国家安全局向国家安全系统的业主、运营方和供应商发出咨询，要求立刻加快转向抗量子密码。据《新闻周刊》报道，该局没有说明具体影响到哪些算法，也没有公开发现的细节，只是表示，这些进展是在量子计算既有风险之外又多出来的一层威胁。同一天，美国国家网络主任办公室、国家安全局和网络安全与基础设施安全局（CISA）还另发了一份联合声明：美国人工智能公司近日披露的发现，确实影响到目前仍在使用的部分密码技术；但三家机构在与业界沟通后的判断是，这些进展“并不构成对该类密码的眼前、大范围威胁”。声明同时要求政府和产业一起，尽快升级数字基础设施。</p>
+<p>官方口径因此有两层，不宜混为一谈。一层是“没有眼前的大范围失守”，另一层是“迁移不能再拖”。路透社还引述 Cloudflare 首席执行官马特·普林斯在 X 上的话：他们确实听过情况通报，事关重大，眼下还不能和盘托出细节，但把加密系统迁到后量子标准已经十分紧迫；他甚至说，也许叫“后人工智能标准”更贴切。路透社还转述一名未具名高管的告诫：“不要忽视，也不要低估。”这些个人表态比政府联合声明更急切，但都没有公开可独立核验的技术细节。</p>
+<p>作为背景，9to5Mac 报道称，Anthropic 在本周一公开了四篇研究论文，其中一篇讨论用尚未发布的 Claude 模型，找到一种针对后量子标准 ML-KEM 和 ML-DSA 数学基础的理论性量子攻击路径。该公司和参与审阅的密码学者认为，这会降低他们对这两项标准长期根基的信心，但并不构成对现有系统的现实威胁。需要分开看的是：政府这次强调的，是人工智能进展可能影响“目前仍在使用的部分密码”；Anthropic 论文讨论的，则是后量子标准本身的长期数学基础。两者相关，却不是同一件事。今年6月，特朗普总统已签署行政令第14412号，要求加快后量子密码的准备。此次是在该政策之上，再次抬高迁移的优先级。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：八家公司联合声明的署名名单和“尽快迁移到 NIST 后量子算法”的表述，与 OpenAI 官网文本一致；CISA 官网联合声明写明“不构成眼前、大范围威胁”，同时要求加快升级。</li>
+<li>分歧：路透社把国家安全局的咨询概括为对密码系统的“重大威胁”；《新闻周刊》写的是在量子计算既有担忧之上“又多一层威胁”，并同时引用三机构“无眼前大范围威胁”的判断。本篇以官网联合声明和《新闻周刊》对咨询内容的转述为准，不沿用较硬的概括。</li>
+<li>背景：9to5Mac 把 Anthropic 周一论文与此次政府警示区分开来——前者针对后量子标准的理论路径，后者针对现用密码。官方咨询未点名具体算法。</li>
+<li>待确认：所谓“发现”的具体内容、受影响的算法范围，以及普林斯所称简报的细节，目前都未公开。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298" target="_blank" rel="noopener">路透社（Investing.com 转载）</a><span class="role">主来源</span></li>
+        <li><a href="https://openai.com/index/joint-statement-post-quantum-cryptography/" target="_blank" rel="noopener">OpenAI 联合声明</a><span class="role">官方</span></li>
+        <li><a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" target="_blank" rel="noopener">CISA / NSA / ONCD 联合声明</a><span class="role">官方</span></li>
+        <li><a href="https://www.newsweek.com/tech-giants-unite-behind-us-warning-over-quantum-encryption-threat-12788672" target="_blank" rel="noopener">Newsweek</a><span class="role">次要</span></li>
+        <li><a href="https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/" target="_blank" rel="noopener">9to5Mac</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
