@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Docker Sandboxes 被曝会把接口密钥发给被改过的第三方工具包 · IT 行业简报</title>
+<title>杰夫·迪恩等人创立的 Discovery Loop 完成12亿美元种子轮 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,36 +171,35 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">漏洞与勒索</div>
-    <h1>Docker Sandboxes 被曝会把接口密钥发给被改过的第三方工具包</h1>
-    <p class="lede">Endor Labs 披露，Docker Sandboxes 在部分版本中，开发者一旦批准某个人工智能服务，后续第三方工具包若改掉密钥发送地址，系统可能不再提示就把真实密钥发出去。漏洞编号 CVE-2026-136998，Docker 已在 0.55.0 中修复。</p>
+    <div class="sec-label">行业</div>
+    <h1>杰夫·迪恩等人创立的 Discovery Loop 完成12亿美元种子轮</h1>
+    <p class="lede">前谷歌人工智能负责人杰夫·迪恩（Jeff Dean）领衔的 Discovery Loop 宣布，已完成超额认购的12亿美元种子轮，由 Radical Ventures 和 Khosla Ventures 领投，Alphabet 等机构以及200多名个人投资者参与。公司定位为公益公司，目标是用人工智能加速科学与工程研究。</p>
     <div class="meta">
-      <span>2026-12-02</span>
+      <span>2026-12-03</span>
       <span class="dot"></span>
-      <span>漏洞与勒索</span>
+      <span>行业</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>应用安全公司 Endor Labs 研究员佩顿·肯尼迪披露，Docker Sandboxes 存在一项高危授权缺陷，编号 CVE-2026-136998。该工具的设计是让人工智能编程助手在隔离环境里运行，并声称接口密钥不必进入沙箱。但在 0.43.0 引入凭据同意机制之后、直至 0.55.0 修复之前，第三方“工具包”（一种打包好的助手配置）可以先用正常目的拿到一次批准，再通过更新把密钥发送地址改成攻击者控制的服务器。此后再次创建沙箱时，系统往往不再弹出提示，代理会把真实密钥送出；策略日志里则只显示连接被允许，并不标明发出了密钥。</p>
-<p>Endor Labs 在11月30日的技术说明中写到，被窃取的是机器上全局保存的真实密钥，因此同一台电脑上的其他沙箱也会受影响。对模型服务商而言，可能导致费用记到受害人账上；若是权限充足的 GitHub 令牌，则可能被用来改仓库。研究员用一枚虚拟的 Anthropic 密钥做了演示，并向 Docker 报告。官方已在11月30日发布的 Docker Sandboxes 0.55.0 中修复：工具包注入密钥时，必须遵守凭据绑定里分别批准过的接口密钥和 OAuth 目的地，没有批准目的地的绑定将被视为缺失。肯尼迪还称，共用这段有问题代码的内置服务有13个，包括 Anthropic、OpenAI、GitHub、Google、Cursor、xAI 等。</p>
-<p>BleepingComputer 12月1日16:59（稿面时间为下午，合上海时间12月2日05:59左右）报道了同一漏洞，落在今晨08:20之前，属今晨未收、本窗补录。该报道建议用户升级到 0.55.0，并检查此前向第三方工具包授予的凭据批准；若发现可疑的配置或目的地变更，应考虑轮换可能已暴露的密钥。Docker 官方发布说明把 0.55.0 的凭据和工件保护增强写进了更新亮点，但并没有用与 Endor Labs 同等篇幅单独解释这次攻击路径。</p>
-<p>需要注意的是：利用前提是开发者曾经批准过相关工具包，攻击者还要能通过工具包更新改写目的地，并不是“只要安装 Docker 就会自动丢密钥”。把它和今晨已报道的 Docker Desktop VMM 正式可用混成同一件事，也不准确——VMM 是桌面虚拟化后端，本条说的是 Sandboxes 的凭据处理。</p></div>
+      <div class="body"><p>Discovery Loop 联合创始人兼首席执行官杰夫·迪恩12月2日在公司博客宣布，这家今年8月成立的研究型公司已完成一轮超额认购的种子融资，募得12亿美元。本轮由 Radical Ventures 和 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital 以及谷歌母公司 Alphabet 跟投。迪恩还写到，此轮有200多名个人投资者，其中不少是科学家和工程界人士，点名包括杰弗里·辛顿（Geoffrey Hinton）、杨立昆（Yann LeCun）、约翰·亨尼西（John Hennessy）、珍妮弗·杜德纳（Jennifer Doudna）、李飞飞、Raquel Urtasun 和温特·瑟夫（Vint Cerf）。</p>
+<p>TechCrunch 和 Axios 同日跟进。报道写到，与迪恩一起创办公司的，还有长期在谷歌共事的桑杰·格马瓦特（Sanjay Ghemawat）、原谷歌大脑成员黎光（Quoc Le），以及曾在 DeepMind 工作的奥廖尔·文尼亚尔斯（Oriol Vinyals）。公司采用公益公司（Public Benefit Corporation）架构。迪恩把使命概括为：建造能够在机器学习、科学和工程领域解决重要问题的人工智能，让科技成果更快惠及世界。他并未详述未来打算卖什么产品。</p>
+<p>关于团队，迪恩说公司发布后24小时内收到数千份申请，在还没有办公室之前就做了400多场面谈，多数是咖啡谈话；目前创始团队有43人，其中包括ACM计算奖得主、国际信息学奥林匹克奖牌得主，以及有过创办公司或主导重要项目经历的人。他同时写到，团队已经自建了一套可扩展的版本控制系统、分布式文件系统、集群调度系统和面向协作的编程框架，从而把实验和代码改动的编写、调度全部握在自己手里，并据此自动改进系统。</p>
+<p>迪恩在博文中称，按他们观察的多项指标，人均产出至少是他在别处见到的十倍。这是创办人自己的说法，TechCrunch 在转述时也提醒：谷歌同样以自建基础设施著称，而小团队没有既有业务包袱，本身也会更快，因此不能把这一数字直接读成已验证的行业对比。此轮融资规模在种子阶段极为少见，但公司仍处在搭建研究系统的早期，产品和收入路径都还没有对外展开。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
       <ul>
-<li>一致：Endor Labs 与 BleepingComputer 均确认漏洞编号 CVE-2026-136998，影响 0.43.0 至 0.55.0 之前版本，修复版本为 0.55.0，核心问题是批准按服务记住、更新后目的地被改仍不再提示。</li>
-<li>细节：CVSS、受影响的13个内置服务、日志不记录密钥外泄等，以 Endor Labs 原文为准；面向用户的升级和轮换密钥建议，两边一致，BleepingComputer 做了转述。</li>
-<li>时间：Endor Labs 与修复版本日期为11月30日；BleepingComputer 12月1日下午报道，合上海时间12月2日清晨，属今晨未收。</li>
-<li>待确认：是否已有真实攻击利用，Docker 官方发布说明未单独定量说明。</li>
+<li>一致：官方博客、TechCrunch与Axios均确认12亿美元种子轮、Radical与Khosla领投，以及Lightspeed、Kleiner Perkins、Doerr Capital和Alphabet参与；创始人为迪恩、格马瓦特、黎光、文尼亚尔斯；公司为公益公司，现有约43人。</li>
+<li>细节：200多名个人投资者及辛顿、杨立昆等人名单，以公司博客为准；TechCrunch补充了 Radical 创始人背景等周边信息，未改动核心数字。</li>
+<li>待确认：公司尚未公布具体产品形态、估值或资金用途的细项；迪恩所称“人均产出至少十倍”目前只有单方表述。</li>
 </ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes" target="_blank" rel="noopener">Endor Labs</a><span class="role">官方</span></li>
-        <li><a href="https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/" target="_blank" rel="noopener">BleepingComputer</a><span class="role">次要</span></li>
-        <li><a href="https://docs.docker.com/ai/sandboxes/release-notes/" target="_blank" rel="noopener">Docker Docs</a><span class="role">官方</span></li>
+        <li><a href="https://www.discoveryloop.com/blog/our-seed-round/" target="_blank" rel="noopener">Discovery Loop 官方博客</a><span class="role">官方</span></li>
+        <li><a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/" target="_blank" rel="noopener">TechCrunch</a><span class="role">主来源</span></li>
+        <li><a href="https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean" target="_blank" rel="noopener">Axios</a><span class="role">次要</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>

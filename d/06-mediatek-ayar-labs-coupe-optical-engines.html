@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DeepSeek 开源昇腾平台生产级推理代码 DeepInfer · IT 行业简报</title>
+<title>联发科与 Ayar Labs 在台积电 COUPE 平台完成光引擎流片 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,36 +171,34 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">语言 / 运行时 / 框架</div>
-    <h1>DeepSeek 开源昇腾平台生产级推理代码 DeepInfer</h1>
-    <p class="lede">DeepSeek 12月1日晚开源自研推理框架 DeepInfer 在华为昇腾上的生产级代码，并称相关路径已承接 V4.1 Flash 的大规模线上流量。公开仓库目前以离线推理为主，在线调度等组件并未一并放出。</p>
+    <div class="sec-label">存储与网络硬件</div>
+    <h1>联发科与 Ayar Labs 在台积电 COUPE 平台完成光引擎流片</h1>
+    <p class="lede">联发科与 Ayar Labs 宣布，双方合作的一系列光引擎已在台积电 COUPE 平台完成流片，覆盖光互连多源协议的不同代际，并包括每波长200Gbps的方案，面向共封装和近封装光学互连，供定制人工智能芯片评估。</p>
     <div class="meta">
-      <span>2026-12-02</span>
+      <span>2026-12-03</span>
       <span class="dot"></span>
-      <span>语言 / 运行时 / 框架</span>
+      <span>存储与网络硬件</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>财新12月2日07:08报道，DeepSeek 于12月1日晚开源自研推理框架 DeepInfer 在华为昇腾平台上的生产级推理代码。这一时间靠近今晨简报截稿，属今晨未收、本窗补录。财新转述 DeepSeek 的说法称，此次开源针对核心算子、通信与内存管理、推理流程和任务调度做了系统优化，相关平台已在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，并称推理时延和经济性进入全球第一梯队。开源之后，国内厂商可以在自有昇腾卡上用这套代码部署同等质量的 DeepSeek 模型。财新还提到，按接口闲时价格测算，单卡每小时收入约118元。</p>
-<p>新浪财经、每日经济新闻等12月1日亦报道了同一宣布，并指向官方代码仓库 github.com/deepseek-ai/DeepInfer。仓库简介将其定位为面向 DeepSeek 模型的高性能、大规模推理框架。对打算自行部署的人来说，更关键的是公开代码实际覆盖了哪些环节。七牛云等技术整理文章写到，昇腾环境需要 aarch64 主机和 CANN 9.3 等条件，构建时设置 <code>DEEPINFER_ACCELERATOR=ascend</code> 后运行构建脚本，再执行离线推理示例；同时明确指出，公开版本尚未包含 KV 缓存、Prefill 与 Decode 分离，以及副本负载均衡等在线服务常见组件，因此不能直接当作一套完整的线上推理系统来用。</p>
-<p>把两边合在一起看，更稳妥的理解是：DeepSeek 声称自己内部的昇腾推理路径已经在生产中跑大规模流量，并把其中生产级代码开源出来，供其他厂商对照和部署；但开源包与完整在线服务之间仍有缺口，需要使用方自己补齐缓存、调度和灰度等能力。在美国持续收紧先进人工智能芯片对华出口的背景下，这件事的意义主要在于，国产算力栈上开始出现可核验的生产级推理实现，而不只是演示或评测数字。</p>
-<p>目前 DeepSeek 没有同步发布一份详尽的官方中文新闻稿供对照，财新等报道中的“第一梯队”和单卡收入，均来自公司或记者按接口闲时价格所做的测算，不宜当成独立第三方评测。开源许可证、性能复现数据和完整在线组件是否后续补齐，仍需看仓库和后续说明。</p></div>
+      <div class="body"><p>联发科与 Ayar Labs 在12月2日宣布，双方联合开发的一组光引擎已在台积电的 COUPE（Compact Universal Photonic Engine）平台完成流片。官方新闻稿把这一步称为迈向向客户提供评估用第一批硅片的重要节点。产品组合按光计算互连多源协议（OCI-MSA）对齐，包括面向第一代实现、偏重功耗和交换机端口规模的引擎，面向下一代串行器解串器的第二代方案，以及每波长200Gbps、面向 PAM4 CWDM、也可用于 IEEE P802.3dj 以太网和未来双向架构的型号。这些器件都做在 COUPE 上，通过混合键合把电子芯片和光子芯片贴在一起。</p>
+<p>The Register 于12月2日21:00（世界时，合上海时间12月3日5:00）报道了同一宣布。报道指出，机架级人工智能系统已经把传统铜缆互连推到了距离和能耗的边界，近封装光学（NPO）和共封装光学（CPO）被看作把上百张加速卡当成一台超大加速器来用的一条路，也给计算拆分到不同机箱甚至不同机柜提供了可能。联发科这些年不只做消费电子系统芯片，也在承接定制人工智能加速芯片的设计服务；Ayar 则是英伟达有投资的光子初创公司。报道还提到，博通和 Marvell 等竞争对手已经在为交换机或存储结构做自己的光引擎，而英伟达的 Spectrum-X、Quantum-X 共封装光交换机也使用了台积电的 COUPE，因此这次流片并不是在赌一套尚未验证的封装技术。</p>
+<p>联发科联席首席运营官暨财务长顾大为说，近封装和共封装光学方案对下一代计算和人工智能基础设施已经变得关键，Ayar 是其生态里的重要伙伴。Ayar 首席执行官马克·韦德则强调，双方把联发科的串行器解串器和专用芯片设计能力，与 Ayar 的光引擎及量产经验结合起来，给定制加速芯片和交换机硅片提供接口选择。需要说清楚的是：目前宣布的是流片成功，还不是已经向客户批量出货的商用产品，官方也把下一步写成“为客户评估准备第一批硅片”。</p>
+<p>本条放在存储与网络硬件栏，是因为它讨论的是数据中心光互连和共封装光学，而不是手机或端侧系统芯片。不要把它读成联发科发布了新的手机芯片，也不要把它和此前已报道的联发科银团贷款混为一谈。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
       <ul>
-<li>一致：财新、新浪财经、每日经济新闻均报道12月1日开源 DeepInfer 昇腾生产级推理代码，并指向 deepseek-ai/DeepInfer 仓库；均转述其已用于 V4.1 Flash 生产流量的说法。</li>
-<li>差别：财新突出时延、经济性和按闲时价格测算的单卡收入；技术整理文章则强调公开代码目前是离线推理路径，KV 缓存、Prefill/Decode 分离和负载均衡并未包含。</li>
-<li>时间：宣布在12月1日晚间，财新稿件时间为12月2日07:08，属今晨窗口未收。</li>
-<li>待确认：第三方能否复现其生产性能，开源许可证与在线组件补齐计划，官方尚未给出完整说明。</li>
+<li>一致：官方新闻稿与The Register均确认，联发科与Ayar在台积电COUPE平台完成一组OCI-MSA光引擎流片，涵盖第一代、第二代和每波长200G方案，面向NPO/CPO，用于定制加速芯片和交换机。</li>
+<li>细节：流片是迈向客户评估用第一批硅片的节点，而非已经量产出货，以官方表述为准；The Register补充了与铜缆瓶颈、竞争对手以及英伟达CPO交换机已采用COUPE等背景。</li>
+<li>时间：官方署期12月2日，The Register为世界时当天21:00，合上海时间12月3日清晨，属本窗。</li>
 </ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://www.caixin.com/2026-12-02/102510689.html" target="_blank" rel="noopener">财新</a><span class="role">主来源</span></li>
-        <li><a href="https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxcw7326129.shtml" target="_blank" rel="noopener">新浪财经</a><span class="role">次要</span></li>
-        <li><a href="https://github.com/deepseek-ai/DeepInfer/" target="_blank" rel="noopener">GitHub / deepseek-ai/DeepInfer</a><span class="role">官方</span></li>
+        <li><a href="https://www.mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform" target="_blank" rel="noopener">联发科新闻稿</a><span class="role">官方</span></li>
+        <li><a href="https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080" target="_blank" rel="noopener">The Register</a><span class="role">主来源</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>

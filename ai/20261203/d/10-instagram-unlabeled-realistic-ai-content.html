@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DeepSeek 开源昇腾平台生产级推理代码 DeepInfer · IT 行业简报</title>
+<title>Instagram 将限制未标注的逼真人工智能内容进入推荐 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,36 +171,35 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">语言 / 运行时 / 框架</div>
-    <h1>DeepSeek 开源昇腾平台生产级推理代码 DeepInfer</h1>
-    <p class="lede">DeepSeek 12月1日晚开源自研推理框架 DeepInfer 在华为昇腾上的生产级代码，并称相关路径已承接 V4.1 Flash 的大规模线上流量。公开仓库目前以离线推理为主，在线调度等组件并未一并放出。</p>
+    <div class="sec-label">大厂平台政策</div>
+    <h1>Instagram 将限制未标注的逼真人工智能内容进入推荐</h1>
+    <p class="lede">Instagram 12月2日宣布，看起来像真实拍摄、实则由人工智能生成的照片、视频和音频，若未加人工智能标注，将不能进入向新受众的推荐。多次违规的账号，整个主页也可能失去推荐资格。明显风格化或只有轻微修改的内容，不必标注。</p>
     <div class="meta">
-      <span>2026-12-02</span>
+      <span>2026-12-03</span>
       <span class="dot"></span>
-      <span>语言 / 运行时 / 框架</span>
+      <span>大厂平台政策</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>财新12月2日07:08报道，DeepSeek 于12月1日晚开源自研推理框架 DeepInfer 在华为昇腾平台上的生产级推理代码。这一时间靠近今晨简报截稿，属今晨未收、本窗补录。财新转述 DeepSeek 的说法称，此次开源针对核心算子、通信与内存管理、推理流程和任务调度做了系统优化，相关平台已在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，并称推理时延和经济性进入全球第一梯队。开源之后，国内厂商可以在自有昇腾卡上用这套代码部署同等质量的 DeepSeek 模型。财新还提到，按接口闲时价格测算，单卡每小时收入约118元。</p>
-<p>新浪财经、每日经济新闻等12月1日亦报道了同一宣布，并指向官方代码仓库 github.com/deepseek-ai/DeepInfer。仓库简介将其定位为面向 DeepSeek 模型的高性能、大规模推理框架。对打算自行部署的人来说，更关键的是公开代码实际覆盖了哪些环节。七牛云等技术整理文章写到，昇腾环境需要 aarch64 主机和 CANN 9.3 等条件，构建时设置 <code>DEEPINFER_ACCELERATOR=ascend</code> 后运行构建脚本，再执行离线推理示例；同时明确指出，公开版本尚未包含 KV 缓存、Prefill 与 Decode 分离，以及副本负载均衡等在线服务常见组件，因此不能直接当作一套完整的线上推理系统来用。</p>
-<p>把两边合在一起看，更稳妥的理解是：DeepSeek 声称自己内部的昇腾推理路径已经在生产中跑大规模流量，并把其中生产级代码开源出来，供其他厂商对照和部署；但开源包与完整在线服务之间仍有缺口，需要使用方自己补齐缓存、调度和灰度等能力。在美国持续收紧先进人工智能芯片对华出口的背景下，这件事的意义主要在于，国产算力栈上开始出现可核验的生产级推理实现，而不只是演示或评测数字。</p>
-<p>目前 DeepSeek 没有同步发布一份详尽的官方中文新闻稿供对照，财新等报道中的“第一梯队”和单卡收入，均来自公司或记者按接口闲时价格所做的测算，不宜当成独立第三方评测。开源许可证、性能复现数据和完整在线组件是否后续补齐，仍需看仓库和后续说明。</p></div>
+      <div class="body"><p>Instagram 在创作者博客中更新了人工智能生成内容的标注规则。官方给出的判断很直白：如果别人有理由把一段内容误认成真实的照片、视频或录音，就需要加标注。平台将把未正确标注的逼真人工智能内容排除出推荐，使其不容易被推给新的受众；如果创作者反复发布这类未披露内容，其整个主页以及名下内容也可能不再进入推荐。被误判的人可以补充标注，或申请复核。官方同时强调，标注本身是说明性质，并不因为内容被标了“人工智能生成”就降低曝光。</p>
+<p>TechCrunch 于太平洋时间12月2日上午8点（合上海时间12月3日0:00）报道了同一政策，并补充了几处执行细节：平台会在发布前，若文件里带有行业通用的人工智能信号，提前提醒创作者；Instagram 最近还推出了“由相机拍摄”的标签，用于它能够确认是相机拍摄、且只做了裁切、剪辑或亮度调整的内容。明显的卡通、动画等风格化作品，以及只有轻微人工智能修改的内容，不必标注。同一套思路也延伸到 Facebook：Meta 打算用“人工智能生成的主页”取代原来的“人工智能创作者”标签；主动标注的主页不会因此减少曝光，未标注且被识别的主页则可能降低分发并失去推荐资格。</p>
+<p>这项调整针对的是越来越难分辨真假的逼真生成内容，而不是禁止在平台上使用人工智能。对只做风格化创作或后期微调的人，负担相对有限；对靠逼真生成图片或视频做推荐流量的账号，不标注的代价会明显上升。政策如何在不同语言和地区被识别、误伤比例有多高，目前还要看上线后的实际执行，官方没有给出时间表或误判率。</p>
+<p>不要把这条读成 Meta 全面封杀人工智能内容，也不要和昨午已报道的美国家长就学校产品接入 Gemini 起诉谷歌混在一起——后者走的是司法途径，这条是 Instagram 和 Facebook 自己的分发规则。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
       <ul>
-<li>一致：财新、新浪财经、每日经济新闻均报道12月1日开源 DeepInfer 昇腾生产级推理代码，并指向 deepseek-ai/DeepInfer 仓库；均转述其已用于 V4.1 Flash 生产流量的说法。</li>
-<li>差别：财新突出时延、经济性和按闲时价格测算的单卡收入；技术整理文章则强调公开代码目前是离线推理路径，KV 缓存、Prefill/Decode 分离和负载均衡并未包含。</li>
-<li>时间：宣布在12月1日晚间，财新稿件时间为12月2日07:08，属今晨窗口未收。</li>
-<li>待确认：第三方能否复现其生产性能，开源许可证与在线组件补齐计划，官方尚未给出完整说明。</li>
+<li>一致：Instagram 创作者博客与TechCrunch均确认，未标注的逼真人工智能内容将失去推荐资格，多次违规可导致整个主页不再被推荐；风格化和轻微修改不必标注；主动标注本身不降权。</li>
+<li>细节：发布前提醒、相机拍摄标签，以及Facebook将“人工智能创作者”改为“人工智能生成的主页”，以官方说明和TechCrunch转述为准。</li>
+<li>时间：官方署期对应12月2日宣布；TechCrunch为太平洋时间当天上午8点，合上海时间12月3日0点，属本窗。</li>
+<li>待确认：各地生效节奏和误判申诉的实际效果，官方未给数据。</li>
 </ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://www.caixin.com/2026-12-02/102510689.html" target="_blank" rel="noopener">财新</a><span class="role">主来源</span></li>
-        <li><a href="https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxcw7326129.shtml" target="_blank" rel="noopener">新浪财经</a><span class="role">次要</span></li>
-        <li><a href="https://github.com/deepseek-ai/DeepInfer/" target="_blank" rel="noopener">GitHub / deepseek-ai/DeepInfer</a><span class="role">官方</span></li>
+        <li><a href="https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content" target="_blank" rel="noopener">Instagram 创作者博客</a><span class="role">官方</span></li>
+        <li><a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/" target="_blank" rel="noopener">TechCrunch</a><span class="role">主来源</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>

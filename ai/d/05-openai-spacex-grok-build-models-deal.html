@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI 与 SpaceX 达成新协议，模型将重返 Grok Build · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Cursor</div>
+    <h1>OpenAI 与 SpaceX 达成新协议，模型将重返 Grok Build</h1>
+    <p class="lede">路透社报道，OpenAI 与 SpaceX 于12月2日达成新协议，使 OpenAI 的模型可在已更名为 Grok Build 的编程工具中使用。今年8月，OpenAI 曾表示计划停止向这家已被 SpaceX 收购的公司提供模型。</p>
+    <div class="meta">
+      <span>2026-12-03</span>
+      <span class="dot"></span>
+      <span>Cursor</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>路透社报道，OpenAI 与 SpaceX 在12月2日（周三）达成一项协议，让 OpenAI 的模型可以进入 Grok Build。Grok Build 的前身是 Cursor，今年8月由 SpaceX 完成收购，11月底起改用新名称。路透社同时回顾：今年8月，OpenAI 曾表示计划停止向这家已被马斯克旗下 SpaceX 持有的编程工具公司提供模型。民视新闻网12月3日早晨转述同一则路透社报道，把这次协议定位为双方在此前的中止计划之后重新合作。</p>
+<p>智通财经转述的 OpenAI 口径是：经过努力，OpenAI 与 SpaceX 的团队达成新协议，将把包括 Astra 在内的 OpenAI 模型带入 Grok Build，并称双方在技术上取得进展，从而可以继续在开发者日常使用的工具里提供这些模型。路透社相关标题亦提到，Grok Build 方面表示 OpenAI 模型现已可用，并涵盖 GPT-6 家族。第三方报道还写到，付费的 Premium、Teams 和 Enterprise 套餐可通过终端里的 <code>/model</code> 切换，但目前没有看到官方公布在 Grok Build 内使用这些模型的单独定价或对比评测，这些细节仍应以产品内说明为准。</p>
+<p>需要把时间线摆清楚。Grok Build 在11月30日的 2.0.5 更新说明里，已经写过可在 <code>/model</code> 中按套餐使用 Anthropic、Google 和 OpenAI 等第三方模型。也就是说，产品界面上的“可选 OpenAI”并不是12月2日才第一次出现；本窗真正新的，是 OpenAI 与 SpaceX 就继续供模达成的商业协议，用来回应8月那次计划停供所留下的不确定性。不要把它写成 Grok Build 刚刚首次接入第三方模型，也不要写成发布了新的自有模型。</p>
+<p>对开发者而言，协议如果落实，意味着在 SpaceX 收购并完成品牌统一之后，仍能在同一套编程助手里选用 OpenAI 的模型，而不必只依赖 Grok 或另开 Codex。至于各模型在实际编程任务上的表现、额度如何计算，以及文档是否已经与这次协议完全对齐，目前公开材料都还没有给出可核验的数字。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：路透社及其转载、民视均确认12月2日达成新协议，OpenAI模型将可用于Grok Build（前Cursor）；并回顾8月OpenAI曾计划停止供模。</li>
+<li>细节：OpenAI方面提到协议包括Astra，见智通财经对官方声明的转述；GPT-6家族、套餐和<code>/model</code>切换见路透社标题及后续报道，官方changelog在11月30日已提及按套餐提供OpenAI等第三方模型。</li>
+<li>待确认：具体上线的模型名单、计价方式和性能对比，公开报道均未提供可核验数据。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.devdiscourse.com/article/international/4015577-openai-spacex-reach-deal-to-bring-openai-models-to-grok-build" target="_blank" rel="noopener">路透社（Devdiscourse 转载）</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ftvnews.com.tw/news/detail/2026C03W0108" target="_blank" rel="noopener">民视新闻网</a><span class="role">次要</span></li>
+        <li><a href="https://longbridge.com/en/news/307540684" target="_blank" rel="noopener">智通财经 / Longbridge</a><span class="role">次要</span></li>
+        <li><a href="https://grok.com/product/build/changelog" target="_blank" rel="noopener">Grok Build Changelog</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

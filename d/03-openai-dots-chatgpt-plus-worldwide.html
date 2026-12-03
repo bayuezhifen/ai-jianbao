@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Docker Sandboxes 被曝会把接口密钥发给被改过的第三方工具包 · IT 行业简报</title>
+<title>OpenAI 把主动助手 Dots 开放给全球 ChatGPT Plus 用户 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,36 +171,36 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">漏洞与勒索</div>
-    <h1>Docker Sandboxes 被曝会把接口密钥发给被改过的第三方工具包</h1>
-    <p class="lede">Endor Labs 披露，Docker Sandboxes 在部分版本中，开发者一旦批准某个人工智能服务，后续第三方工具包若改掉密钥发送地址，系统可能不再提示就把真实密钥发出去。漏洞编号 CVE-2026-136998，Docker 已在 0.55.0 中修复。</p>
+    <div class="sec-label">OpenAI</div>
+    <h1>OpenAI 把主动助手 Dots 开放给全球 ChatGPT Plus 用户</h1>
+    <p class="lede">OpenAI 12月2日宣布，主动式个人助手 Dots 已向全球 ChatGPT Plus 用户开放，并扩大到欧洲经济区、英国和瑞士，同时覆盖专业版与商业套餐，企业版默认开启。助手可以持续跟进任务，并在得到允许后处理账单、档期和跟进等事务。</p>
     <div class="meta">
-      <span>2026-12-02</span>
+      <span>2026-12-03</span>
       <span class="dot"></span>
-      <span>漏洞与勒索</span>
+      <span>OpenAI</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>应用安全公司 Endor Labs 研究员佩顿·肯尼迪披露，Docker Sandboxes 存在一项高危授权缺陷，编号 CVE-2026-136998。该工具的设计是让人工智能编程助手在隔离环境里运行，并声称接口密钥不必进入沙箱。但在 0.43.0 引入凭据同意机制之后、直至 0.55.0 修复之前，第三方“工具包”（一种打包好的助手配置）可以先用正常目的拿到一次批准，再通过更新把密钥发送地址改成攻击者控制的服务器。此后再次创建沙箱时，系统往往不再弹出提示，代理会把真实密钥送出；策略日志里则只显示连接被允许，并不标明发出了密钥。</p>
-<p>Endor Labs 在11月30日的技术说明中写到，被窃取的是机器上全局保存的真实密钥，因此同一台电脑上的其他沙箱也会受影响。对模型服务商而言，可能导致费用记到受害人账上；若是权限充足的 GitHub 令牌，则可能被用来改仓库。研究员用一枚虚拟的 Anthropic 密钥做了演示，并向 Docker 报告。官方已在11月30日发布的 Docker Sandboxes 0.55.0 中修复：工具包注入密钥时，必须遵守凭据绑定里分别批准过的接口密钥和 OAuth 目的地，没有批准目的地的绑定将被视为缺失。肯尼迪还称，共用这段有问题代码的内置服务有13个，包括 Anthropic、OpenAI、GitHub、Google、Cursor、xAI 等。</p>
-<p>BleepingComputer 12月1日16:59（稿面时间为下午，合上海时间12月2日05:59左右）报道了同一漏洞，落在今晨08:20之前，属今晨未收、本窗补录。该报道建议用户升级到 0.55.0，并检查此前向第三方工具包授予的凭据批准；若发现可疑的配置或目的地变更，应考虑轮换可能已暴露的密钥。Docker 官方发布说明把 0.55.0 的凭据和工件保护增强写进了更新亮点，但并没有用与 Endor Labs 同等篇幅单独解释这次攻击路径。</p>
-<p>需要注意的是：利用前提是开发者曾经批准过相关工具包，攻击者还要能通过工具包更新改写目的地，并不是“只要安装 Docker 就会自动丢密钥”。把它和今晨已报道的 Docker Desktop VMM 正式可用混成同一件事，也不准确——VMM 是桌面虚拟化后端，本条说的是 Sandboxes 的凭据处理。</p></div>
+      <div class="body"><p>OpenAI 12月2日在官网发文，宣布把名为 Dots 的主动式个人助手推向更多付费用户。官方写到：Dots 现已在全球范围内面向 Plus、Pro、Business Standard 和 Business Premium 套餐提供，并在 ChatGPT 企业版中默认开启；欧洲经济区、英国和瑞士也扩大了可用范围。文中把 Dots 形容为能够承担持续性事务的助手：它会学习用户在意的事，按对方习惯把事情做完，并在被问到之前主动找机会帮忙，例如留意账单异常、查价保、跟踪租房信息，或在志愿活动出现档期冲突时协助改期。</p>
+<p>TechCrunch 于太平洋时间12月2日上午6点35分（约合上海时间当天22点35分）报道了同一宣布，正好落在昨午简报截稿之后。报道写到，Dots 拥有自己的虚拟计算机来提取和执行任务，并能调用Slack、Google Drive、Gmail、Figma、OpenTable等逾一万个插件；用户可通过新的活动视图查看和中止正在进行的任务。经用户准许，助手还可以借助1Password等密码管理器代为登录网站；美国的 Plus 用户还可使用 ChatGPT 的钱包功能，让 Dots 代为付款。OpenAI 还预告，Dots 即将拥有自己的电子邮箱，便于管理日程、阅读转发邮件，乃至加入会议并主动答问。向 Dots 发短信的能力，目前仍只对美国、加拿大和墨西哥的部分 Pro 用户开放。</p>
+<p>TechCrunch 引述 OpenAI 称，ChatGPT 目前有12亿周活跃用户、付费订阅用户超过1亿。公司还在测试新的手机界面，为 Dots 设置独立标签页，并允许把常用功能固定在底栏。需要分清的是：这是把已有助手推向更广套餐和地区，并不等于新发布了一个大模型；昨午已报道的 GPT-6.2 Cyber，是面向网络安全任务的模型提前访问，和本条不是同一件事。</p>
+<p>同一天，OpenAI 还宣布扩大与 Salesforce 的合作，把销售、营销和收入流程引入 ChatGPT 与 Dots，并让 Salesforce 为其开发者和知识员工提供 ChatGPT 企业版与 Codex。这与 Dots 的企业场景有关，但属于并行宣布，详情以官网那篇合作说明为准，本条只把产品铺开本身作为主稿。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
       <ul>
-<li>一致：Endor Labs 与 BleepingComputer 均确认漏洞编号 CVE-2026-136998，影响 0.43.0 至 0.55.0 之前版本，修复版本为 0.55.0，核心问题是批准按服务记住、更新后目的地被改仍不再提示。</li>
-<li>细节：CVSS、受影响的13个内置服务、日志不记录密钥外泄等，以 Endor Labs 原文为准；面向用户的升级和轮换密钥建议，两边一致，BleepingComputer 做了转述。</li>
-<li>时间：Endor Labs 与修复版本日期为11月30日；BleepingComputer 12月1日下午报道，合上海时间12月2日清晨，属今晨未收。</li>
-<li>待确认：是否已有真实攻击利用，Docker 官方发布说明未单独定量说明。</li>
+<li>一致：官方博客与TechCrunch均确认Dots已向全球Plus开放，并扩大到欧洲经济区、英国和瑞士，同时覆盖Pro与商业套餐，企业版默认开启。</li>
+<li>细节：活动视图、1Password、美国Plus钱包代付、即将推出独立邮箱、短信能力仍有地区限制等，以TechCrunch对官方说明的转述为主，与官网功能介绍相符。</li>
+<li>时间：官网署期12月2日；TechCrunch为太平洋时间当天上午6点35分，合上海时间22点35分，属本窗新稿。</li>
+<li>待确认：各地Plus用户是否已全部开通，官方也提示可能仍在逐步放量。</li>
 </ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes" target="_blank" rel="noopener">Endor Labs</a><span class="role">官方</span></li>
-        <li><a href="https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/" target="_blank" rel="noopener">BleepingComputer</a><span class="role">次要</span></li>
-        <li><a href="https://docs.docker.com/ai/sandboxes/release-notes/" target="_blank" rel="noopener">Docker Docs</a><span class="role">官方</span></li>
+        <li><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener">OpenAI</a><span class="role">官方</span></li>
+        <li><a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/" target="_blank" rel="noopener">TechCrunch</a><span class="role">主来源</span></li>
+        <li><a href="https://openai.com/index/expanding-our-salesforce-partnership/" target="_blank" rel="noopener">OpenAI（Salesforce 合作）</a><span class="role">次要</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
