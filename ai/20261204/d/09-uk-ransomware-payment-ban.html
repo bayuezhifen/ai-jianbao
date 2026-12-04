@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英国宣布将禁止公共部门与关键基础设施支付赎金 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>英国宣布将禁止公共部门与关键基础设施支付赎金</h1>
+    <p class="lede">英国内阁办公厅 12月3日宣布，将在本月稍后公布的国家网络行动计划中，禁止学校、地方议会、医院以及发电、交通等关键基础设施向勒索软件犯罪团伙支付赎金，并要求大中型私营企业必须报告攻击。</p>
+    <div class="meta">
+      <span>2026-12-04</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>英国内阁办公厅与安全大臣丹·贾维斯 12月3日联合发布新闻稿，预告将在本月稍后出台的国家网络行动计划里，推出据称尚属首次的勒索软件赎金禁令。BleepingComputer 于当天 06:33 报道，按该站常用的美东时间折算，约合上海时间 19:33，落在本窗。需要先把性质说清楚：这是政府公布的立法与政策意向，计划将通过国家安全法案推进，还不是已经生效的禁令。</p>
+<p>禁令覆盖公共部门，新闻稿点名学校、地方议会和医院；关键国家基础设施提供方，从发电厂到交通枢纽，也将被完全禁止支付赎金。与此同时，大中型私营企业将被要求必须向政府报告勒索软件攻击，以便执法和情报部门掌握案情。未被强制报告的企业，政府仍鼓励自愿报送。官方称，过去一年已有 300 多家机构通过 Report Fraud 机制主动报告。</p>
+<p>贾维斯在声明中说，勒索软件攻击直接威胁国家安全，打乱日常生活，也危及公共安全；政府希望借此让英国成为更难下手的目标，迫使犯罪团伙重新考虑是否攻击关键服务。新闻稿把这套措施与部委近日公布的一起网络事件放在一起写：英国工作和养老金部刚宣布遭遇网络入侵，官方目前不认为那是勒索软件攻击，但用它说明威胁的现实性。</p>
+<p>资金和支持也写进了同一份材料。禁令将配套向中小企业提供 9000 万英镑，用于获取国家网络安全中心的防护和应急支持；向执法部门报告的企业还可得到专门的网络官员协助。这是在预算已公布的 1.54 亿英镑网络防御安排之上的补充，后者还包括 6000 万英镑的国家级“网络之盾”，以及设在曼彻斯特、用于培养政府和人工智能安全人才的卓越中心。官方同时写明，这些安排落实的是去年公开咨询后的承诺，当时多数反馈支持政府采取行动。</p>
+<p>BleepingComputer 的转述与内阁新闻稿一致，并回顾了近年英国公共机构与零售商遭遇的勒索软件事件。对国际勒索软件生态来说，这是主要经济体里较为明确的一次“公共部门和关键基础设施不得付钱”的政策宣示。真正的效果仍取决于法案条款、例外情形、执行方式和配套救援是否到位，这些要等本月的国家网络行动计划文本才能核对。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：禁止公共部门和关键基础设施支付赎金、大中型企业强制报告、本月稍后公布国家网络行动计划、经由国家安全法案推进，官方新闻稿与 BleepingComputer 一致。</li>
+<li>数字：中小企业 9000 万英镑、预算中的 1.54 亿英镑和其中 6000 万英镑“网络之盾”，以内阁新闻稿为准；BleepingComputer 对预算部分的转述与此相符。</li>
+<li>范围：这是即将提出的计划，不是即日生效的法律；工作和养老金部事件被官方排除在勒索软件之外，只作威胁背景。</li>
+<li>待确认：国家网络行动计划的完整文本、禁令例外、处罚机制，以及强制报告的具体门槛。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban" target="_blank" rel="noopener">英国内阁办公厅</a><span class="role">官方</span></li>
+        <li><a href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/" target="_blank" rel="noopener">BleepingComputer</a><span class="role">主来源</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

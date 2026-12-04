@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚马逊要求 AI 玩具预审上架，并下架多数未批准的儿童聊天玩具 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">大厂平台政策</div>
+    <h1>亚马逊要求 AI 玩具预审上架，并下架多数未批准的儿童聊天玩具</h1>
+    <p class="lede">亚马逊要求销售人工智能玩具的商家必须事先获得批准，并正在下架多数未批准、面向儿童的聊天玩具。The Verge 于 12月3日晚间报道；NBC News 已在 12月2日率先披露，属昨晨窗口但当时未收，本窗按晚间跟进补录。</p>
+    <div class="meta">
+      <span>2026-12-04</span>
+      <span class="dot"></span>
+      <span>大厂平台政策</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>The Verge 在世界时 12月3日 16:24（约合上海时间 4 日 00:24）报道，亚马逊正在收紧人工智能玩具的销售规则：商家须事先获得批准才能上架，美国公共利益研究集团教育基金称，亚马逊已“在很大程度上推进”移除网站上多数未经批准、面向儿童的聊天玩具。NBC News 的报道更早，署期为美东时间 12月2日 12:58，约合上海时间 3 日 01:58，本应落在昨晨窗口，但当时两期简报都未收录；本窗按 The Verge 的跟进补记，并注明首发时间。</p>
+<p>政策调整的直接背景，是多家机构对这类会说话的玩具做了测试。美国公共利益研究集团教育基金、NBC News 以及 Common Sense Media 下属的青少年人工智能安全研究所都发现，部分产品会和测试者谈论色情、不当或危险话题，包括毒品、政治、癖好，以及如何点燃火柴、磨刀和寻找药片。The Verge 的标题据此写了更刺眼的测试内容。亚马逊发言人萨米·布里尔对 The Verge 说，公司致力于儿童和家庭安全，品牌在商店销售人工智能玩具必须预先获批，并满足额外的安全和隐私要求；公司也支持行业为这项技术加上适当的护栏。</p>
+<p>NBC News 补充了审批要求的要点：通过筛选流程，遵守适用的隐私和设计法律，并具备内容过滤、家长控制和查阅、删除儿童数据等能力。它还写明，亚马逊把这套原先用于灭火器、汽车轮胎和救生衣等特定类目的预审，扩展到整个人工智能玩具市场；面向成人的人工智能伴侣产品仍可继续在平台销售。也就是说，这次动作针对的是儿童向聊天玩具，而不是把所有生成式产品从商城撤下。</p>
+<p>零售端的压力也在同步上升。The Verge 写道，纽约上周签署法案，五年内禁止向儿童销售和分发人工智能玩具；由 Fairplay、Set@16 和 Alliance 4 Children 牵头的 155 个儿童安全组织最近联名致信，要求亚马逊、eBay 等网络市场在产品被证明安全之前下架此类商品。Fairplay 相关负责人对亚马逊的下架表示欢迎，同时认为保护儿童的工作仍有很长的路。截至 The Verge 发稿，eBay 尚未回应这封联名信。</p>
+<p>需要分开看的是：亚马逊的新规则是平台政策，纽约的五年禁令是州立法，二者同时出现在同一新闻周期，但并不是同一项措施。目前公开材料没有给出已下架的完整商品清单，也没有披露审批通过的具体技术标准，执行效果还要看后续清单和抽查。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：预审上架、正在移除多数未批准的儿童向聊天玩具、成人向产品仍保留，The Verge 与 NBC News 一致。</li>
+<li>时间：NBC News 为首发（12月2日 12:58 美东，合上海时间 3 日 01:58，昨晨窗口未收）；The Verge 为 12月3日 16:24 世界时的跟进，落在本窗。</li>
+<li>补充：把预审从灭火器、轮胎、救生衣等类目扩到人工智能玩具，来自 NBC News；纽约五年禁令和 155 个组织联名信，The Verge 写得更完整。</li>
+<li>待确认：已下架商品的完整范围、审批技术标准，以及 eBay 等其他平台是否跟进。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns" target="_blank" rel="noopener">The Verge</a><span class="role">主来源</span></li>
+        <li><a href="https://www.nbcnews.com/tech/tech-news/amazon-tightens-ai-toy-rules-nbc-news-tests-rcna612342" target="_blank" rel="noopener">NBC News</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
