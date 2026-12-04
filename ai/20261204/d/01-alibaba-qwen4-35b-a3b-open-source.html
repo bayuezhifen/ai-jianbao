@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SiPearl 与 Axelera 推出欧洲“主权”AI 服务器，数日内开始交付 · IT 行业简报</title>
+<title>阿里千问开源 Qwen4-35B-A3B，原生多模态并支持百万上下文 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,36 +171,38 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">CPU / 服务器</div>
-    <h1>SiPearl 与 Axelera 推出欧洲“主权”AI 服务器，数日内开始交付</h1>
-    <p class="lede">法国 CPU 设计公司 SiPearl 与荷兰加速器公司 Axelera AI 12月3日宣布，推出据称是欧洲首款主权人工智能专用服务器，采用 SiPearl 的 Rhea1 处理器和 Axelera 的 Europa 加速卡。官方称首批将在数日内交付。</p>
+    <div class="sec-label">行业</div>
+    <h1>阿里千问开源 Qwen4-35B-A3B，原生多模态并支持百万上下文</h1>
+    <p class="lede">阿里千问团队12月4日开源 Qwen4 系列首款中小尺寸模型 Qwen4-35B-A3B。它采用混合专家架构，原生支持文本、图像和视频输入，上下文窗口达 100 万 token，权重以 Apache 2.0 协议在魔搭社区和 Hugging Face 发布。</p>
     <div class="meta">
       <span>2026-12-04</span>
       <span class="dot"></span>
-      <span>CPU / 服务器</span>
+      <span>行业</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>SiPearl 与 Axelera AI 在 12月3日的联合新闻稿中宣布，双方推出一款面向公共机构和企业的人工智能专用服务器，并称之为欧洲首款“主权”产品。新闻稿署地为巴黎和荷兰埃因霍温。The Register 于世界时当天 20:27 报道，约合上海时间 12月4日 04:27，属于本窗。双方称，这款机器让用户对人工智能方案拥有完整的所有权和控制权，并降低对非欧洲技术的依赖。</p>
-<p>发布场合是在巴黎爱丽舍宫举行的 Tech Creators Summit。新闻稿写明，峰会由荷兰首相罗布·耶滕和法国总统埃马纽埃尔·马克龙共同主持，于“昨天”举行，也就是 12月2日。产品本身的正式对外说明则落在 3 日的新闻稿和随后的媒体报道里。</p>
-<p>技术组合方面，官方介绍采用 SiPearl 第一代处理器 Rhea1，搭配 Axelera 的 Europa 加速卡。新闻稿在公司简介中写到，Rhea1 具备 80 个 Arm Neoverse V1 核心，晶体管数约为 610 亿。The Register 进一步写明，系统使用四块通过 PCIe 连接的 Europa 推理加速卡，官方宣称单卡性能为 629 TOPS、功耗 45 瓦。这些性能数字目前主要来自厂商口径和行业媒体转述，本篇不把它折算成与英伟达产品的直接对比结论。</p>
-<p>供货节奏是这次宣布里最具体的部分。官方说，作为主权平台方案的一部分，首批将在数日内交付；从 2027 年起，该服务器将在欧洲和国际市场更广泛供货。The Register 的表述与此一致，并提醒：Rhea1 所用的 Arm 核心架构可以追溯到 2020 年，把“有竞争力”说得过满可能并不恰当。Axelera 首席执行官法布里齐奥·德尔马费奥强调，加速卡应能与多种处理器搭配，让客户自己决定计算跑在哪、由谁控制；SiPearl 创始人菲利普·诺通则把此次合作视为两家欧洲无晶圆厂芯片公司共同把产业做大的例子。</p>
-<p>“主权”在这里指的是设计和供应链尽量位于欧洲，从而为敏感负载提供多一个选择，而不是已经在性能或生态上取代现有主流加速器。首批交付是否如期、以及 2027 年广泛供货时的配置和软件栈，都还有待观察。</p></div>
+      <div class="body"><p>阿里千问团队在12月4日开源了 Qwen4 系列的首款中小尺寸模型 Qwen4-35B-A3B。Hugging Face 上的介绍文章时间戳为世界时 00:00，约合上海时间 08:00，紧挨今晨 08:20 简报的截稿点；第一财经和 IT之家的报道分别在当天 10:23 和 10:22 发出。今晨期次未收入这条，本窗按开源当日稿补录，并纳入上午的中文报道。</p>
+<p>按照 Hugging Face 与千问团队的说明，这是一款原生多模态的混合专家模型：主体参数约 350 亿，每次推理激活约 38 亿参数，另有约 205 亿的逐层 n-gram 嵌入参数，合计约 560 亿。它接受文本、图像和视频输入，输出文本，并提供 100 万 token 的原生上下文窗口。中文报道常写成“每次推理仅激活 3B”，与英文技术说明里的约 38 亿并不完全相同，更精确的口径应以模型卡片为准。</p>
+<p>第一财经和 IT之家转述官方介绍称，部分能力可与参数规模大得多的 Qwen3.8-Flash 相比，并在多数评测中超过同等量级的 Inkling2 Mini 以及稠密模型 Qwen3.8-27B。这些对比目前都来自官方或官方授权的发布材料，第三方尚未公布可复核的完整评测表。发布说明同时强调，量化版本可以在单卡环境运行，并面向长文档分析、高并发在线服务、企业知识库和端侧部署等场景。</p>
+<p>生态方面，Hugging Face 写道，已与千问团队合作，在 Transformers、llama.cpp、vLLM、SGLang、MLX 以及其推理服务上提供首日支持，并提供 BF16、FP8 和 GGUF 等量化版本。开源采用 Apache 2.0 协议，第一财经明确写道，全球开发者、科研机构和企业均可免费下载、部署和商用。这比一些只允许研究使用、或对商用另设条款的开放权重模型更宽松，也是这条消息会被归到开源和行业两侧同时关注的原因。</p>
+<p>Qwen4 的完整系列显然还没有一次出齐，眼下落地的是这款强调端侧和中小规模部署的模型。对开源模型用户来说，值得先看三件事：激活参数与总参数带来的实际显存开销、百万上下文在常见推理框架里能否跑稳，以及官方给出的对比成绩能否被独立复现。在这些问题有答案之前，不宜只凭“激活 3B 就接近千亿模型”的宣传句来判断它的位置。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
       <ul>
-<li>一致：12月3日宣布、Rhea1 加 Europa、数日内首批交付、2027 年起更广泛供货，以及爱丽舍宫峰会背景，官方新闻稿与 The Register 一致。</li>
-<li>来源分层：80 核与约 610 亿晶体管来自新闻稿对 SiPearl 的介绍；四卡 PCIe、629 TOPS 和 45 瓦来自 The Register 对产品规格的转述。</li>
-<li>保留：The Register 对“有竞争力”的质疑，以及 Arm Neoverse V1 核心年代较老的背景，属于评论，已与事实陈述分开。</li>
-<li>待确认：首批客户与交付数量、软件栈完整程度，以及 Titania 下一代加速卡的实际进度（The Register 将其作为后续规划提及，并非本次已交付配置）。</li>
+<li>一致：模型名称、Apache 2.0、魔搭社区与 Hugging Face 同时上线、原生多模态和百万上下文，中英文报道与发布说明相符。</li>
+<li>分歧：中文稿多写“每次推理仅激活 3B”；Hugging Face 写的是约 38 亿激活参数，另计约 205 亿逐层嵌入。本篇采用后者，并标明中文常见写法。</li>
+<li>来源层级：与 Qwen3.8-Flash、Inkling2 Mini、Qwen3.8-27B 的对比，目前主要来自官方介绍和中文科技报道转述，未见独立评测全文。</li>
+<li>时间：Hugging Face 署期世界时 12月4日 00:00（上海时间 08:00）；第一财经 10:23、IT之家 10:22。今晨未收，本窗补录。</li>
 </ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://sipearl.com/wp-content/uploads/2026/12/PR_SiPearl_Axelera_Ai_first_AI_European_server_VEN.pdf" target="_blank" rel="noopener">SiPearl / Axelera 联合新闻稿</a><span class="role">官方</span></li>
-        <li><a href="https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408" target="_blank" rel="noopener">The Register</a><span class="role">主来源</span></li>
+        <li><a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">Hugging Face 博客</a><span class="role">官方</span></li>
+        <li><a href="https://www.yicai.com/news/103467754.html" target="_blank" rel="noopener">第一财经</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ithome.com/1/036/777.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">Hugging Face 模型页</a><span class="role">官方</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
