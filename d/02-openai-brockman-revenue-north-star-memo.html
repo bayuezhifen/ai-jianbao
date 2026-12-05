@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI 内部备忘录把营收定为最重要经营指标，为上市做准备 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">OpenAI</div>
+    <h1>OpenAI 内部备忘录把营收定为最重要经营指标，为上市做准备</h1>
+    <p class="lede">彭博社、CNBC 看到总裁布罗克曼周四发给员工的备忘录：公司把“按时间折现的营收”作为首要指标，不再以周活跃用户为业务核心；免费与低价档会保留，同时加强订阅和广告。稿件于上海时间 5 日凌晨见报，今晨未收。</p>
+    <div class="meta">
+      <span>2026-12-05</span>
+      <span class="dot"></span>
+      <span>OpenAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>OpenAI 总裁格雷格·布罗克曼在周四上午发给员工的备忘录里写到，公司即将面对上市公司那种更严格的审视，最重要的经营指标将是营收总额，并把它落到“按时间折现的营收”上，而不是周活跃用户。彭博社最先报道备忘录内容，时间为美东 4 日 14:08，合上海时间 5 日 03:08；CNBC 随后在美东 15:04（合 05:04，后更新至 15:51）跟进，两家都看到了原文。今晨简报未收录，本窗补上。</p>
+<p>布罗克曼的意思并不复杂：同样一笔营销或算力开支，如果在一个地区更能增加周活跃用户、在另一个地区更能带来可预期的未来收入，在其他条件相近时，应优先后者。他还写到，员工应直接盯住营收，而不是还要再转一道才能变成收入的“替代指标”。备忘录强调，要适应与“办一家纪律严明的公司”相符的压力，同时挡住那些妨碍使命的压力；提高算力效率，是为了把更多算力用到能产生收入的地方。</p>
+<p>免费和低价的 ChatGPT 不会取消。布罗克曼说，公司相信能力最终应让更多人用得起，但把营收放在前面，有时会先为愿意付费的个人和机构做出新能力，再设法把成本降下来、推向更广的用户。广告会被用来带动收入，并改善订阅转化。在项目节奏上，他认为“两年在人工智能领域已经很长”，多数项目应放到大约六个月的时间范围内；长期押注仍会保留，例如用人工智能辅助药物研发，而“最稳定的投入”仍是通用推理模型，因为公司把它视为未来两年收入的根基。</p>
+<p>同一新闻周期里，《华尔街日报》报道称，OpenAI 第四季度内部营收目标没有达到：截至 11 月底，年化营收仍约 500 亿美元，大约低于内部目标两成，并被认为是科技股周五下跌的原因之一。彭博社和 CNBC 都转述了这一数字。OpenAI 发言人则回应说，企业业务的年化收入在第三季度翻了一番，广告业务在迅速放大，网络安全等新的商业机会也在打开，技术的经济潜力仍处于很早的阶段。公司已在今年 6 月向美国证交会秘密提交招股书，管理层把上市时间望向 2027 年。</p>
+<p>需要分清的是：备忘录是内部管理口径的调整，并不等于已经公布发行价或确定上市日；500 亿美元和“低于目标两成”来自《华尔街日报》的转述，不是公司在备忘录里自己给出的正式财报。后续仍要看它是否把付费产品、广告和效率措施写进对外部的正式披露。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：彭博社与 CNBC 均确认看到布罗克曼备忘录，核心表述为营收总额成为最重要经营指标，并以“按时间折现的营收”为指引；免费与低价档保留，同时加码广告和订阅。</li>
+<li>时间：彭博社稿件标注美东 4 日 14:08，合上海时间 5 日 03:08；CNBC 初发 15:04、更新 15:51，均早于今晨 08:20，属今晨未收。</li>
+<li>营收缺口：约 500 亿美元年化营收、低于内部目标约两成，两家均转述《华尔街日报》，并非备忘录原文。OpenAI 发言人强调企业收入翻倍和广告增长，未直接确认缺口幅度。</li>
+<li>待确认：上市仍是“预计 2027 年”、秘密递交招股书，没有新的官方时间表；“有时先为付费用户做出新能力”是方向性表述，没有对应具体产品排期。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://finance.yahoo.com/technology/ai/articles/openai-tells-staff-target-revenue-190843411.html" target="_blank" rel="noopener">Bloomberg（Yahoo Finance 转载）</a><span class="role">主来源</span></li>
+        <li><a href="https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html" target="_blank" rel="noopener">CNBC</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
