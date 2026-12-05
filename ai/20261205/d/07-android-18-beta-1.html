@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>谷歌向 Pixel 推送 Android 18 首个测试版，平台稳定目标定在明年 2 月 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面</div>
+    <h1>谷歌向 Pixel 推送 Android 18 首个测试版，平台稳定目标定在明年 2 月</h1>
+    <p class="lede">谷歌于12月4日向符合条件的 Pixel 机型推送 Android 18（API 级别 38）首个测试版，并以大约两周一次的节奏更新，同时与 Android 17 的 QPR3 测试并行。官方把平台稳定节点定在 2027 年 2 月。9to5Google 报道时间为太平洋时间 12:00，合上海时间 5 日 04:00。</p>
+    <div class="meta">
+      <span>2026-12-05</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>谷歌在12月4日的开发者博客中宣布，Android 18 首个测试版开始推送，这是年度主要 SDK 版本，API 级别为 38，也是计划中唯一包含 NDK 更新、并带有预告性应用兼容性变化的发行。测试计划大约每两周通过空中下载提供新功能、接口和稳定性修复，并与仍在收尾的 Android 17 QPR3 测试并行。官方把平台稳定节点定在明年 2 月，届时 SDK 与 NDK 接口和面向应用的行为将大体冻结，开发者还有数月时间做适配。9to5Google 报道时间为太平洋时间 12:00，合上海时间 5 日 04:00。</p>
+<p>Beta 1 里较醒目的，是继续收紧后台内存。当应用进程在没有可见界面的情况下运行服务时，系统会按服务角色和设备内存施加“软限制”：越过限制并不会直接把应用杀掉，而是由内核回收较冷的文件页，并把闲置的私有内存页压缩进交换空间。前台可见的界面，包括分屏和画中画，以及摄像、麦克风、通话这类实时采集和通信服务，不在限制之列。官方还提到，ART 默认改为按时间触发垃圾回收，并让所有应用使用无锁的消息队列；依赖反射读取消息队列私有字段的旧代码，在新系统上可能取到空值。</p>
+<p>其余变化包括照片选择器支持行内相机入口、新的系统输入输出接口，以及桌面窗口和自适应界面的继续打磨。对应用开发者来说，这是一次需要认真看行为变更清单的大版本，而不是只能在模拟器里点开玩玩的预览。9to5Google 和开发者文档还写明，符合条件的机型从 Pixel 7 系列到 Pixel 11 系列，Pixel 6 系列不在支持名单里。用户可在 Android Beta 页面登记接收推送，也可以刷写相应工厂镜像；刷写前应备份数据。</p>
+<p>谷歌计划在 Android 18 正式版之后继续按季度更新，但明确说，预计在明年第二季度的那一档才会再引入计划中的应用破坏性变化。换句说话，眼下这个测试通道的重点，是让开发者尽早碰到内存限制、运行时校验和照片选择器等接口变化。正式版的准确月份尚未公布，仍要以 2 月的平台稳定节点和后续发布说明为准。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：12 月 4 日发布 Beta 1、约两周更新一次、与 Android 17 QPR3 测试并行、平台稳定目标为 2 月、API 级别 38，官方博客与 9to5Google 相符。</li>
+<li>功能要点：后台服务软内存限制、ART 按时间触发垃圾回收、无锁消息队列、照片选择器增强，均来自官方说明；机型范围（Pixel 7 至 Pixel 11，不含 Pixel 6 系列）来自此前检索到的开发者页面与 9to5Google。</li>
+<li>时间：官方博客署期 12 月 4 日；9to5Google 时间为太平洋时间 12:00（上海时间 5 日 04:00）。</li>
+<li>待确认：正式版发布月份尚未公布；软限制在后续测试版中的具体数值和回调细节，仍会继续调整。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://developer.android.com/blog/posts/the-first-beta-of-android-18" target="_blank" rel="noopener">Android Developers Blog</a><span class="role">官方</span></li>
+        <li><a href="https://9to5google.com/2026/12/04/android-18-beta-1-pixel/" target="_blank" rel="noopener">9to5Google</a><span class="role">主来源</span></li>
+        <li><a href="https://developer.android.com/about/versions/18/get" target="_blank" rel="noopener">Android 18 获取说明</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

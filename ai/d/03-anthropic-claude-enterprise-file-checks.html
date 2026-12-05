@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>比利时安全公司 Aikido 完成 3.7 亿美元 C 轮融资，估值 40 亿美元 · IT 行业简报</title>
+<title>Anthropic 为企业版 Claude 推出上传文件预检，安全接口可在存储前拦截 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,36 +171,35 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">行业</div>
-    <h1>比利时安全公司 Aikido 完成 3.7 亿美元 C 轮融资，估值 40 亿美元</h1>
-    <p class="lede">总部位于比利时的 Aikido Security 宣布完成 3.7 亿美元 C 轮融资，估值 40 亿美元，成为欧洲估值最高的网络安全创业公司。TechCrunch 稿件时间为太平洋时间12月3日 8:27，合上海时间 4 日 00:27，今晨未收，本窗补录。</p>
+    <div class="sec-label">Claude / Anthropic</div>
+    <h1>Anthropic 为企业版 Claude 推出上传文件预检，安全接口可在存储前拦截</h1>
+    <p class="lede">Anthropic 于12月4日宣布，Claude 企业版的推理钩子新增测试版“文件检查”：组织自建的安全接口可在文件写入前根据元数据、微软敏感度标签或内容决定放行或拒绝。该功能默认关闭。</p>
     <div class="meta">
-      <span>2026-12-04</span>
+      <span>2026-12-05</span>
       <span class="dot"></span>
-      <span>行业</span>
+      <span>Claude / Anthropic</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>Aikido Security 在12月3日宣布完成 3.7 亿美元 C 轮融资，投后估值 40 亿美元。TechCrunch 报道的发布时间为太平洋时间当天 8:27，合世界时 16:27、上海时间 12月4日 00:27，属于今晨窗口但 08:20 期次未收入，本窗补录。公司官方博客同步发布了融资说明。这轮融资由既有投资方、美国私募股权公司 PSG Equity 领投，新加入的投资方包括阿布扎比投资局旗下子公司、Teachers’ Venture Growth、Headline 和 Macquarie Capital Venture Capital。</p>
-<p>TechCrunch 写道，Aikido 的估值较今年 1 月的 10 亿美元提高了三倍，累计融资达到 4.55 亿美元。这家 2022 年成立、总部位于比利时的公司做的是面向开发者的统一安全平台，把代码、云和应用程序的漏洞发现与修复放在同一套产品里，竞争对手包括 Snyk、Semgrep 和 Endor Labs。联合创始人兼增长官 Madeline Lawrence 在博客中的表述是：检测正在变成通用能力，真正要紧的指标是修复速度。</p>
-<p>公司给出的经营数字是：全球使用团队超过 20 万，比 1 月的 10 万增加一倍；客户包括丰田、Revolut、Deel、Lovable 和 Niantic。TechCrunch 转引《金融时报》称，自 1 月以来收入增长了 400%，接近 1 亿美元。这些增速数字并未在这篇报道里附上可独立核对的财务报表，应视为公司口径，并经由财经媒体转述。</p>
-<p>新资金的用途也写得很具体：扩大企业云、终端和员工安全相关产品，并把人数从 400 多人增加到明年的 700 人以上，同时通过招聘和收购补强技术能力。对开发者安全和软件供应链市场来说，这是欧洲公司里少见的高估值一轮，也把“用同一套系统把发现漏洞到完成修复的时间压下去”当成了融资叙事的核心。</p>
-<p>需要保持距离的是估值和收入增速。40 亿美元的估值建立在公司所述的用户量和接近 1 亿美元收入之上，而修复自动化究竟能把漏洞窗口缩短多少，目前主要是公司自己的主张。接下来要看的，是企业级产品能否支撑更高的客单价，以及并购计划会不会改变它现在相对聚焦的开发者安全路线，把产品线拉得过宽，难以立刻验证。</p></div>
+      <div class="body"><p>Anthropic 在12月4日的产品更新中宣布，推理钩子（Inference hooks）新增测试版文件检查，面向 Claude 企业版。开通后，组织可以把上传文件先送到自己的安全接口：接口能看到文件的基本信息、微软敏感度标签，也可以检查文件内容，并在 Claude 存储这些文件之前选择放行或拒绝。官方更新说明，目前覆盖 claude.ai 里的聊天和经典项目上传。</p>
+<p>这项能力默认关闭，必须由 Owner 在组织设置的“数据与隐私 / 推理钩子”里打开“检查文件”。也就是说，它不是对所有企业客户自动生效的新门槛，而是把拦截点前移到存储之前，交给客户自己的安全策略来做决定。官方文档还划了一圈范围：Claude Code、Cowork、云端会话、Files API，以及把抽取后的文本直接当作消息正文发送等情况，并不在这次预检覆盖之内。企业如果只打开开关、却以为所有入口都已被拦住，就会出现空隙。</p>
+<p>这与几天前已经转正的敏感度标签拦截是同一方向上的不同步骤。12 月 2 日，Anthropic 把按微软 Purview 标签阻止读取的能力升为正式版，主要用于微软 365 连接器和 Office 插件，而且是“尽力而为”。4 日这条则把关口放到上传落地前，针对的是企业把内部文件丢进 Claude 时的第一公里。两者可以一起用，但不能互相替代。</p>
+<p>对企业安全团队来说，有意义的是“存下来之前就能拒绝”，而不是事后再删。不过测试版意味着策略接口的稳定性、误拦率和审计记录都还要经实际流量检验。公开说明里没有列出支持的最大文件体积、检查时延，以及拒绝之后用户侧会看到怎样的提示。对已经把微软 365 接到 Claude 的机构，更稳妥的做法是把标签拦截和上传预检看成一套组合，而不是只开其中一个开关。接下来值得核对的，是正式版何时推出，预检范围会不会扩大到目前明确排除的那些入口，以及安全接口一旦超时或出错，平台是默认放行还是默认阻断——这一点官方说明里还没有写清。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
       <ul>
-<li>一致：3.7 亿美元、40 亿美元估值、PSG Equity 领投，以及 Headline、Macquarie Capital Venture Capital 等跟投名单，官网与 TechCrunch 一致。</li>
-<li>来源层级：收入增长 400%、接近 1 亿美元，TechCrunch 转引自《金融时报》；使用团队数量和客户名单来自公司表述。</li>
-<li>时间：官方博客署期 12月3日；TechCrunch 为太平洋时间 8:27，合上海时间 4 日 00:27。今晨未收，本窗补录。</li>
-<li>待确认：阿布扎比投资局子公司的具体实体名称，以及收入数字是否有经审计的口径。</li>
+<li>一致：官方更新日志与产品文档均写明这是企业版测试功能，默认关闭，由 Owner 开启，可在存储前根据文件信息、敏感度标签或内容拒绝上传。</li>
+<li>范围：更新日志强调覆盖 claude.ai 的聊天和经典项目；更完整的排除项（如 Claude Code、Files API 等）以官方文档为准。</li>
+<li>时间：官方更新署期 12 月 4 日，属于本窗口产品进展。12 月 2 日转正的标签拦截只作为相关背景，不作为本条的新事实。</li>
+<li>待确认：检查时延、文件大小限制、拒绝时的用户提示，以及测试版向正式版过渡的时间表，官方尚未细说。</li>
 </ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://www.aikido.dev/blog/funding-series-c" target="_blank" rel="noopener">Aikido 官方博客</a><span class="role">官方</span></li>
-        <li><a href="https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/" target="_blank" rel="noopener">TechCrunch</a><span class="role">主来源</span></li>
+        <li><a href="https://claude.com/changelog/inference-hooks-check-uploaded-files" target="_blank" rel="noopener">Anthropic 更新日志</a><span class="role">官方</span></li>
+        <li><a href="https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks" target="_blank" rel="noopener">Anthropic 文档：File checks (beta)</a><span class="role">官方</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>

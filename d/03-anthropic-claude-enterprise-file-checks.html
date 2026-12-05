@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>白宫工作组与六家企业约定，年底前须组建安全团队并聘请外部审计 · IT 行业简报</title>
+<title>Anthropic 为企业版 Claude 推出上传文件预检，安全接口可在存储前拦截 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,36 +171,35 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">隐私与监管</div>
-    <h1>白宫工作组与六家企业约定，年底前须组建安全团队并聘请外部审计</h1>
-    <p class="lede">Semafor 报道，美国政府“超级智能工作组”在12月3日与 SpaceX、谷歌、Meta、英伟达、OpenAI 和 Anthropic 的代表会面，为一项非约束性协议补上期限：12月31日前组建内部安全团队并聘请外部审计。IT之家今晨 10:37 跟进，本窗收入。</p>
+    <div class="sec-label">Claude / Anthropic</div>
+    <h1>Anthropic 为企业版 Claude 推出上传文件预检，安全接口可在存储前拦截</h1>
+    <p class="lede">Anthropic 于12月4日宣布，Claude 企业版的推理钩子新增测试版“文件检查”：组织自建的安全接口可在文件写入前根据元数据、微软敏感度标签或内容决定放行或拒绝。该功能默认关闭。</p>
     <div class="meta">
-      <span>2026-12-04</span>
+      <span>2026-12-05</span>
       <span class="dot"></span>
-      <span>隐私与监管</span>
+      <span>Claude / Anthropic</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>据 Semafor 独家报道，美国政府人工智能工作组的主席、副主席与相关企业负责人在当地时间12月3日会面，为白宫与前沿实验室之间那份非约束性协议中的四项目标正式设定了期限。其中最紧的一项是：各实验室须在 12 月 31 日前组建内部安全团队，并聘请外部安全审计人员。Semafor 稿件最初发布于世界时 3 日 23:35，合上海时间 4 日 07:35，今晨截稿前已刊出但未收入；IT之家在 10:37 跟进，本窗补录并纳入上午的中文报道。</p>
-<p>参加会面的是白宫相关承诺书的签署方：SpaceX、谷歌、Meta、英伟达、OpenAI 和 Anthropic。会议由国家情报总监 Jay Clayton 主持，四位副主席一同出席。除了年底的团队和审计安排，签署企业还承诺在 2027 年 1 月 31 日前成立独立委员会，审查自身对协议的执行情况，并在 1 月底前制定内部管控标准。</p>
-<p>Semafor 同时指出两个缺口。第一，原协议本来就没有硬性截止日期，现在补上了时间，但仍没有写明企业若未做到会有什么后果。第二，新的内部管控要监测哪些“关键领域”，完整定义尚未确定。政府官员还告诉 Semafor，工作组开始与行业组织 Frontier Model Forum 接触，以免跟各家公司各走一条沟通渠道。</p>
-<p>会议也讨论了美国国家安全机构在周三发布的密码学安全声明。据这名官员转述，工作组再次强调：美国人工智能公司披露的发现，并不对现行密码体系构成眼前威胁。这与昨午简报里“尽快迁移到后量子密码、但发现本身还不是立即崩溃”的口径可以对照着看，并不构成新的技术判断，只是把同一立场又说了一遍。</p>
-<p>这份安排的约束力仍然有限。它把“要有内部团队、外部审计和独立委员会”写成了月底和一月底的时间表，但定义和罚则都还空着。对六家签署企业来说，眼前更像是一份必须在年底前对外交出人员和审计安排的作业，而不是已经生效的强制监管。没有罚则的期限能执行到哪一步，要等到 12 月 31 日看各家是否真的公布了团队和审计机构。</p></div>
+      <div class="body"><p>Anthropic 在12月4日的产品更新中宣布，推理钩子（Inference hooks）新增测试版文件检查，面向 Claude 企业版。开通后，组织可以把上传文件先送到自己的安全接口：接口能看到文件的基本信息、微软敏感度标签，也可以检查文件内容，并在 Claude 存储这些文件之前选择放行或拒绝。官方更新说明，目前覆盖 claude.ai 里的聊天和经典项目上传。</p>
+<p>这项能力默认关闭，必须由 Owner 在组织设置的“数据与隐私 / 推理钩子”里打开“检查文件”。也就是说，它不是对所有企业客户自动生效的新门槛，而是把拦截点前移到存储之前，交给客户自己的安全策略来做决定。官方文档还划了一圈范围：Claude Code、Cowork、云端会话、Files API，以及把抽取后的文本直接当作消息正文发送等情况，并不在这次预检覆盖之内。企业如果只打开开关、却以为所有入口都已被拦住，就会出现空隙。</p>
+<p>这与几天前已经转正的敏感度标签拦截是同一方向上的不同步骤。12 月 2 日，Anthropic 把按微软 Purview 标签阻止读取的能力升为正式版，主要用于微软 365 连接器和 Office 插件，而且是“尽力而为”。4 日这条则把关口放到上传落地前，针对的是企业把内部文件丢进 Claude 时的第一公里。两者可以一起用，但不能互相替代。</p>
+<p>对企业安全团队来说，有意义的是“存下来之前就能拒绝”，而不是事后再删。不过测试版意味着策略接口的稳定性、误拦率和审计记录都还要经实际流量检验。公开说明里没有列出支持的最大文件体积、检查时延，以及拒绝之后用户侧会看到怎样的提示。对已经把微软 365 接到 Claude 的机构，更稳妥的做法是把标签拦截和上传预检看成一套组合，而不是只开其中一个开关。接下来值得核对的，是正式版何时推出，预检范围会不会扩大到目前明确排除的那些入口，以及安全接口一旦超时或出错，平台是默认放行还是默认阻断——这一点官方说明里还没有写清。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
       <ul>
-<li>一致：六家签署企业名单、12月31日组建安全团队并聘请外部审计、1月31日前成立独立委员会并制定内部管控标准，Semafor 与 IT之家相符。</li>
-<li>缺口：协议仍为非约束性，未写明未履行的后果；“关键领域”的定义尚未确定。上述限制为 Semafor 援引政府官员的说明。</li>
-<li>时间：Semafor 最初发布世界时 12月3日 23:35（上海时间 4 日 07:35），4 日 00:17 有更新；IT之家 10:37。今晨未收，本窗补录。</li>
-<li>关系：会上重申密码学发现不构成眼前威胁，与昨午后量子迁移联合声明属同一新闻周期的补充表态，不作为本窗新的技术判断。</li>
+<li>一致：官方更新日志与产品文档均写明这是企业版测试功能，默认关闭，由 Owner 开启，可在存储前根据文件信息、敏感度标签或内容拒绝上传。</li>
+<li>范围：更新日志强调覆盖 claude.ai 的聊天和经典项目；更完整的排除项（如 Claude Code、Files API 等）以官方文档为准。</li>
+<li>时间：官方更新署期 12 月 4 日，属于本窗口产品进展。12 月 2 日转正的标签拦截只作为相关背景，不作为本条的新事实。</li>
+<li>待确认：检查时延、文件大小限制、拒绝时的用户提示，以及测试版向正式版过渡的时间表，官方尚未细说。</li>
 </ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs" target="_blank" rel="noopener">Semafor</a><span class="role">主来源</span></li>
-        <li><a href="https://www.ithome.com/1/036/811.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://claude.com/changelog/inference-hooks-check-uploaded-files" target="_blank" rel="noopener">Anthropic 更新日志</a><span class="role">官方</span></li>
+        <li><a href="https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks" target="_blank" rel="noopener">Anthropic 文档：File checks (beta)</a><span class="role">官方</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
