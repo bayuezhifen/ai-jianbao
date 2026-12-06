@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI 与 Anthropic 称未发布模型发现现有互联网密码学弱点，自身迁移提前到 2027 年上半年 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">行业</div>
+    <h1>OpenAI 与 Anthropic 称未发布模型发现现有互联网密码学弱点，自身迁移提前到 2027 年上半年</h1>
+    <p class="lede">两家公司 5 日联合声明：近几个月在测试未发布模型时分别发现部分现有互联网密码学的数学弱点，已向美国政府报告；不影响国家标准与技术研究院的后量子标准，也不构成对公众的即时威胁。路透社稿约合上海时间 6 日凌晨。</p>
+    <div class="meta">
+      <span>2026-12-06</span>
+      <span class="dot"></span>
+      <span>行业</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>OpenAI 与 Anthropic 在 12 月 5 日发布联合声明，称近几个月在测试尚未对外发布的模型时，两家研究人员分别发现了保护互联网的部分密码学中的弱点。声明写明，这些弱点出在底层数学里，一向就存在；不影响美国国家标准与技术研究院的后量子标准，也不构成对公众的即时威胁。路透社、美联社、英国广播公司和 TechCrunch 都在同一窗口跟进。按各家时间戳，路透社稿约在美东 5 日 14:15，合上海时间 6 日 03:15；TechCrunch 为美西 12:22，合 04:22。</p>
+<p>两家说，发现后已迅速向美国政府报告，并就披露范围和时机保持密切磋商。声明指出，政府在 12 月 2 日的公告中提到了这些发现。那一轮由国家安全局等机构发出、并有八家科技公司响应的加快后量子迁移呼吁，已在 3 日午报中报道。本窗的新进展，是两家实验室公开说明未发布模型是相关发现的来源之一，并把自身系统的后量子迁移从“数年之后”提前到 2027 年上半年，关键系统更早完成。声明同时强调，美国实验室并非唯一在做这类研究的机构，各方可按安全局已经给出的步骤应对。</p>
+<p>在防护上，两家表示已限制对相关发现的访问，收紧最强模型的安全措施，不公布方法与确切发现时间，并加强对商业模型和内部模型的防护，避免被用来对现有广泛使用的密码学发展新的攻击。他们把发布前测试模型的密码学能力，写成给防守方留出时间的常规做法。声明还引述图灵奖得主沙菲·戈德瓦塞尔本周的文章：放缓正当研究，并不能阻止对手做出类似发现。两家并称，这些弱点与 Anthropic 近期关于格密码的论文无关。</p>
+<p>声明没有说明具体是哪一类算法，也没有给出弱点被利用的难度。本周早些时候市场和社交网络上出现过猜测：TechCrunch 提到，Cloudflare 首席执行官王子权一度发帖，认为应假设使用 RSA 或椭圆曲线的系统都可能受影响，并删除过一条相关回复；比特币等加密资产随后出现抛售。需要分清的是，联合声明本身既未点名比特币，也未证实任何具体算法已被攻破。英国广播公司引述唐宁街的话说，目前没有迫在眼前的风险，但提醒公众保持设备更新；首相安迪·伯纳姆表示，需要对人工智能发展的速度保持关注，但不必惊慌。</p>
+<p>交叉上看，这是一次先报给政府、再由两家实验室统一口径的公开说明，而不是带技术细节的安全通告。眼下能核实的，仍是“不影响后量子标准、不是对公众的即时威胁、自身系统改到 2027 年上半年”这几句。机构若要行动，依据仍是安全局此前提出的迁移步骤，而不是根据未经证实的算法名单仓促拆系统。后续仍要看标准机构会否调整传统公钥算法的淘汰时间表，以及浏览器和证书体系会否给出比目前更具体的要求。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：OpenAI 与 Anthropic 官方声明文本一致，均写明分别发现、弱点在底层数学中一向存在、不影响后量子标准、不构成对公众的即时威胁，并把自身迁移提前到 2027 年上半年。</li>
+<li>时间：官方署期 12 月 5 日。路透社经《卫报》转载标注美东 5 日 14:15，合上海时间 6 日 03:15；Investing.com 转载路透社稿标注 5 日 13:44；TechCrunch 为美西 12:22，合 04:22；美联社为太平洋时间 13:25，合 05:25。均在昨午 14:00 截点之后。</li>
+<li>与前窗关系：12 月 2 日政府公告及八家公司响应已在 3 日午报出现。本窗新信息是两家公开承认未发布模型是发现来源，并给出自身系统的时间表。</li>
+<li>分歧与待确认：声明未点名算法。王子权有关 RSA 与椭圆曲线的言论来自 TechCrunch 对已被删除帖文的转述，不能当作两家或政府的结论。比特币价格波动是市场反应，不是密码已被攻破的证据。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">OpenAI</a><span class="role">官方</span></li>
+        <li><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic</a><span class="role">官方</span></li>
+        <li><a href="https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards" target="_blank" rel="noopener">Reuters（《卫报》转载）</a><span class="role">主来源</span></li>
+        <li><a href="https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120" target="_blank" rel="noopener">Reuters（Investing.com 转载）</a><span class="role">次要</span></li>
+        <li><a href="https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592" target="_blank" rel="noopener">AP</a><span class="role">次要</span></li>
+        <li><a href="https://www.bbc.com/news/articles/ckreg03197ygo" target="_blank" rel="noopener">BBC</a><span class="role">次要</span></li>
+        <li><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" target="_blank" rel="noopener">TechCrunch</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
