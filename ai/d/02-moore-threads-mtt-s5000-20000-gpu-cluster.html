@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>摩尔线程 MTT S5000 首次在单体智算集群交付两万卡并完成点亮 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">行业</div>
+    <h1>摩尔线程 MTT S5000 首次在单体智算集群交付两万卡并完成点亮</h1>
+    <p class="lede">摩尔线程 6 日晚间披露，全功能图形处理器 MTT S5000 首次在单体智算集群层面完成两万卡交付，终端客户反馈相关集群已全部上架、点亮，后续将主要用于大模型训练，也可做推理。这是该公司迄今在该场景下最大规模的批量交付。</p>
+    <div class="meta">
+      <span>2026-12-07</span>
+      <span class="dot"></span>
+      <span>行业</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>摩尔线程智能科技（北京）股份有限公司 6 日晚间发布自愿性披露公告（公告编号 2026-047），称全功能图形处理器产品 MTT S5000 首次在单体智算集群层面实现两万卡交付。第一财经稿件时间戳为上海时间 6 日 17:17，落在昨午截点之后；巨潮资讯网刊登的公告落款为 12 月 7 日，文件生成时间是 6 日 17:07。《上海证券报》同晚亦作报道。</p>
+<p>公告写明，这批产品用于终端客户主导建设的大型智算集群，摩尔线程是图形处理器供应方，并不主导集群建设。订单经原始设备制造商和经销渠道下达，公司主要提供基于 MTT S5000 的全功能产品。按经营统计，该项目累计订单对应的产品数量已达两万卡，相关产品已全部交付。近期公司收到终端客户反馈：由上述产品搭建的集群已全部成功上架、点亮，后续将主要用于大模型训练，并可支持推理等任务，为相关行业客户提供算力。</p>
+<p>公司把这次交付写成迄今在单体智算集群层面最大规模的批量交付，并称上架与点亮标志着规模化供给和商业化落地的阶段性进展，也是研发、工程化、供应链协同和规模化交付能力的集中体现。公告同时强调，将继续以自主全功能架构和全栈计算生态为核心，推动国产智能算力走向更大规模和更广场景。</p>
+<p>风险提示同样写在公告里，不宜略过：上架、点亮只是终端项目建设的阶段性进展，未来新增订单存在不确定性；收入将按订单约定和收入确认原则在相应会计期间确认，具体财务数据以经审计结果为准。公告没有公布终端客户名称、集群所在地、合同金额，也没有给出训练任务的模型和进度。把“点亮”理解成已经稳定承担生产级训练，目前还缺少公开证据。</p>
+<p>交叉上看，第一财经、上海证券报与公告文本一致，没有相互矛盾的数字。这是国产全功能图形处理器在单一集群规模上的一次公开里程碑，但商业含义仍取决于后续订单能否持续、集群能否稳定跑训练，而不是这一次交付本身。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：第一财经、上海证券报与巨潮资讯公告均写明 MTT S5000、单体智算集群两万卡、已全部交付并上架点亮、将主要用于大模型训练也可支持推理；摩尔线程为供应方，集群由终端客户主导，订单经 OEM 和经销渠道。</li>
+<li>时间：公告文件生成于 6 日 17:07（上海），第一财经 17:17，上海证券报 18:11，均在昨午 14:00 之后。公告落款日期为 12 月 7 日。</li>
+<li>待确认：客户名称、金额、地点和实际训练负荷未披露。公告明确新增订单与收入确认存在不确定性，不能把点亮等同于已确认的大规模收入。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF" target="_blank" rel="noopener">摩尔线程公告（巨潮资讯）</a><span class="role">官方</span></li>
+        <li><a href="https://www.yicai.com/news/103469737.html" target="_blank" rel="noopener">第一财经</a><span class="role">主来源</span></li>
+        <li><a href="https://finance.sina.com.cn/roll/2026-12-06/doc-inkcewfq7237862.shtml" target="_blank" rel="noopener">上海证券报</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

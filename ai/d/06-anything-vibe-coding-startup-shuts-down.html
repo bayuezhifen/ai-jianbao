@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>应用搭建平台 Anything 宣布关停，建议用户把项目迁到 Replit · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">开发者工具</div>
+    <h1>应用搭建平台 Anything 宣布关停，建议用户把项目迁到 Replit</h1>
+    <p class="lede">旧金山的 Anything 在官方说明中宣布停止应用搭建和托管：编辑器将于 12 月 11 日关闭，托管于 2027 年 1 月 4 日下线，未迁移项目将在 3 月 4 日永久删除。公司建议用户迁到 Replit，也可导出压缩包。TechCrunch 6 日报道称，它一年前的估值约 1 亿美元。</p>
+    <div class="meta">
+      <span>2026-12-07</span>
+      <span class="dot"></span>
+      <span>开发者工具</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Anything 在官网文档中宣布，正在结束应用搭建和托管业务。新注册已经关闭且不会重开。时间表写得很清楚：12 月 11 日前功能仍可照常使用；11 日起编辑器关闭，不能再改已有应用或新建项目，但已发布的应用暂时继续在线；2027 年 1 月 4 日托管关闭，应用下线，<code>.created.app</code> 地址也可能从这一天起失效；3 月 4 日仍未迁移或导出的项目、数据库、资源文件和密钥将被永久删除。</p>
+<p>官方建议的去处是竞争对手 Replit。用户登录后可到 anything.com/migrate，按项目导出并导入 Replit，再把设置提示词交给 Replit 的代理完成初始化。另一条路是导出一个包含代码、数据库、资源和密钥的压缩包，自行交给开发者或别的平台。通过 Anything 购买的域名可以转出到其他注册商，或免费迁到自己的 name.com 账号，但都有截止时间。若应用在收款，须等新应用上线后再释放 Stripe 账号，以免支付请求中断。</p>
+<p>TechCrunch 6 日下午（美西 13:42，合上海时间 7 日 05:42）报道了这件事。文章写，Anything 由 Dhruv Amin 与 Marcus Lowe 创办，去年以约 1 亿美元估值融资 1100 万美元，投资方包括 Footwork、Uncork Capital、Bessemer Venture Partners 和 M13；启动后两周内曾称经常性收入年化达到 200 万美元，还花 200 万美元买下 Anything.com 域名。该公司曾因应用商店审核与苹果公开争执，今年 8 月又推出智能体平台 Skydive；官方另称 Skydive 现有平台也将在 1 月 4 日结束，预付未使用额度将退还。</p>
+<p>给用户的邮件里有一句：“我们做了艰难决定，让 Anything 走向新方向。它将不再是人工智能应用搭建工具。”至于为什么关停、下一步做什么，公告和报道都没有说明。创始人和两家投资机构没有回复 TechCrunch 的置评请求。报道还提到，印度同类公司 Rocket 几天前因融资失败宣布关闭，但 Anything 并未把原因归为资金问题。</p>
+<p>对仍把线上应用放在该平台的团队来说，眼下能核实的只有官方时间表和迁移入口。1 月 4 日前必须把域名和访问地址切走，3 月 4 日前必须完成导出，否则数据会被删除。这不是一次“换品牌继续运营”，而是搭建与托管业务本身的退出。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：官方关闭说明与 TechCrunch 在关键日期上一致：编辑器 12 月 11 日关闭、托管 2027 年 1 月 4 日下线、3 月 4 日删除未迁移数据；并建议迁往 Replit 或导出压缩包。</li>
+<li>时间：TechCrunch 署期美西 6 日 13:42，合上海 7 日 05:42，落在本窗。官方说明未另标时刻，但与周末给用户的邮件为同一安排。</li>
+<li>待确认：关停原因和下一步业务方向未披露。估值、融资金额和早期收入来自 TechCrunch 对去年融资的回顾，不是本次公告中的新财务数据。创始人与投资方未置评。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.anything.com/docs/closure" target="_blank" rel="noopener">Anything 官方说明</a><span class="role">官方</span></li>
+        <li><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank" rel="noopener">TechCrunch</a><span class="role">主来源</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

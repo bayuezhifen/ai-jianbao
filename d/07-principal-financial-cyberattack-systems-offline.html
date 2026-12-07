@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Principal Financial 证实发现异常活动后主动下线全部系统，称尚未发现客户数据受损 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>Principal Financial 证实发现异常活动后主动下线全部系统，称尚未发现客户数据受损</h1>
+    <p class="lede">这家为约 8300 万名客户提供退休金、保险和投资服务的美国公司，周日向 BleepingComputer 证实：12 月 2 日晚在技术环境中发现可疑活动后，作为防护措施主动下线全部系统。公司称已遏制活动，调查尚未发现客户数据或账户受损，正在逐步恢复，部分服务仍可能延迟。</p>
+    <div class="meta">
+      <span>2026-12-07</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>普信金融集团（Principal Financial Group）周日向 BleepingComputer 证实，此次持续数日的服务中断与安全事件有关。公司声明说，12 月 2 日晚在技术环境中识别到可疑活动，随即展开调查，并作为防护措施主动将全部系统下线。“我们已遏制可疑活动，并继续保持监测。调查尚未发现对客户数据或客户账户的影响。”声明还说，团队正在把各系统重新上线，安全和客户需求被放在最前；部分客户仍可能遇到服务延迟。</p>
+<p>在此之前，公司网站只发布过系统中断通知，提到官网、在线客户门户、移动应用和呼叫中心受到影响，但没有说明原因。BleepingComputer 写到，正是周日这份声明，才把“故障”改写成安全事件。Neowin 5 日先报道了中断本身，并在 6 日 18:30 格林尼治时间（合上海时间 7 日 02:30）用公司更新后的官网说明做了补充，表述与给 BleepingComputer 的声明一致。DownDetector 上的用户投诉从 4 日起明显增加，也有人说从周四就开始无法登录，但这些是用户提交的报告，不能当成官方统计。</p>
+<p>公司没有披露攻击类型、入口，以及是否有数据被窃取。目前只能核实到“发现可疑活动—主动全线下线—自称已遏制、暂未发现客户数据或账户受损—正在恢复”。对一家面向全球约 8300 万名客户、业务覆盖退休计划、保险和资产管理的机构来说，连续多日无法使用网站、应用和呼叫中心，本身已是相当重的运营冲击。是否构成需要向监管机构详报的数据泄露，仍要看调查后续，而不是眼下这句“尚未发现影响”。</p>
+<p>同一窗口，BleepingComputer 还提到另一家保险公司利宝互助（Liberty Mutual）正在调查第三方供应商事件：新的勒索组织 Redwire 开始给客户发邮件，声称已窃取并泄露个人信息。利宝互助称自身系统运行未受影响，并已暂停该供应商在应用中的权限。这与普信的“全线下线”不是同一件事，不宜合并成一次行业性攻击，但足以说明本周末美国保险业同时出现了两起需要客户提高警惕的安全事件。</p>
+<p>CISA 已知被利用漏洞目录本窗没有新条目，版本仍为 2026.12.04。对普信的客户而言，眼下更实际的动作是通过官方渠道核实恢复进度，对突然出现的“安全团队来信”或索要凭证的电话保持怀疑，等待公司或监管披露是否需要更换密码、冻结账户或监测信用记录。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：BleepingComputer 与 Neowin 均引述公司声明：2 日晚发现可疑活动、主动下线全部系统、已遏制、调查暂未发现客户数据或账户受损、正在恢复。Neowin 还保存了此前只称“系统中断”、未提安全事件的旧通知。</li>
+<li>时间：BleepingComputer 文为 6 日 13:36 美东（合上海 7 日 02:36）；Neowin 更新为 6 日 18:30 格林尼治时间（合 7 日 02:30）。安全事件的公开确认落在本窗；可疑活动本身发生在 2 日，当时未公开定性。</li>
+<li>待确认：攻击类型、入口和是否失窃均未披露。“尚未发现数据受损”是调查现阶段的结论，不是最终鉴定。利宝互助事件为并行报道，没有证据显示与普信为同一攻击。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/" target="_blank" rel="noopener">BleepingComputer</a><span class="role">主来源</span></li>
+        <li><a href="https://www.neowin.net/news/principal-outage-extends-into-weekend-as-company-confirms-its-still-down/" target="_blank" rel="noopener">Neowin</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

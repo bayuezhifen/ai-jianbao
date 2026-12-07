@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>马斯克称大型、互联良好的 GPU 集群租金高得“几乎不合理” · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Grok / xAI</div>
+    <h1>马斯克称大型、互联良好的 GPU 集群租金高得“几乎不合理”</h1>
+    <p class="lede">马斯克 7 日凌晨引用投资人加文·贝克关于训练开支上升的帖文，写道：大型、连贯且网络出色的图形处理器集群之所以值钱，正是因为租用价格；他们收到的报价“高得刺眼，几乎让人觉得不对”。这是对昨晨“急需租用现成 GB300”表态的补充，并非新的版本时间表。</p>
+    <div class="meta">
+      <span>2026-12-07</span>
+      <span class="dot"></span>
+      <span>Grok / xAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>马斯克在 12 月 6 日 23:24 世界时（合上海时间 7 日 07:24）引用投资人加文·贝克的帖文并写道：“这正是大型、连贯且网络出色的图形处理器集群租金如此值钱的原因。我们收到的报价高得刺眼。几乎让人觉得不对。”原文用的是 “eye-wateringly high” 和 “Feels almost wrong”。这是本窗里他关于训练与推理算力的新表态，发布时间在昨午截点之后。</p>
+<p>贝克的原帖更长，核心判断是：即便单次最终预训练的成本趋近于零，训练总开支仍会上升，因为真正花钱的是为了走到那一步所需的大量实验和消融；实验本身就很吃算力，递归式自我改进还会把实验数量再放大一截。他认为训练的回报在增加，开支会跟上来，所以马斯克才会看到大型连贯集群的租金迅速上涨。马斯克没有逐条附和贝克关于曲线和实验的技术推断，而是把话题落在自己正在面对的报价上。</p>
+<p>把这条帖文放回近两天的语境里，会更清楚它补了哪一块。昨晨简报已报道，马斯克称急需租用现成的英伟达 GB300 来跑 Grok 推理，以便把尚未租出的 Colossus 2 全部用于训练。本窗这条没有再给出新的租用对象或容量数字，也没有宣布新的模型发布时间，而是说明：他们不仅在找现成集群，而且拿到的报价高到让他觉得“几乎不对”。至于报价高在哪一档、来自哪些供应商、是否已经成交，帖文里都没有说。</p>
+<p>同一时段他还有一些与产品关系较远的转发，例如转发司法部长称英伟达是“良好企业公民”的言论，以及一句“Grok Bot 可以在你回家路上帮你预热烤箱”的演示。后者更像功能展示，构不成独立的产品发布，本条不展开。xAI 官方账号在本窗检索中没有发出与模型或训练相关的新帖。</p>
+<p>因此，本窗能够核实的只有马斯克本人的措辞：大而连贯、网络出色的集群租金“高得刺眼”。不宜把它外推成某一型号已经租满，也不宜当成新的版本阶梯信号。若后续出现成交规模、租用期限或官方算力更新，再另作一条。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：马斯克原帖文本与时间已通过 X 官方接口核对，时间为 2026-12-06T23:24:51Z，引用对象为加文·贝克同日 22:51 世界时的长帖。贝克长文完整文本在 note_tweet 中，短摘要与之相符。</li>
+<li>与前窗关系：昨晨已报“急需租用现成 GB300 跑推理、把未租出的 Colossus 2 用于训练”。本窗新信息是租金报价“高得刺眼”，不是重复那条请求本身。</li>
+<li>范围：本窗未见马斯克或 xAI 就版本阶梯、发布日期作出新的一手主张。烤箱演示不作为独立主条。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://x.com/elonmusk/status/2129718744012218491" target="_blank" rel="noopener">Elon Musk（X）</a><span class="role">主来源</span></li>
+        <li><a href="https://x.com/GavinSBaker/status/2129710296076026308" target="_blank" rel="noopener">Gavin Baker（X）</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
