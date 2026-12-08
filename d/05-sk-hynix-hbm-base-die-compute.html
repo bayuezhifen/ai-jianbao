@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cursor 云端智能体默认支持多人协作，可在 Slack 等工具里用 @Build 调度 · IT 行业简报</title>
+<title>韩媒：SK 海力士考虑在下一代 HBM 基底芯片中加入计算功能，分担 GPU 运算 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,36 +171,35 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">Cursor</div>
-    <h1>Cursor 云端智能体默认支持多人协作，可在 Slack 等工具里用 @Build 调度</h1>
-    <p class="lede">Cursor 官方更新日志 7 日写道，云端智能体默认按多人协作设计：可在 Slack、Microsoft Teams、Linear、GitHub 和 Jira 中用 @Build 召唤，同事可在同一线程里补充上下文或改方向。智能体以团队服务账号运行，认证、署名和计费跟正在接手的那个人走。</p>
+    <div class="sec-label">存储与网络硬件</div>
+    <h1>韩媒：SK 海力士考虑在下一代 HBM 基底芯片中加入计算功能，分担 GPU 运算</h1>
+    <p class="lede">朝鲜日报旗下 Chosun Biz 12 月 8 日援引业内消息称，SK 海力士正考虑在 HBM 最底层的基底芯片中加入低功耗计算单元，处理推理中最常见的乘加运算，以减少数据搬运、降低功耗和发热。据报道，公司内部讨论的商用时间约在 2030 年。</p>
     <div class="meta">
-      <span>2026-12-07</span>
+      <span>2026-12-08</span>
       <span class="dot"></span>
-      <span>Cursor</span>
+      <span>存储与网络硬件</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>Cursor 在 12 月 7 日的官方更新日志中宣布，云端智能体（Cloud Agents）默认按多人协作和共同调度来设计。用户可以在 Slack、Microsoft Teams、Linear、GitHub 或 Jira 的频道、线程、事项或合并请求里提到 @Build，同事就能加入，补充上下文，或在智能体仍在工作时改方向，而不必把它打断重来。今晨查看更新日志时尚未出现这一条，属于本窗新的产品说明。</p>
-<p>日志把协作体验写得比较具体。@Build 会先确认自己在做什么，并持续发布进展；回复更短，也只在相关消息上被唤醒。需要澄清或授权时，它会在线程里向合适的人提问，同时告知频道自己在等什么，得到答复或许可后再继续。官方还提醒，团队需要在云端智能体设置里打开“Team Followups”（共享跟进），或请管理员打开，多人协作才会生效。</p>
-<p>安全与归属是这次改动的另一半。在共享工作面上启动的智能体，默认跑在团队所有的服务账号下，而不是创建者的个人账号，个人密钥、个人文件和个人技能不会被挂到云端虚拟机上。调度工作的那个人，才决定这次任务用谁的认证、以谁的名义开合并请求和提交，以及账单记在谁头上。只有同属一个 Cursor 团队、并且自身拥有对应仓库权限的人，才能查看或接手。</p>
-<p>官方也列出了例外。自动化和接口用的服务账号，仍按该账号事先配置的团队凭证和 MCP 连接独立运行。如果智能体是在个人自建机器、个人环境，或团队限制云端智能体只能由个人使用的前提下启动，则会退回以个人账号运行。依赖个人密钥或个人技能的流程，需要改放到团队或环境级配置里，否则在多人场景中将不再可用。</p>
-<p>需要避免的误读有两点。第一，这是云端智能体在协作工具里的工作方式更新，不是新的桌面编辑器大版本；此前 3.31 的桌面版发布于 11 月，不在本窗。第二，产品现已使用 Grok Build 这一名称，但更新仍发布在 cursor.com 的日志里，本栏按栏目约定放在 Cursor。日志没有宣布新的模型阶梯或定价变更。若后续出现桌面版同步能力，或协作范围扩大到更多工具，再另作一条。</p></div>
+      <div class="body"><p>韩国《朝鲜日报》旗下财经媒体 Chosun Biz 12 月 8 日报道，SK 海力士正考虑在下一代高带宽内存（HBM）的设计中，给最底层的基底芯片加入一部分计算功能。报道援引业内消息称，公司内部支持这一方向的意见在增加，理由是这种设计有望同时改善能效和处理速度，并缓解日益突出的发热问题。英文版报道标注的发布时间为韩国时间 12 月 8 日 06:00，即上海时间 05:00。</p>
+<p>报道解释，HBM 由多层 DRAM 芯片堆叠而成，最底层的基底芯片负责与图形处理器（GPU）交换数据。到目前为止，HBM 的角色是存储数据并快速传给 GPU，所有计算都由 GPU 完成。SK 海力士考虑的分工是：让内存承担简单计算，GPU 负责复杂计算。依据是人工智能推理过程中，HBM 参与的大部分运算都是简单的乘加运算，也就是把两个数相乘再累加，这是推理中重复最多的操作。</p>
+<p>一位了解 SK 海力士的人士打了个比方：HBM 目前像一座存放货物的仓库，计算由远处的“工厂”（GPU）完成，问题在于仓库和工厂之间来回搬运数据既费时又耗电。在基底芯片里放一个计算单元，相当于在仓库一楼加一张简单的工作台，简单的“包装”在仓库完成，只有复杂处理才送往工厂。这样可以减少数据搬运，提高能效，也减轻 GPU 的负担。</p>
+<p>报道列出了三方面好处。第一是能效：配备 HBM 的人工智能基础设施，大部分能耗花在搬运数据上，减少搬运就能降低功耗，对电动车、无人机等电池供电设备来说，省电直接意味着更长的续航或飞行时间。第二是速度：一家电子设计自动化（EDA）公司的代表说，过去每次计算都要把数据从内存读出、处理后再存回去，如果在内存里处理，只需读取结果。第三是散热：把低功耗的近存计算放在基底芯片，可以减轻 DRAM 下方逻辑电路的热量集中，而 DRAM 对温度敏感。</p>
+<p>障碍也不小。报道指出，前提是开发出相应的软件编译框架和系统软件：要让内存参与计算，软件必须先能识别这种能力并发出指令；如果没有统一标准，系统可能需要针对每个客户单独定制。据报道，SK 海力士内部讨论的商用时间约为 2030 年。这仍是媒体援引消息人士的报道，SK 海力士尚未就此发布官方说明。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
       <ul>
-<li>一致：cursor.com/changelog 将“Multiplayer Agents Everywhere you Work”列为 12 月 7 日条目，说明覆盖 Slack、Microsoft Teams、Linear、GitHub、Jira，以及团队服务账号和按接手人计费的规则。</li>
-<li>独立转述：AI Weekly 与其他技术简讯均据此日志报道，未发现与官方文本冲突的关键细节。</li>
-<li>边界：这不是 Cursor 3.31 桌面版（该版本在 11 月）；今晨更新日志尚无本条，可确认其落入本窗。</li>
+<li>一致：Chosun Biz 英文版标题与正文均称 SK 海力士“考虑”在基底芯片加入计算功能，内部讨论的商用时间约为 2030 年，编译器和标准是难点；《朝鲜日报》英文版同日亦有报道。</li>
+<li>性质：属媒体援引业内消息的报道，SK 海力士没有官方确认。</li>
+<li>时间：Chosun Biz 标注“입력 2026.12.08. 06:00”（韩国时间），即上海 05:00，落入本窗。</li>
 </ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://cursor.com/changelog" target="_blank" rel="noopener">Cursor Changelog</a><span class="role">官方</span></li>
-        <li><a href="https://cursor.com/changelog/multiplayer-slack" target="_blank" rel="noopener">Cursor Changelog（多人协作条目）</a><span class="role">官方</span></li>
-        <li><a href="https://aiweekly.co/alerts/grok-build-opens-multiplayer-cloud-agents-across-slack-and-jira" target="_blank" rel="noopener">AI Weekly</a><span class="role">次要</span></li>
+        <li><a href="https://biz.chosun.com/en/en-it/2026/12/08/BCASJ2U6YFBAJPSHGKYUUK4NBE/" target="_blank" rel="noopener">Chosun Biz</a><span class="role">主来源</span></li>
+        <li><a href="https://www.chosun.com/english/industry-en/2026/12/08/Z7J2XZLWAZCEJGCB5CIKRMKJSI/" target="_blank" rel="noopener">The Chosun Daily（英文版）</a><span class="role">次要</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>

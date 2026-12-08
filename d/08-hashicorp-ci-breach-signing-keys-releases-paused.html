@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HashiCorp 构建系统遭入侵，疑似泄露发布签名密钥，新版本发布暂停 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>HashiCorp 构建系统遭入侵，疑似泄露发布签名密钥，新版本发布暂停</h1>
+    <p class="lede">安全公司 Aikido 12 月 7 日披露，两个 HashiCorp 机器人账号 12 月 5 日向 Vault、Consul、Packer 和多个 Terraform 提供程序等 12 个 GitHub 仓库推送了窃取凭据的工作流。HashiCorp 同日发布安全公告，称目前没有证据表明已发布的版本被篡改，但出于谨慎暂停新版本发布，并建议用户暂时不要自动升级。</p>
+    <div class="meta">
+      <span>2026-12-08</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>HashiCorp 12 月 7 日在官方社区论坛发布安全公告 HCSEC-2026-64，确认 12 月 5 日发现其持续集成（CI）系统出现“可能的恶意活动”，已展开调查并采取措施控制。公告称，调查范围包括软件构建、签名和分发过程中使用的凭据是否被未授权访问，以及已发布的软件版本是否受到影响。HashiCorp 表示，根据目前的调查，没有发现社区版或企业版的已发布版本被攻破的证据，但调查和验证仍在进行。</p>
+<p>更具体的技术细节来自安全公司 Aikido 当天发布的分析。Aikido 称，12 月 5 日两个 HashiCorp 机器人账号 hc-github-team-secure-vault-core 和 hashibot-web 向 12 个 hashicorp 名下的仓库推送了分支，其中包含窃取 CI/CD 密钥和云身份令牌的 GitHub Actions 工作流和 Go 测试代码。涉及的仓库包括 Vault、Packer、开发者网站 dev-portal，以及 AWS、Google、Azure、HCP 等 Terraform 提供程序；Consul 仓库也收到了探测分支。</p>
+<p>Aikido 根据运行日志判断，至少六个仓库的 CI/CD 环境中有凭据被带出，HCP 提供程序也很可能在内。被盗凭据疑似包括 HashiCorp 的发布密钥、签名服务 Signore 的凭据、一个 Artifactory 令牌、一个 Terraform Registry 同步令牌、多个 GitHub 令牌，以及开发者网站使用的 Vercel 令牌。Aikido 指出，这些正是攻击者构建、签名和发布一个版本所需的凭据；Vercel 令牌则可能被用来篡改开发者网站上的下载链接和安装说明。</p>
+<p>Aikido 称，目前没有在任何默认分支、发布分支、已发布版本或开发者网站的生产部署中发现恶意代码，真正的风险在于“下一个版本”。这也解释了 HashiCorp 的处置：公告表示，出于谨慎，在继续调查并完成安全验证和凭据处置之前，将对新软件版本的发布实施限制。</p>
+<p>给用户的建议方面，HashiCorp 列出三点：通过 Terraform 依赖锁文件固定提供程序版本；从 Terraform Registry 等官方渠道获取提供程序；在调查完成、可能受影响的签名凭据完成轮换之前，暂时不要自动升级 Terraform、提供程序和其他 HashiCorp 软件。公告还公布了若干入侵指标，包括三个 IP 地址和两个域名，建议用户检查日志中是否有相关活动。HashiCorp 没有说明机器人账号是如何被盗用的、涉及哪些仓库，以及已经轮换了哪些凭据。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：HashiCorp 公告 HCSEC-2026-64 标注发布日期 2026-12-07，论坛帖子时间为 18:51（UTC，上海 12 月 8 日 02:51）；写明 12 月 5 日发现 CI 系统可疑活动、未发现已发布版本被攻破的证据、限制新版本发布。</li>
+<li>一致：Aikido 博客（12 月 7 日）称两个机器人账号向 12 个仓库推送恶意分支，被盗凭据疑似包括发布密钥和签名服务凭据；BleepingComputer、Infosecurity Magazine 的报道与之一致。</li>
+<li>未确认：被盗凭据是否确实包含可用于伪造正式发布的发布签名密钥，以及这些凭据是否已被全部轮换，HashiCorp 尚未说明。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844" target="_blank" rel="noopener">HashiCorp 安全公告 HCSEC-2026-64</a><span class="role">官方</span></li>
+        <li><a href="https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk" target="_blank" rel="noopener">Aikido Security</a><span class="role">主来源</span></li>
+        <li><a href="https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/" target="_blank" rel="noopener">Infosecurity Magazine</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

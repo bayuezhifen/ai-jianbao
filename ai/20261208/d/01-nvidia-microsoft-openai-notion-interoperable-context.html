@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英伟达、微软、OpenAI 与 Notion 发起“Interoperable Context”倡议，推动智能体跨平台共享技能和上下文 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">行业</div>
+    <h1>英伟达、微软、OpenAI 与 Notion 发起“Interoperable Context”倡议，推动智能体跨平台共享技能和上下文</h1>
+    <p class="lede">英伟达、微软、OpenAI 和 Notion 12 月 7 日联名发布公开信，宣布成立“Interoperable Context”工作组。四家公司承诺采用并扩展 MCP、AGENTS.md、Agent Skills 等现有标准，在没有标准的地方共同制定，让用户更换智能体时不必重新交代自己的资料和做事方式。</p>
+    <div class="meta">
+      <span>2026-12-08</span>
+      <span class="dot"></span>
+      <span>行业</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>英伟达、微软、OpenAI 和效率工具公司 Notion 12 月 7 日（美国时间周一）联名发布一封公开信，宣布发起名为“Interoperable Context”的倡议。据彭博社率先报道、路透社跟进，四家公司将组成一个工作组，目标是让用户和企业积累的“上下文”能够在不同的人工智能智能体之间通用。公开信页面标注的最后更新时间为 12 月 7 日。</p>
+<p>公开信对“上下文”的解释比较宽：用户的习惯和偏好、信任的信息来源、工作方式，乃至“一封好邮件应该是什么样”，都属于上下文。信中列举的可互通内容包括：多个智能体共用的知识库；从同一处取用、可在任意智能体中复用的插件、技能和指令；以及一个智能体生成、另一个智能体能够接着使用的文档和其他成果。公开信认为，如果这些内容能跨平台流动，企业换用新智能体时就不必重新整理指令、技能和文档，个人也可以带着自己的资料去试用别的工具。</p>
+<p>与此同时，公开信明确划了一条边界：并非所有数据都需要互通。对话记录、记忆、个性化信息以及其他内部状态，用户和平台都可能希望只保留在某个智能体或平台内部；服务商也可能需要保护自有的模型和系统信息。这等于把“可迁移的工作资料”和“留在平台里的私人记录”分开处理。</p>
+<p>在技术路径上，四家公司没有另起炉灶。公开信提到，MCP、AGENTS.md、Agent Skills 和 Agent Plugins 等已被广泛采用的标准，已经让用户更容易在不同智能体之间复用上下文，但“这些标准只是开始”。四家公司承诺：已有标准的，采用并扩展；没有标准的，随人工智能的发展共同制定。有意加入工作组的公司可以通过公开信末尾的邮箱联系。</p>
+<p>外界的反应并不都乐观。《寄存器》以“为解决智能体标准过多的问题，再成立一个标准组织”为题，提醒业界已经存在多种上下文协议，例如 Anthropic 提出的 MCP 和谷歌的 Agent2Agent，新组织未必能减少碎片化。路透社援引彭博社称，智能体软件公司不加入这个组织，也可以通过接口自行提升兼容性。倡议目前只有四家发起方，后续有哪些公司加入、会产出哪些具体规范，仍有待观察。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：公开信原文列出英伟达、微软、OpenAI、Notion 四家发起方，承诺采用并扩展 MCP、AGENTS.md、Agent Skills、Agent Plugins 等现有标准；路透社、The Verge、The Register、阿纳多卢通讯社的报道与此一致。</li>
+<li>一致：公开信写明对话记录、记忆和个性化信息可以留在各自平台内不共享。</li>
+<li>时间：综合多方报道，倡议于美国时间 12 月 7 日（周一）发布；The Verge 报道时间为 18:26 UTC（上海 12 月 8 日 02:26），The Register 为 21:47 UTC（上海 05:47），均落入本窗。</li>
+<li>分歧：The Register 质疑再成立一个标准组织是否只会增加标准数量。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://interoperable-context.org/letter" target="_blank" rel="noopener">Interoperable Context 公开信</a><span class="role">官方</span></li>
+        <li><a href="https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503" target="_blank" rel="noopener">Reuters（经 Investing.com 转载）</a><span class="role">主来源</span></li>
+        <li><a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect" target="_blank" rel="noopener">The Verge</a><span class="role">次要</span></li>
+        <li><a href="https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144" target="_blank" rel="noopener">The Register</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
