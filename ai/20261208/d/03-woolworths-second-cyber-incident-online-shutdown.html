@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>澳大利亚 Woolworths 数日内再遇网络安全事件，暂停线上购物和 Everyday Rewards 积分服务 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>澳大利亚 Woolworths 数日内再遇网络安全事件，暂停线上购物和 Everyday Rewards 积分服务</h1>
+    <p class="lede">澳大利亚零售巨头 Woolworths 集团 12 月 8 日向澳交所公告，称继 12 月 4 日披露的事件之后，又在其他系统中发现网络犯罪分子“潜在的未授权活动”，已暂时关闭线上购物和 Everyday Rewards 积分服务。</p>
+    <div class="meta">
+      <span>2026-12-08</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>澳大利亚最大的超市运营商之一 Woolworths 集团 12 月 8 日发布澳交所公告，标题为“Woolworths 集团正在调查又一起网络安全事件”。公告说：“Woolworths 集团目前正在调查又一起网络安全事件，此前公司已于 12 月 4 日（周五）发布公告。”公司表示，已在其他系统中发现网络犯罪分子“潜在的未授权活动”，作为预防措施已隔离受影响的系统。</p>
+<p>受影响的线上服务范围较广。公告称，Woolworths 澳大利亚和新西兰超市、BIG W 和 Milkrun 的实体门店可以照常购物，但公司“作出了必要但艰难的决定”，暂时关闭这些业务的线上购物和 Everyday Rewards 积分服务。据澳大利亚广播公司（ABC）报道，Woolworths 旗下移动和保险业务的网站也出现无法访问或报错的情况；顾客还反映，原属 Woolworths 集团、现由 Endeavour 控制的酒类连锁 Dan Murphy's 和 BWS 的线上服务也出现问题。</p>
+<p>上周五披露的第一起事件涉及约 1400 万名顾客的资料库。据 ABC 报道，被盗数据包括 Everyday Rewards 会员的姓名、出生日期、家庭住址、电子邮箱、电话号码和会员卡号，但不包括信用卡信息、银行账户信息和密码。《卫报》报道，周一 Woolworths 确认，暗网上有人声称要出售上周被盗的多达 1400 万名澳大利亚人的个人信息。</p>
+<p>澳大利亚内政部长托尼·伯克（Tony Burke）在社交媒体上表示，自从第一起攻击曝光以来，他每天都与 Woolworths 首席执行官 Amanda Bardwell 保持联系。他说：“Woolworths 正在全面配合澳大利亚信号局和国家网络安全办公室”，“Woolworths 今天采取的行动是保护顾客的负责任举措，顾客仍然可以到店购物。”Woolworths 在公告中也表示，正与澳大利亚信号局、国家网络安全办公室、政府机构及外部网络安全专家密切合作，尽快调查事件。</p>
+<p>对零售业来说，线上渠道停摆的时间越长，影响越大。Woolworths 的线上购物覆盖超市、折扣百货 BIG W 和即时配送业务 Milkrun，Everyday Rewards 又是贯穿这些业务的会员积分体系，暂停期间顾客只能到实体门店消费。公司表示正在密切关注事件对业务的影响。</p>
+<p>公司没有说明第二起事件与上周五的事件是否有关，也没有说明是否有新的数据被盗，以及线上服务何时恢复。公告结尾只说“将适时提供进一步更新”，并向顾客、合作伙伴和利益相关方致歉。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：Woolworths 集团澳交所公告（PDF 文件创建时间上海 11:42）、ABC（12:11 上海）、《卫报》（首发 12:27 上海）均报道 Woolworths 在 12 月 4 日事件之后发现又一起网络安全事件，暂时关闭线上购物和 Everyday Rewards 服务，实体门店照常营业。</li>
+<li>一致：公司称在“其他系统”中发现网络犯罪分子“潜在的未授权活动”，已隔离受影响系统。</li>
+<li>待确认：第二起事件与 12 月 4 日事件是否相关、是否有新的数据泄露、线上服务恢复时间，公司均未说明。第一起事件涉及的顾客人数，各家说法不一：ABC 称 Woolworths 集团 12 月 4 日宣布约 1400 万名顾客的资料库被攻破；《卫报》文中相关链接的标题写的是 1000 万。本文采用 ABC 的约 1400 万说法。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf" target="_blank" rel="noopener">Woolworths 集团澳交所公告</a><span class="role">官方</span></li>
+        <li><a href="https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488" target="_blank" rel="noopener">澳大利亚广播公司（ABC）</a><span class="role">主来源</span></li>
+        <li><a href="https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack" target="_blank" rel="noopener">《卫报》</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -1,22 +1,15 @@
-# IT 行业简报 · 2026-12-08 08:20（上海）
+# IT 行业简报 · 2026-12-08 14:00（上海）
 
-覆盖窗口：昨日（2026-12-07）14:00 至今（上海）· 路径 /ai/20261208 · 不重复昨日午报已报主条（威睿起诉 Rimini Street、OpenAI 首尔 Dots 快闪店、Alice Huang 外国代理人调查、马斯克 GPU 集群租金、Cursor @Build 多人协作、Linux 7.4-rc6、LG 新能源停产初报、大疆第二轮涨价）。晨报不需保留昨日 Grok 卡。
+覆盖窗口：今日 08:20 至今（上海）· 路径 /ai/20261208 · 午报覆盖晨报同日路径 · 午报有新主条，页面以本窗口新条为主，不回炒今晨已报条目（Interoperable Context 倡议、OpenAI Tumbler Ridge 驳回申请、Anthropic 社科随机试验、AMD 收购 Robotec.ai、SK 海力士 HBM 基底芯片、SQLite 3.55.0、CISA 将 Exchange CVE-2026-145693 列入 KEV、HashiCorp 构建系统遭入侵、LG 新能源 13/15 厂复产、英国 16 岁以下社媒禁令），也不重复昨日两期已报条目。
 
-本窗口检索来源：Interoperable Context 公开信原文、路透社（转载）、The Verge、The Register；TechCrunch 及 CourtListener 收录的 Tumbler Ridge 案未删节驳回申请、DocketBird 案卷；Anthropic 研究页及工作论文、Unite.AI；AMD 新闻室、The Robot Report、Unite.AI；Chosun Biz、《朝鲜日报》英文版；SQLite 官方新闻页与代码库时间线；CISA 已知被利用目录通告及官方 JSON（目录版本 2026.12.07，12 月 7 日新增 CVE-2026-145693）、微软 Exchange 团队博客、Security Affairs、加拿大网络安全中心；HashiCorp 安全公告 HCSEC-2026-64、Aikido、Infosecurity Magazine；韩联社、SBS；英国政府官网新闻稿、BBC、France 24。另抽查群晖安全通告列表（仍止于 SA-26:24）、马斯克 X 上的 Grok 相关帖子（仅“Grok Bot is great”，无版本阶梯新说法），以及 MiniMax 限制密码分析能力的报道（跟进 7 日晨报国家安全局拟限制人工智能密码学研究，不单列）。
+本窗口检索来源：IT之家 RSS（08:20 后全部条目）、TechCrunch RSS 及 AI 频道、The Verge RSS 及 AI 频道、Ars Technica RSS、The Hacker News RSS、Security Affairs RSS、少数派 RSS、OpenAI 新闻 RSS、英伟达博客 RSS、Google 官方博客 RSS、CISA 通告 RSS 与已知被利用目录官方 JSON（目录版本仍为 2026.12.07，最新录入仍为 CVE-2026-145693）、Google News RSS（科技、AI、芯片、安全、中文芯片/AI/漏洞、路透、群晖关键词）、群晖中英文安全通告与新闻稿（SA-26:24 最近更新仍为 3 日 17:14，新闻稿最新 11 月 20 日）、QNAP 中英文安全新闻列表（无新通告）、cursor.com/changelog（最新仍为 7 日多人协作）、Anthropic 新闻页、x.ai/news、马斯克 08:20 之后的全部 X 帖（经 X 接口检索，无关于 Grok 训练、版本阶梯或发布时点的新一手说法）、The Register、BleepingComputer、Semafor、路透社转载、《晚点 Auto》、韩联社、《朝鲜日报》、ABC、卫报、Woolworths 澳交所公告。The Register 与 BleepingComputer 的 RSS/页面受站点防护拦截，改用网页检索核对。
 
 ## 非空卡片
-01 行业 — 英伟达、微软、OpenAI 与 Notion 发起“Interoperable Context”倡议，推动智能体跨平台共享技能和上下文
-02 OpenAI — OpenAI 申请驳回 Tumbler Ridge 校园枪击案诉讼，称没有义务向警方预警
-03 Claude / Anthropic — Anthropic 随机试验：给社科研究者两个月 Claude Code，新开项目多 14%，论文产出未见明显增加
-04 CPU / 服务器 — AMD 收购波兰机器人仿真公司 Robotec.ai，补强物理 AI 与机器人仿真能力
-05 存储与网络硬件 — 韩媒：SK 海力士考虑在下一代 HBM 基底芯片中加入计算功能，分担 GPU 运算
-06 语言 / 运行时 / 框架 — SQLite 发布 3.55.0，这是首个借助 AI 智能体开发的版本
-07 漏洞与勒索 — CISA 将微软 Exchange Server 在野利用漏洞 CVE-2026-145693 列入已知被利用目录
-08 漏洞与勒索 — HashiCorp 构建系统遭入侵，疑似泄露发布签名密钥，新版本发布暂停
-09 漏洞与勒索 — 后续：LG 新能源 15 座全球工厂中已有 13 座恢复生产，预计最早 9 日全面恢复
-10 隐私与监管 — 英国确定 2027 年 5 月 26 日起禁止 16 岁以下未成年人开设社交媒体账号
+01 行业 — 《晚点》：台积电、三星暂停部分中国客户的先进制程车规芯片项目，汽车智驾或首当其冲（主来源：《晚点 Auto》，网易号转载 11:09；CnEVPost 12:31）
+02 漏洞与勒索 — 韩国 NHN Payco 遭黑客入侵，约 570 万个人会员和 36 万商户的个人信息泄露（主来源：韩联社英文版 13:19）
+03 漏洞与勒索 — 澳大利亚 Woolworths 数日内再遇网络安全事件，暂停线上购物和 Everyday Rewards 积分服务（主来源：Woolworths 澳交所公告，PDF 创建 11:42；ABC 12:11）
 
 ## 空栏（徽章）
-英伟达 / NVIDIA（参与的互通倡议见「行业」；Alice Huang 调查见昨日午报）；Grok / xAI（本窗马斯克相关帖子无训练、版本或发布时点新说法）；Cursor（云端智能体多人协作见昨日午报）；手机与端侧 SoC；群晖 / Synology（SA-26:24 最近更新仍为 3 日 17:14）；操作系统与桌面（Linux 7.4-rc6 见昨日午报）；开源治理与许可证（HashiCorp 事件见「漏洞与勒索」）；开发者工具；身份与访问；消费电子（大疆涨价见昨日午报）；大厂平台政策（英国社媒禁令见「隐私与监管」）。
+OpenAI（Tumbler Ridge 见今晨）；Claude / Anthropic（社科试验见今晨）；英伟达 / NVIDIA（Semafor 称部分董事倾向再度推迟 10-Q，属传闻且无官方决定；罗盛咨询寻首席合规官属人事跟进）；Grok / xAI（马斯克本窗 X 帖无 Grok 训练、版本或发布时点新说法）；Cursor（更新日志最新仍为 7 日）；CPU / 服务器（财联社称海光深算四号本月发布，海光回应“以公开报道为准”，无规格与日期，不单列）；手机与端侧 SoC（CounterPoint 三季度数据 7 日更新；骁龙 8 Elite Gen 7 属爆料）；存储与网络硬件（三星四季度 DRAM 合约价涨约 20% 为转述韩媒，SK 海力士 HBM 见今晨）；群晖 / Synology（官方无新通告，Reddit 用户个案）；操作系统与桌面；语言 / 运行时 / 框架；开源治理与许可证；开发者工具；身份与访问；隐私与监管（美国国务院 SHIFTS 入侵 NBC 首报 05:39，在今晨窗口之前）；消费电子；大厂平台政策。
 
-核对结果：10 条均查到一手或权威来源，未剔除任何卡片，也未调整序号。CISA 条目经官方通告与目录 JSON 核对，CVE 编号确为 CVE-2026-145693，录入日期 2026-12-07，联邦截止日 2026-12-10。时间说明：OpenAI 未删节驳回申请在案卷上登记为 12 月 6 日，但 TechCrunch 等媒体集中报道于 12 月 7 日美国时间（上海当晚 23:47 起）；Anthropic 研究报告页面仅标注 12 月 7 日，未给出具体时刻。两条在昨日两期简报中均未出现，予以保留。未发现需要补入的其他重大新条。
+核对结果：3 条均有两个以上独立来源，发布时间均落在 08:20 之后：晚点稿网易号转载 11:09；NHN Payco 韩联社 14:19 KST（上海 13:19）；Woolworths 澳交所公告 PDF 创建 11:42、ABC 04:11 UTC（上海 12:11）。核过但未收录：美国国务院 SHIFTS（NBC 05:39 首报，属今晨窗口）；NHN Cloud 光州国家 AI 数据中心入侵（公司 6 日公告，BleepingComputer 7 日报道）；英国 1.468 亿英镑 AI 芯片合同（英国政府 6 日宣布）；雀巢勒索（黑客 6 日声称）；The Register 9:44 的 NHN Cloud 报道为旧事件转述；海光深算四号为未确认传闻。晨报 10 篇 JSON 已移至 articles/20261208-morning/ 备份，避免与午报序号冲突。
