@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI 为 Dots 智能体推出专属邮箱，用户可以直接发邮件派任务 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">OpenAI</div>
+    <h1>OpenAI 为 Dots 智能体推出专属邮箱，用户可以直接发邮件派任务</h1>
+    <p class="lede">OpenAI 让 ChatGPT 里的 Dots 拥有自己的 @dotmail.com 邮箱。用户可以把任务、转发的邮件或抄送的对话交给它，由它处理后再用这个地址回复。</p>
+    <div class="meta">
+      <span>2026-12-09</span>
+      <span class="dot"></span>
+      <span>OpenAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>OpenAI 给智能体 Dots 加了一个对外的邮箱。开发者社区 12 月 8 日的公告和帮助中心说明都写明：每个 Dot 可以有一个自己的电子邮件地址，格式是 @dotmail.com。用户不必先把 Gmail 或 Outlook 接到 ChatGPT，也可以给 Dot 发邮件。</p>
+<p>用法比较直接。用户可以从自己 ChatGPT 账号上的邮箱，给 Dot 派任务，转发一封邮件或附件，或者在一封邮件里抄送 Dot。帮助中心举的例子包括：转发酒店确认邮件，请它在免费取消期限结束前一天提醒；把报价和发票一起发过去，问发票里哪些费用报价里没有；把项目进展抄送给它，请它总结下一步。OpenAI 也建议用它标出邮件合同里的改动。</p>
+<p>回复范围有限制。Dot 通常会回复发件人，以及发件人放在收件人或抄送里的人，这些人可以在工作区之外。如果用户只把邮件转给 Dot，回复就只回到用户本人。转发正文里出现的姓名和地址，不会自动被加进回复名单。只有拥有这个 Dot 的 ChatGPT 账号所对应的邮箱，才能用邮件给它下指令。别人回复同一线程时，Dot 不会去读那封回复，也不会把对方抄送的人加进来。</p>
+<p>自动发送也有边界。帮助文档说，并不总是先给用户看草稿。系统会做自动检查，看 Dot 准备发出的内容和收件人是否匹配用户指定的收件人与抄送。检查通过后，Dot 可以不经用户确认就发出。文档也提醒，Dot 可能理解错请求，或者比用户预期更早发出回复。</p>
+<p>开放范围方面，帮助中心写明邮件功能面向 ChatGPT Pro 和 Business，Plus 即将支持。Enterprise 处于管理员预览，预览期间默认关闭；预览结束后，计划对符合条件的工作区默认打开，除非管理员选择继续关闭。预览没有确认的结束日期。个人或 Business 账号可以自选 @ 前面的名字，长度为 1 到 30 个小写字母、数字、连字符或句点。每个 Dot 只能有一个邮箱，设定后不能更改。IT之家 12 月 9 日 08:02 报道了同一功能，并提到即使用户还没把个人邮箱连到 ChatGPT，这个邮箱也能用。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：OpenAI 帮助中心、开发者社区公告和 IT之家均确认 Dots 可以拥有 @dotmail.com 专属邮箱，用于接收任务、转发和抄送。</li>
+<li>一致：功能向 Pro、Business 开放，Plus 即将支持。帮助中心写明 Enterprise 在管理员预览期间默认关闭。</li>
+<li>分歧：IT之家写“Pro、Business 和 Enterprise 用户即可使用”，帮助中心则把 Enterprise 标为预览且默认关闭。以帮助中心为准。</li>
+<li>一致：设置 Dot 邮箱不会让它访问用户的整个收件箱；只有 Dot 所属账号的邮箱能用邮件给它派任务。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email" target="_blank" rel="noopener">OpenAI 帮助中心</a><span class="role">官方</span></li>
+        <li><a href="https://community.openai.com/t/email-for-dots-you-ve-got-dotmail/1427782" target="_blank" rel="noopener">OpenAI 开发者社区</a><span class="role">官方</span></li>
+        <li><a href="https://www.ithome.com/1/038/970.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
