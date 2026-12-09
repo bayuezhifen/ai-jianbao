@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI 总裁 Brockman 称将推出“二进制扫描服务”，检查设备固件里的漏洞 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">OpenAI</div>
+    <h1>OpenAI 总裁 Brockman 称将推出“二进制扫描服务”，检查设备固件里的漏洞</h1>
+    <p class="lede">OpenAI 联合创始人兼总裁格雷格·布罗克曼在《财富》Brainstorm AI 大会上表示，公司计划推出二进制扫描服务，用 GPT-6.2 Cyber 分析设备固件中的漏洞，戴尔、思科、英伟达已作为合作伙伴参与。</p>
+    <div class="meta">
+      <span>2026-12-09</span>
+      <span class="dot"></span>
+      <span>OpenAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>《财富》美国东部时间 12 月 8 日 20:11（上海 9 日 09:11）报道，OpenAI 联合创始人兼总裁格雷格·布罗克曼在《财富》Brainstorm AI 大会上宣布，公司计划推出一项新的网络安全产品——二进制扫描服务。这是 OpenAI 近期一系列用 AI 保护关键系统、应对 AI 驱动攻击的动作之一。Crypto Briefing 和 Unite.AI 随后跟进报道。</p>
+<p>布罗克曼说，OpenAI 最新的网络安全模型 GPT-6.2 Cyber“在二进制分析上达到了新的能力水平”。他解释，二进制分析“不只是能在源代码里找漏洞，还能分析实际的固件，也就是设备上运行的代码”。多数代码扫描工具读取的是程序员写的源代码，但路由器、智能家电等设备往往不公开源码，研究人员只能面对编译后的固件。直接分析固件，意味着可以在大量已经部署的设备上寻找此前没被发现的漏洞。</p>
+<p>布罗克曼在台上讲了一个自己动手的例子。他拿来一台旅行路由器，让 GPT-6.2 Cyber“入侵”它，找出并利用一个漏洞。他说，几个小时内模型就做到了，从旁边的笔记本电脑通过无线连接取得了路由器的 root 权限，全程没有密码，也没有身份验证。之后他想看看模型能不能顺便把问题修好：笔记本电脑下载了路由器上的固件，准备了一个二进制补丁，也就是逐字节读取、定位问题并修改，再通过同一个漏洞把修好的固件传回去。他指着路由器屏幕角落说，那里现在写着“secured by GPT”。</p>
+<p>关于服务本身，布罗克曼说：“我们计划启动一项二进制扫描服务。”他还表示，OpenAI 已经开始和合作伙伴一起扩大这项工作，“已经有一些人加入”。OpenAI 发言人事后向《财富》确认，合作伙伴包括戴尔、思科和英伟达。这三家都是企业级硬件厂商，涉及服务器、交换机和网络设备，固件漏洞往往藏在供应链深处、随大批量产品出货。布罗克曼没有透露定价和上线时间。</p>
+<p>布罗克曼说，过去一年他和多家企业的首席信息安全官谈到二进制扫描时，对方“会坐直身子，眼睛一亮，迫不及待”。《财富》指出，网络安全可能成为 OpenAI 的重要收入来源，布罗克曼当天再次提到公司可能在 2027 年上市。Crypto Briefing 则提醒，这个演示有两面性：一个能自己发现、利用并修复漏洞的模型，是很强的防御工具，但也说明这类系统在攻击环节上的能力同样在提升，而这正是 OpenAI 声称要帮助防御的威胁。</p>
+<p>从时间线看，Crypto Briefing 提到 GPT-6 Cyber 于 11 月 5 日发布，并被评为网络安全能力“严重”级别，GPT-6.2 Cyber 与它相隔约一个月。二进制扫描服务目前仍是“计划推出”，商业条款、服务范围以及能否在供应商配合、保留人工审核的流程中部署，都还有待 OpenAI 公布。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：《财富》、Crypto Briefing、Unite.AI 均报道布罗克曼在《财富》Brainstorm AI 大会上宣布计划推出二进制扫描服务，基于 GPT-6.2 Cyber 分析设备固件。</li>
+<li>一致：台上演示中，模型在数小时内通过无线方式取得旅行路由器 root 权限，随后下载固件、制作二进制补丁并回传。</li>
+<li>一致：OpenAI 发言人向《财富》确认戴尔、思科、英伟达为合作伙伴；未公布定价和上线日期。</li>
+<li>待确认：服务的具体形态（批量扫描固件镜像还是逐案处理）和商业条款。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices/" target="_blank" rel="noopener">Fortune</a><span class="role">主来源</span></li>
+        <li><a href="https://cryptobriefing.com/openai-binary-scanning-service-firmware-flaws/" target="_blank" rel="noopener">Crypto Briefing</a><span class="role">次要</span></li>
+        <li><a href="https://www.unite.ai/zh-cn/openai-plans-binary-scanning-service-to-find-and-fix-device-flaws/" target="_blank" rel="noopener">Unite.AI（中文）</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

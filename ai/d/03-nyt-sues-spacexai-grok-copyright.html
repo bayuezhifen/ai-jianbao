@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《纽约时报》起诉 SpaceXAI，指控 Grok 未经许可使用其报道进行训练和复述 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Grok / xAI</div>
+    <h1>《纽约时报》起诉 SpaceXAI，指控 Grok 未经许可使用其报道进行训练和复述</h1>
+    <p class="lede">《纽约时报》在加州北区联邦法院起诉马斯克旗下的 SpaceX Super Intelligence，称 Grok 未经许可使用其新闻报道进行训练，并在回答中逐字或近似复述这些内容。</p>
+    <div class="meta">
+      <span>2026-12-09</span>
+      <span class="dot"></span>
+      <span>Grok / xAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>《纽约时报》对马斯克旗下人工智能公司再提起版权诉讼。TechCrunch 12 月 8 日太平洋时间早上 7:01（上海 23:01）报道，时报在周一晚间起诉 SpaceXAI。The Verge 写道，案件在旧金山联邦法院提起，被告是 SpaceX。法院案卷显示，被告名称为 SpaceX Super Intelligence LLC，案号 5:26-cv-15533。</p>
+<p>时报的核心说法是，Grok 被宣传成可以提供新闻的工具，但它在训练和运行中使用了时报的版权文章，并会逐字输出或“近似改写”时报内容。The Verge 援引诉状称，诉状附有 Grok 逐字摘录时报文章的例子，并称这种做法分流了时报网站的流量，也减少了订阅需求。如果人们不用付费、也不用直接访问时报网站就能看到这些内容，“许多人会这么做”。</p>
+<p>诉状还说，内容授权已经是一个成熟市场，每年为这家媒体公司带来数百万美元收入，但 SpaceX 既没有寻求许可，也没有为使用这些内容付费。时报称，这种系统性侵权威胁到时报和整个新闻出版业。TechCrunch 引用诉状中的一段话：生成式人工智能和独立新闻并不互相排斥；聊天机器人要提供用户需要的新闻类服务，恰恰依赖人类记者写出的原创报道。如果人工智能公司可以免费复制这些作品，新闻机构就难以继续投入资金做原创报道。</p>
+<p>这不是时报第一次因人工智能起诉科技公司。它在 2023 年起诉微软和 OpenAI，一年前又起诉 Perplexity，指控其生成“逐字”复制的内容。The Verge 还提到，上个月时报和其他一些出版物起诉了 Brave 浏览器的开发公司，涉及人工智能抓取和绕过付费墙。这些案件多数仍在进行。Anthropic 去年与作者达成 15 亿美元和解，但没有承认不当行为。</p>
+<p>多家对诉状的转述还提到，时报请求法定赔偿和补偿性赔偿、返还不当得利，请求永久禁令禁止继续侵权，并请求销毁任何包含时报作品的 Grok 或其他大模型以及训练数据。报道同时指出，诉状没有写出一个具体的美元赔偿数额。Ars Technica 的标题则强调，诉状称 Grok 被设计用来获取突发新闻并重组报道。这些是原告的主张。</p>
+<p>TechCrunch 说，SpaceXAI 尚未回应这起诉讼。本窗口没有看到马斯克就这起诉讼、或就 Grok 的训练安排和发布时点作出新的一手说明。诉状中的侵权指控目前只是原告主张，法院尚未作出裁判。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：TechCrunch 与 The Verge 均报道《纽约时报》起诉马斯克旗下 SpaceX 的人工智能业务，指控 Grok 未经许可使用时报文章，并会逐字或近似复述。</li>
+<li>一致：案件在加州北区联邦法院提起，被告为 SpaceX Super Intelligence LLC；TechCrunch 称起诉发生在周一晚间，媒体集中报道在 12 月 8 日。</li>
+<li>一致：时报请求赔偿、永久禁令，并请求销毁包含其作品的模型和训练数据；诉状未写明具体美元金额。SpaceXAI 尚未公开回应。</li>
+<li>一致：时报此前已起诉 OpenAI、微软和 Perplexity。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/" target="_blank" rel="noopener">TechCrunch</a><span class="role">主来源</span></li>
+        <li><a href="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright" target="_blank" rel="noopener">The Verge</a><span class="role">次要</span></li>
+        <li><a href="https://www.courtlistener.com/docket/75434550/new-york-times-company-v-spacex-super-intelligence-llc/" target="_blank" rel="noopener">CourtListener 案卷</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

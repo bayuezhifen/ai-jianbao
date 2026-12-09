@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linux 基金会在日本开源峰会上成立太空级 Linux 基金会，维护面向航天系统的参考发行版 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">开源治理与许可证</div>
+    <h1>Linux 基金会在日本开源峰会上成立太空级 Linux 基金会，维护面向航天系统的参考发行版</h1>
+    <p class="lede">Linux 基金会 12 月 9 日在东京举行的日本开源峰会上宣布成立太空级 Linux 基金会，为基于 Yocto 的航天系统参考发行版 Space Grade Linux 提供治理和会员机制，首批成员包括欧洲空间局、NEC 等。</p>
+    <div class="meta">
+      <span>2026-12-09</span>
+      <span class="dot"></span>
+      <span>开源治理与许可证</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Linux 基金会 12 月 9 日宣布成立太空级 Linux 基金会（Space Grade Linux Foundation），发布地点是正在东京举行的日本开源峰会（Open Source Summit Japan）。新基金会负责管理和维护 Space Grade Linux，这是一个基于 Yocto 的开源参考 Linux 发行版，专门面向航天系统。IT之家 13:46 和 cnBeta 随后作了中文报道。</p>
+<p>Space Grade Linux 项目始于 2024 年，当时是 ELISA（Enabling Linux In Safety Applications，推动 Linux 用于安全关键应用）项目下的一个特别兴趣小组，起因是航天领域缺少一个有人持续维护、能用于飞行任务的 Linux 发行版基础。项目最初来自 NASA 戈达德航天中心的一次协作研讨会。Linux 基金会称，目前已有 30 多个组织参与，包括波音、Microchip、索尼和 Wind River。新基金会为这个已有的技术社区提供正式的治理和会员机制，同时推出首个公开的参考构建版本。</p>
+<p>Linux 基金会在新闻稿中解释了成立的原因：缺少标准化软件，导致航天项目每次任务都要从头重建核心操作系统平台。没有共同的基准，各任务团队就缺少共享的测试基础设施和协调一致的安全更新，关键技术知识分散在各个项目里。新基金会将提供一个不依附于单一厂商的协作平台，减少重复的工程投入，并支持跨硬件平台的长期维护。</p>
+<p>太空级 Linux 基金会执行董事拉蒙·罗奇（Ramón Roche）说：“星座、空间站和服务飞行器正把轨道变成地面上人们每天依赖的基础设施，这些基础设施必须在几十年里保持可信，并在此期间持续更新。”他说，Space Grade Linux 让每个运营方都能使用同一个开放、经过测试的基础，“适用于每周都有航天器发射、飞行关键软件与 AI 和自主系统在同一台计算机上并行运行的未来”。</p>
+<p>首批成员包括巴塞罗那超级计算中心、EnduroSat、欧洲空间局、NEC、Open Robotics、SES、Space Cubics、Voyager，以及 Wind River 的全资美国子公司 Wind RiverX。NASA 戈达德航天中心的迈克尔·莫纳汉（Michael Monaghan）将担任技术指导委员会主席。</p>
+<p>成员的表态也反映了各自的关切。欧洲空间局技术、工程与质量总监、欧洲空间研究与技术中心（ESTEC）负责人迪特马尔·皮尔茨说，未来任务对星载计算机的要求越来越高，尤其是在走向更多自主和 AI 的过程中，让 Linux 通过航天飞行的鉴定是巨大的挑战。Space Cubics 表示，其中立治理有助于共建故障注入等共享工具，用来测试软件如何应对模拟的辐射诱发故障。Voyager 则指出，如今每家公司都要从零开始为每颗卫星定制操作系统发行版、驱动和中间件，这种重复造成不兼容，推高了交付载荷的时间和成本。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：Linux 基金会新闻稿（2026-12-09，东京·日本开源峰会）与 IT之家（13:46）均报道成立太空级 Linux 基金会，维护基于 Yocto 的 Space Grade Linux。</li>
+<li>一致：项目 2024 年起作为 ELISA 项目特别兴趣小组运作，起源于 NASA 戈达德的研讨会，现有 30 多个参与组织。</li>
+<li>一致：首批成员包括欧洲空间局、NEC、Wind RiverX、SES、Open Robotics 等；NASA 戈达德的迈克尔·莫纳汉任技术指导委员会主席。</li>
+<li>待确认：首个公开参考构建版本的具体版本号和发布时间表未在新闻稿中列出。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.linuxfoundation.org/press/linux-foundation-launches-space-grade-linux-foundation-to-advance-open-source-software-for-space-systems" target="_blank" rel="noopener">Linux Foundation 新闻稿</a><span class="role">官方</span></li>
+        <li><a href="https://www.ithome.com/1/039/126.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://www.cnbeta.com.tw/articles/tech/1589972.htm" target="_blank" rel="noopener">cnBeta</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
