@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT 行业简报 · 2026-12-10 08:20</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  header { margin-bottom: 1.25rem; }
+  .when {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: .45rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  h1 {
+    font-size: 1.7rem;
+    letter-spacing: -.02em;
+    line-height: 1.25;
+    margin: 0;
+  }
+  .sec {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .75rem;
+    margin: 1.6rem 0 .7rem;
+  }
+  .sec h2 {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    margin: 0;
+    color: var(--muted);
+  }
+  .badge {
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .5rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .badge.warn { background: #ffedd5; color: var(--accent); }
+  .badge.ok { background: #ecfccb; color: var(--ok); }
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1rem 1.05rem 1.05rem;
+    box-shadow: var(--shadow);
+    margin: 0 0 .7rem;
+  }
+  .card h3 {
+    font-size: 1.05rem;
+    line-height: 1.4;
+    margin: 0 0 .4rem;
+  }
+  .card p {
+    margin: 0;
+    color: #3f3a36;
+    font-size: .95rem;
+  }
+  .src {
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+    margin-top: .7rem;
+    font-size: .8rem;
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .src:hover { text-decoration: underline; }
+  .src::after { content: "↗"; font-size: .75em; opacity: .7; }
+  .src.detail::after { content: "→"; font-size: .75em; opacity: .7; }
+  .card h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .card h3 a:hover { color: var(--accent); }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+
+</style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="when">
+        <span>2026-12-10</span>
+        <span class="dot"></span>
+        <span>周四 08:20</span>
+        <span class="dot"></span>
+        <span>上海</span>
+      </div>
+      <h1>IT 行业简报</h1>
+    </header>
+
+    <div class="sec"><h2>行业</h2></div>
+    <article class="card">
+      <h3><a href="d/01-nscale-pauses-monarch-data-center-anthropic.html">Nscale 暂停为 Anthropic 建设的 Monarch 数据中心，项目融资预计明年一季度完成</a></h3>
+      <p>彭博社报道，英国算力租赁商 Nscale 当地时间 12 月 9 日宣布，开始有序缩减美国西弗吉尼亚州 Monarch 算力园区的施工，在解决项目融资之前暂停建设，预计 2027 年第一季度完成融资。Nscale 与英伟达商谈的信贷支持迟迟没有落实，公司已推迟 IPO，并放弃以 16.5 亿美元收购 Anyscale 的计划。Anthropic 已同意六年内斥资 450 亿美元采购该园区第一阶段的算力，但如果 Nscale 不能按时交付，有权终止协议。</p>
+      <a class="src detail" href="d/01-nscale-pauses-monarch-data-center-anthropic.html" data-original="https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic">阅读详情</a>
+    </article>
+
+    <div class="sec"><h2>OpenAI</h2></div>
+    <article class="card">
+      <h3><a href="d/02-openai-chatgpt-violence-interventions-moonshot.html">OpenAI 与 Moonshot 合作，在 ChatGPT 上线更早介入的暴力风险干预：对话内警告、终止对话、暂停账号 24 小时</a></h3>
+      <p>OpenAI 美国时间 12 月 9 日宣布，与专注线上安全和暴力预防的机构 Moonshot 合作，在 ChatGPT 中推出新的干预机制。当用户表现出持续、令人担忧的暴力倾向时，系统会在对话中自动发出警告；对话涉及他人安全时，可能直接结束对话，用户之后无法再打开这段对话；如果类似情况跨多次对话反复出现，账号可能被暂停 24 小时。OpenAI 称，回顾此前需要安全专家审查的账号，估计约 60% 会在审查之前就收到警告、被结束对话或被暂停；在逐步上线期间的对比中，开启新保护的账号发出的疑似危害他人的消息平均少 43%。</p>
+      <a class="src detail" href="d/02-openai-chatgpt-violence-interventions-moonshot.html" data-original="https://openai.com/index/violence-interventions-in-chatgpt">阅读详情</a>
+    </article>
+
+    <div class="sec"><h2>Claude / Anthropic</h2></div>
+    <article class="card">
+      <h3><a href="d/03-anthropic-claude-explore-artifacts.html">Anthropic 推出 Claude Explore 页面，团队可以发现并改造同事用 Claude 做的 artifacts</a></h3>
+      <p>Anthropic 美国时间 12 月 9 日推出 Explore，测试版先在网页端和桌面端上线。Team 和 Enterprise 客户有各自公司的 Explore 页面，可以看到同事分享的 artifacts（用 Claude 生成的文档、仪表盘、小应用等），直接使用或复制一份改成自己的版本；另有一个公开页面，展示 Anthropic 员工和受邀创作者的作品。公司页面只显示用户本来就有权限打开的内容，Enterprise 默认关闭；公开页面不向欧盟和英国开放。</p>
+      <a class="src detail" href="d/03-anthropic-claude-explore-artifacts.html" data-original="https://claude.com/resources/articles/explore-artifacts">阅读详情</a>
+    </article>
+
+    <div class="sec"><h2>英伟达 / NVIDIA</h2></div>
+    <article class="card">
+      <h3><a href="d/04-nvidia-delayed-10q-filed-jensen-1-dollar-salary.html">英伟达在宽限期最后一天补交 10-Q，披露 SEC、司法部、商务部正在调查，黄仁勋年薪降至 1 美元</a></h3>
+      <p>英伟达美国东部时间 12 月 9 日 16:41 向美国证交会提交了推迟的第三财季 10-Q，距延期后的截止时间只剩 49 分钟。报表数字与 11 月 17 日发布的业绩一致，但公司认定截至 10 月 25 日的信息披露控制“无效”，并称此前管理层和审计机构普华永道关于内部控制有效性的部分结论不再可以依赖。10-Q 披露，SEC、司法部、商务部和多个州级机构正在调查与 Megaspeed 相关的事项、出口管制合规、黄仁勋的个人关系以及董事会的决定。同日提交的 8-K 显示，黄仁勋复职后年基本工资降至 1 美元，2028 财年结束前不参与现金激励。上一期提到的“延迟 10-Q 未见提交结果”至此有了结果。</p>
+      <a class="src detail" href="d/04-nvidia-delayed-10q-filed-jensen-1-dollar-salary.html" data-original="https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html">阅读详情</a>
+    </article>
+
+    <div class="sec">
+      <h2>Grok / xAI</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口拉取了马斯克的 X 帖，未见他本人就 Grok 的训练、版本阶梯或发布时间作出新的一手说明，因此不提版本阶梯。《纽约时报》起诉 SpaceXAI 一案，检索未见被告回应或新的法院进展，昨日两期已报，不重复。x.ai/news 最新产品帖仍为 9 月 21 日的 Grok 4.7。</p>
+    </article>
+
+    <div class="sec">
+      <h2>Cursor</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>Cursor（现名 Grok Build）更新日志最新一条仍为 12 月 7 日的云端智能体多人协作，本窗口没有新的版本说明。</p>
+    </article>
+
+    <div class="sec">
+      <h2>CPU / 服务器</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>IT之家报道英特尔预计内存涨价将使 2027 年 PC 消费量下降约 10%，属市场预测；华擎 Z790 主板 BIOS 更新微码，为英特尔 Raptor Lake Next-S 提供支持，属未发布型号的曝光。本窗口没有英特尔或 AMD 的官方新品。</p>
+    </article>
+
+    <div class="sec">
+      <h2>手机与端侧 SoC</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口没有高通、联发科或苹果硅的官方新品。三星 Galaxy S27 标准版可能重回 128GB 存储属传闻，不单列。</p>
+    </article>
+
+    <div class="sec">
+      <h2>存储与网络硬件</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>TrendForce 数据显示 512Gb TLC 闪存晶圆现货价本周下跌约 20%，DDR5 16Gb 现货价下跌约 4%，属于价格走势；TrendForce 统计的 2025 年全球零售 SSD 出货量同比下降 19% 是年度数据。本窗口没有新的存储或网络硬件产品。</p>
+    </article>
+
+    <div class="sec">
+      <h2>群晖 / Synology</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>群晖英文新闻稿最新一条仍为 12 月 9 日的 GridStation GS3400（昨日午报已报）；安全通告最新仍为 SA-26:24（12 月 3 日 17:14 更新）。威联通方面，本窗口未见新的安全通告，可对照的是 12 月 9 日台湾媒体报道威联通在 NAS 系统中提前导入后量子密码防护，属产品安全特性宣传，不单列。</p>
+    </article>
+
+    <div class="sec">
+      <h2>操作系统与桌面</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>Ars Technica 报道 Windows 11 搜索改为 WinUI 3 原生界面，但这是 12 月 8 日 KB5135566 累积更新的内容，昨日午报已提到。The Register 介绍的 WSM（Windows Subsystem for macOS）是个人开发者的实验性开源工具，不单列。本窗口没有 Windows、macOS 或 Linux 发行版的新版本发布。</p>
+    </article>
+
+    <div class="sec"><h2>语言 / 运行时 / 框架</h2></div>
+    <article class="card">
+      <h3><a href="d/05-nodejs-december-2026-security-releases.html">Node.js 发布 26.15.0、24.24.0、22.24.0 安全版本，共修复 17 个漏洞，其中 4 个高危</a></h3>
+      <p>Node.js 项目上海时间 12 月 9 日 16:57 发布三条在维护的 LTS 版本线的安全更新 26.15.0、24.24.0 和 22.24.0，兑现了此前“12 月 9 日当天或之后发布”的预告（上一期发稿时尚未发布）。官方公告共列出 17 个漏洞，其中 4 个高危、12 个中危、1 个低危；4 个高危分别是 HTTP/2 文件响应中的释放后使用导致远程崩溃、TLS 重新协商后 authorized 标志未重置、带方括号的 IPv6 地址绕过 IP 匹配，以及解析带加密头的 PEM 公钥时触发口令提示导致进程卡住。项目和相关报道均未提到这些漏洞已被在野利用。</p>
+      <a class="src detail" href="d/05-nodejs-december-2026-security-releases.html" data-original="https://nodejs.org/en/blog/vulnerability/december-2026-security-releases">阅读详情</a>
+    </article>
+
+    <div class="sec">
+      <h2>开源治理与许可证</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>The Register 报道 OpenWrt 项目把每个大版本的安全支持期缩短为“到下一个大版本发布为止”，理由是发布管理由少数志愿者业余承担，属于维护资源问题，影响面有限，不单列。Linux 基金会太空级 Linux 基金会见昨日午报。</p>
+    </article>
+
+    <div class="sec">
+      <h2>开发者工具</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>GitHub 更新日志本窗口只有一条：Copilot 代码审查支持按严重程度筛选评论（上海时间 12 月 10 日 06:36），属于小幅功能更新。HashiCorp 的 HCP Terraform 安全事件见「漏洞与勒索」栏。</p>
+    </article>
+
+    <div class="sec"><h2>漏洞与勒索</h2></div>
+    <article class="card">
+      <h3><a href="d/06-hashicorp-hcp-terraform-unauthorized-access.html">后续：HashiCorp 确认云端 HCP Terraform 遭未授权访问，暂停该服务</a></h3>
+      <p>HashiCorp 在安全公告 HCSEC-2026-64 中更新（UTC 12 月 9 日 16:13，上海时间 12 月 10 日 00:13），称在 HCP Terraform（原 Terraform Cloud）环境中发现未授权访问，已采取措施控制，包括暂停 HCP Terraform 服务，状态页显示为完全中断。公司称自托管和本地部署的 Vault、Terraform、Packer、Boundary、Consul、Nomad 不受影响，官方发布的版本和自家维护的 Terraform provider 已核实完整。HashiCorp 尚未说明入侵途径、客户数据是否被访问，也未说明此事与 12 月 7 日披露的 CI 系统凭据被盗（12 月 8 日晨报已报）是否有关。</p>
+      <a class="src detail" href="d/06-hashicorp-hcp-terraform-unauthorized-access.html" data-original="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/07-nemesiis-exploited-cisa-kev-six-additions.html">后续：NemesIIS 披露后 36 小时内已有 1400 多家机构的 IIS 服务器被入侵，CISA 将 6 个在野利用漏洞列入 KEV</a></h3>
+      <p>The Register 援引 Huntress 的数据称，截至 UTC 12 月 9 日 21:00（上海时间 12 月 10 日 05:00），Huntress 已观察到 1579 台 IIS 服务器被入侵，涉及 1437 家机构；攻击者在入侵后部署网页后门、XMRig 挖矿程序、提权工具，并搜寻 AWS 密钥和 ASP.NET machineKey。CISA 美国时间 12 月 9 日向已知被利用漏洞目录新增 6 个漏洞，包括 NemesIIS（.NET Framework CVE-2026-142748）、F5 BIG-IP APM、F5 AI Guardrails、Cisco 安全邮件网关、Linux 内核 BPF 和 WhatsApp，其中 4 个要求联邦机构在 12 月 12 日前完成处置。NemesIIS 漏洞本身及微软修复见 12 月 9 日晨报，这里是在野利用规模和 CISA 列入目录的新进展。</p>
+      <a class="src detail" href="d/07-nemesiis-exploited-cisa-kev-six-additions.html" data-original="https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704">阅读详情</a>
+    </article>
+
+    <div class="sec">
+      <h2>身份与访问</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>Okta 通过 Barndoor 接入跨应用访问（Cross App Access）协议、把身份管控扩展到企业 AI 智能体，相关报道时间为上海时间 12 月 9 日 13:42，落在本窗口之前。本窗口没有新的单点登录或零信任主条。</p>
+    </article>
+
+    <div class="sec">
+      <h2>隐私与监管</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>美国 2027 财年国防授权法案的芯片出口管制条款见昨日午报，本窗口未见众议院表决结果。Tom's Hardware 援引彭博社报道，ASML 对法案中的《MATCH 法》表示担忧，称可能损害美国与欧洲盟友之间的信任，属对已报事项的表态。英国投资平台 Hargreaves Lansdown 遭网络攻击、部分客户姓名、出生日期、国民保险号和持仓余额被窃，受影响人数未公布，不单列。</p>
+    </article>
+
+    <div class="sec">
+      <h2>消费电子</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>苹果 2026 年美国区 App Store 年度榜单显示 ChatGPT 连续两年居免费 iPhone 应用榜首，属榜单发布；印度海得拉巴首家 Apple Store 开业、苹果发布壁纸等不构成新品。本窗口没有新的消费电子产品。</p>
+    </article>
+
+    <div class="sec"><h2>大厂平台政策</h2></div>
+    <article class="card">
+      <h3><a href="d/08-uk-cma-meta-whatsapp-rival-ai-agents.html">英国竞争与市场管理局调查 Meta 限制第三方 AI 智能体接入 WhatsApp，并表示倾向于采取临时措施</a></h3>
+      <p>英国竞争与市场管理局（CMA）当地时间 12 月 9 日宣布，依据《1998 年竞争法》调查 Meta 是否阻止竞争对手的 AI 智能体通过 WhatsApp 与用户互动，包括收回部分智能体原先已有的接入。CMA 指出，Meta 自家的 AI 智能体 Muse 11 月 23 日在英国上线，在 WhatsApp 上位置显眼，而同期 Meta 采取措施限制多个竞争智能体接入。CMA 已告知 Meta，倾向于在调查期间采取临时措施，要求其恢复竞争对手的接入；欧盟此前也对 Meta 展开类似调查，并已采取临时措施。</p>
+      <a class="src detail" href="d/08-uk-cma-meta-whatsapp-rival-ai-agents.html" data-original="https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp">阅读详情</a>
+    </article>
+
+    <footer>搜打撤 · 每天 08:20 / 14:00 更新 · HTML 在我电脑上</footer>
+  </div>
+</body>
+</html>
