@@ -4,7 +4,7 @@
 
 上期悬而未决事项的结果：英伟达延迟的 10-Q 已在宽限期最后一天（美东 12 月 9 日 16:41，上海 12 月 10 日 05:41）提交，见 04；Node.js 预告的 12 月 9 日安全版本已于上海时间 12 月 9 日 16:57 发布，见 05。
 
-本窗口检索来源：IT之家 RSS、TechCrunch RSS、The Verge RSS、Ars Technica RSS、BleepingComputer RSS、The Hacker News RSS、The Register RSS、SecurityWeek RSS、OpenAI 新闻 RSS、英伟达博客 RSS（本窗口无新帖）、CISA 通告 RSS 与已知被利用目录官方 JSON（目录版本 2026.12.09，12 月 9 日新增 6 个）、Node.js 官方博客 RSS 与安全公告、GitHub Changelog RSS、36氪 RSS 与快讯 RSS、少数派 RSS、cursor.com/changelog（最新仍为 12 月 7 日）、群晖中英文新闻稿（最新仍为 12 月 9 日 GS3400）与安全通告（最新仍为 SA-26:24，12 月 3 日 17:14）、威联通安全通告页（访问返回 403，改用网页检索，未见本窗口新通告）、x.ai/news（最新产品帖仍为 9 月 21 日 Grok 4.7）、Anthropic 新闻页与产品更新页、HashiCorp 安全公告 HCSEC-2026-64、英国政府官网 CMA 新闻稿、CNBC、澎湃新闻。马斯克 X 帖通过 X 接口拉取本窗口内全部帖子，未见其本人就 Grok 训练、版本阶梯或发布时间作出新的一手说明，故不写版本阶梯。CNVD 列表页返回 521、360 威胁情报站连接失败，中文反勒索通报改用网页检索，未见本窗口新的重大通报。
+本窗口检索来源：IT之家 RSS、TechCrunch RSS、The Verge RSS、Ars Technica RSS、BleepingComputer RSS、The Hacker News RSS、The Register RSS、SecurityWeek RSS、OpenAI 新闻 RSS、英伟达博客 RSS（本窗口无新帖）、CISA 通告 RSS 与已知被利用目录官方 JSON（目录版本 2026.12.09，12 月 9 日新增 6 个）、Node.js 官方博客 RSS 与安全公告、GitHub Changelog RSS、36氪 RSS 与快讯 RSS、少数派 RSS、cursor.com/changelog（最新仍为 12 月 7 日）、群晖中英文新闻稿（最新仍为 12 月 9 日 GS3400）与安全通告（最新仍为 SA-26:24，12 月 3 日 17:14）、威联通安全通告页（访问返回 403，改用网页检索，未见本窗口新通告）、x.ai/news（本窗口无新帖）、Anthropic 新闻页与产品更新页、HashiCorp 安全公告 HCSEC-2026-64、英国政府官网 CMA 新闻稿、CNBC、澎湃新闻。马斯克 X 帖通过 X 接口拉取本窗口内全部帖子，未见其本人就 Grok 训练、版本阶梯或发布时间作出新的一手说明，故不写版本阶梯。CNVD 列表页返回 521、360 威胁情报站连接失败，中文反勒索通报改用网页检索，未见本窗口新的重大通报。
 
 ## 非空卡片
 01 行业 — Nscale 暂停为 Anthropic 建设的 Monarch 数据中心，项目融资预计明年一季度完成
