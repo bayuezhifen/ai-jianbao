@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美光宣布率先出货通过验证的车规级 LPDDR6 样品，系统内存带宽超过 2TB/s，比同类 LPDDR5X 配置高约 80% · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">存储与网络硬件</div>
+    <h1>美光宣布率先出货通过验证的车规级 LPDDR6 样品，系统内存带宽超过 2TB/s，比同类 LPDDR5X 配置高约 80%</h1>
+    <p class="lede">美光美国东部时间 12 月 10 日晚（上海时间 12 月 11 日上午）宣布，已率先向部分生态合作伙伴提供通过验证的车规级 LPDDR6 样品，供其评估和验证未来的车载平台。</p>
+    <div class="meta">
+      <span>2026-12-11</span>
+      <span class="dot"></span>
+      <span>存储与网络硬件</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>美光科技（Micron）美国东部时间 12 月 10 日宣布，公司率先出货通过验证的车规级 LPDDR6 内存样品，面向下一代智能、软件定义汽车，同时也为通用机器人和人形机器人等更广泛的“物理 AI”系统打基础。按上海时间计算，这一公告发布于 12 月 11 日上午 10 点左右，落在今天午间简报的覆盖窗口内。</p>
+<p>美光称，这款基于 1γ（1-gamma）制程的新一代低功耗 DDR 内存，能够提供高级驾驶辅助系统（ADAS）、无人驾驶出租车和 AI 车载信息娱乐系统所需的高带宽、低功耗和可靠性。与同类 LPDDR5X 配置相比，车规级 LPDDR6 的带宽高出约 80%，系统内存带宽超过 2TB/s。美光给出的测算依据是：15 颗 LPDDR6 封装在每引脚 12.8Gb/s 速率下，扣除每突发元数据和链路保护开销后，可用数据带宽约为 2.05TB/s；15 颗 LPDDR5X 封装在每引脚 9.6Gb/s 速率下约为 1.15TB/s。因此这是特定多封装系统配置下的可用吞吐量对比，而不只是信号速率之比。</p>
+<p>美光汽车与嵌入式事业部高级副总裁兼总经理 Kris Baxter 表示，“物理 AI”是数据中心之外下一个重要的增长领域之一，车规级 LPDDR6 能让客户更快、更高效地搬运数据，同时满足汽车市场严苛的可靠性要求。美光还强调，汽车零部件必须在极端工况和较长的整车生命周期内保持稳定，公司为此在质量、可靠性和寿命方面做了针对性设计，功能安全设计的重点是保护实时驾驶决策所用内存和数据的完整性。</p>
+<p>多家芯片和设计工具厂商在美光的新闻稿中表态。高通汽车业务负责人 Nakul Duggal 称，车规级 LPDDR6 是支持更复杂 AI 负载所需内存技术的重要进展；联发科联席首席运营官兼首席财务官 David Ku 表示，期待与美光一起，让车企更快地推出基于联发科 Dimensity AX 平台的下一代智能汽车。Mobileye 称其下一代 SoC 平台将以 JEDEC 标准中的最高速度等级集成 LPDDR6；新思科技、Cadence 和 Altera 也分别提到与美光在 LPDDR6 上的合作。据台湾《财讯快报》报道，这款产品获得高通、新思、联发科、Cadence、Altera 等厂商点名搭配。</p>
+<p>需要注意的是，这次出货的是供合作伙伴评估和开发的样品，并不意味着 LPDDR6 已经用于量产车型。Unite.AI 也指出，Mobileye 和 Axelera 目前处于使用美光 LPDDR6 模型进行仿真和设计的阶段。美光没有公布样品的具体容量规格、量产时间表和价格。</p>
+<p>对存储行业而言，车载和机器人等端侧 AI 场景正在成为 DRAM 厂商在数据中心之外的新增长方向。随着车企把摄像头、传感器、导航和语音等功能集中到更强大的中央计算平台上，内存带宽对系统性能和响应速度的影响越来越直接，这也是 LPDDR6 率先以车规版本进入验证阶段的原因之一。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：美光新闻稿（经 Yahoo Finance 转载）、Unite.AI、台湾《财讯快报》均称美光率先出货通过验证的车规级 LPDDR6 样品，基于 1-gamma 制程，带宽比同类 LPDDR5X 配置高约 80%，系统带宽超过 2TB/s。</li>
+<li>多方一致：样品面向部分生态合作伙伴，用于平台评估和开发，并非量产车型。</li>
+<li>时间核对：新闻稿发布时间为美国东部时间 12 月 10 日 21:00，即上海时间 12 月 11 日 10:00，在本窗口内。</li>
+<li>待确认：容量规格、量产时间和价格，美光未公布。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://finance.yahoo.com/technology/ai/articles/micron-first-ship-automotive-grade-020000100.html" target="_blank" rel="noopener">Micron 新闻稿（Yahoo Finance 转载）：Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge</a><span class="role">官方</span></li>
+        <li><a href="https://www.unite.ai/micron-ships-automotive-lpddr6-samples-for-ai-vehicle-platforms/" target="_blank" rel="noopener">Unite.AI：Micron Ships Automotive LPDDR6 Samples for AI Vehicle Platforms</a><span class="role">次要</span></li>
+        <li><a href="https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%89%E9%80%9A%E9%81%8E%E9%A9%97%E8%AD%89%E8%BB%8A%E7%94%A8%E7%B4%9Alpddr6%E6%A8%A3%E5%93%81%E5%87%BA%E8%B2%A8-%E7%8D%B2%E9%AB%98%E9%80%9A-%E6%96%B0%E6%80%9D-%E8%81%AF%E7%99%BC%E7%A7%91%E7%AD%89%E6%8E%A1%E7%94%A8-033543455.html" target="_blank" rel="noopener">台湾 Yahoo 股市（财讯快报）：美光通過驗證車用級LPDDR6樣品出貨，獲高通、新思、聯發科等採用</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

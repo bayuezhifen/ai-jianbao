@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiniMax 内部模型 MIM 开启小范围内测，向受信任的机构、企业和研究人员开放 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">行业</div>
+    <h1>MiniMax 内部模型 MIM 开启小范围内测，向受信任的机构、企业和研究人员开放</h1>
+    <p class="lede">MiniMax 12 月 11 日宣布，保留了部分前沿能力的内部模型 MIM 开始小范围内测，只面向受信任的机构、企业和研究人员。公司同时说明，公开的 M4 正式版已经限制了部分前沿能力。</p>
+    <div class="meta">
+      <span>2026-12-11</span>
+      <span class="dot"></span>
+      <span>行业</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>MiniMax 12 月 11 日宣布，其内部模型（MiniMax Internal Model，简称 MIM）即日起向受信任的机构、企业和研究人员开放小范围内测。据 IT之家、新浪等报道，MiniMax 表示，在研发 MiniMax M4 的过程中，发现模型在一些前沿研究中表现出超出内部预期的能力，此前披露的密码学相关研究就是其中一例。</p>
+<p>围绕这一判断，MiniMax 采取了分级发布的做法。公开的 M4 正式版限制了部分前沿能力，目的是从源头上防止技术被滥用；内部模型 MIM 则保留了部分领域的最前沿能力，但只在小范围内向经过筛选的对象开放。MiniMax 称，内测期间会持续迭代模型，并完善防护措施。官方给出的说法是：当模型的前沿能力超出公司自身理解时，必须做好分析和防护；但这些先进能力也不应被简单封存，而应交给专业科研机构，帮助它们开展有意义的前沿研究。</p>
+<p>密码学相关研究是这次分级发布的直接背景。MiniMax 11 月 20 日发布的研究文章称，其研究团队利用最新内部模型对现代密码方案开展了系统性的自动化密码分析，发现了多处此前未知的算法构造缺陷，并把多项原本停留在理论层面的攻击推进到秒级至分钟级即可完成。文章提到，针对历届 NIST 国际密码标准化竞赛，该内部模型首次攻破了多个此前没有已知实际攻击的候选算法；分析范围还扩展到近年发表于国际密码学顶会、顶刊的论文和竞赛优胜方案。</p>
+<p>M4 本身是 MiniMax 12 月 4 日发布的旗舰模型。官方介绍称，M4 是总参数 2.74 万亿、单个 Token 激活 660 亿参数的原生多模态模型，支持 100 万 Token 上下文，已在 MiniMax API、M Plan 和 MiniMax Code 上线，模型权重将在稍后开放。12 月 11 日《人民日报》评论在讨论国产算力时也提到，M4 在多项评测榜单中暂时位居开源模型第一。</p>
+<p>从行业背景看，前沿模型的能力边界正在成为各家公司发布策略的一部分。OpenAI 与 Anthropic 12 月 5 日曾发布联合声明，介绍双方研究人员在测试未发布模型时发现的密码学进展。MiniMax 此次的做法是把公开版本和内部版本分开：公开版本收紧能力，内部版本在受控范围内交给专业机构使用。这种安排既回应了滥用风险，也保留了让科研机构利用前沿能力的空间。</p>
+<p>目前官方公布的信息有限：内测的具体准入标准、参与机构名单、MIM 与公开版 M4 在能力上的具体差别，以及内测何时结束，都没有公开。国内企业和国内个人可以分别通过 MiniMax 开放平台的申请页面提交申请。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：IT之家、新浪（观点网、新闻眼）均称 MiniMax 12 月 11 日起将内部模型 MIM 向受信任的机构、企业和研究人员开放小范围内测；公开的 M4 正式版限制了部分前沿能力。</li>
+<li>多方一致：MiniMax 称分级发布的背景是 M4 研发中出现超出内部预期的前沿能力，例如此前披露的密码学相关研究。</li>
+<li>待确认：内测准入标准、参与方名单和 MIM 与公开版的具体能力差异，官方未披露。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/040/361.htm" target="_blank" rel="noopener">IT之家：MiniMax 内部模型 MIM 开启小范围内测，向受信任的机构、企业和研究人员开放</a><span class="role">主来源</span></li>
+        <li><a href="https://cj.sina.com.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Festate%2Fintegration%2F2026-12-11%2Fdoc-inkctqzq6016175.shtml" target="_blank" rel="noopener">新浪财经（观点网）：MiniMax内部模型MIM开启小范围内测 保留部分前沿能力</a><span class="role">次要</span></li>
+        <li><a href="https://www.minimax.cn/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model" target="_blank" rel="noopener">MiniMax Research：评估 MiniMax 内部模型的密码分析能力</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

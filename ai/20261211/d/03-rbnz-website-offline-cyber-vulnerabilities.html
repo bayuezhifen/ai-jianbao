@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新西兰储备银行因新发现的漏洞主动关闭官网，期间改用临时网站发布紧急信息 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>新西兰储备银行因新发现的漏洞主动关闭官网，期间改用临时网站发布紧急信息</h1>
+    <p class="lede">新西兰储备银行当地时间 12 月 11 日下午（上海时间当天中午前后）宣布，为应对新发现的漏洞，已主动将官网下线，并设立临时网站发布紧急信息。此事发生在该行当天稍早建议民众在另一家银行开户以防网络攻击之后。</p>
+    <div class="meta">
+      <span>2026-12-11</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>新西兰储备银行（RBNZ）当地时间 12 月 11 日下午宣布，已主动将官方网站下线。据 1News 报道，该行最初的声明称，此举是为了防范“潜在的网络安全攻击”。新西兰先驱报（NZ Herald）报道，储备银行在当天下午 4 点 40 分更新声明，表示“我们已采取主动措施，处理最近发现的漏洞”，并称网站预计会在相关工作完成前保持下线。在此期间，储备银行设立了临时网站，用于发布紧急信息，并向公众为带来的不便道歉。</p>
+<p>此事的时间点比较微妙。就在同一天早些时候，储备银行刚刚建议新西兰民众考虑在第二家银行或存款机构开立账户。储备银行专项监管总监斯科特·麦金农当时表示，网络攻击和其他运营事故随时可能发生，可能暂时影响人们使用账户或进行支付的能力；与第二家存款机构保持业务往来是明智的预防措施，在另一账户中留存一些资金，有助于在主要银行服务中断时继续满足日常资金需要。新西兰银行协会首席执行官罗杰·博蒙特也认为开设多个账户是合理做法，同时强调存款机构仍有责任管理网络风险、保持运营韧性。</p>
+<p>据新西兰先驱报报道，麦金农还提醒受监管机构，储备银行希望它们的董事会和管理层认真对待网络风险并做好规划，包括为假期期间可能出现的问题做好应对准备。他说，储备银行正与澳大利亚同行保持联系，关注近期网络服务中断事件，评估对纽西兰金融业的影响。新西兰金融市场管理局总法律顾问利亚姆·梅森表示，该局计划在 2027 年初与储备银行一起，进一步评估金融业面临的网络威胁及其应对准备情况。</p>
+<p>背景是澳大利亚和新西兰近期接连发生网络安全事件。澳大利亚超市运营商 Woolworths 上周披露黑客获取了 1400 万名客户的个人数据，本周再次遭攻击后暂停了网上购物；澳大利亚国民银行本周披露网络攻击导致网上银行和手机银行服务中断；家居建材连锁 Bunnings 也报告一套系统遭到未授权访问。新西兰国家网络安全中心的报告也指出，网络犯罪和网络勒索的发生频率和严重程度都在上升。</p>
+<p>储备银行没有说明漏洞的具体性质、是否已有攻击者利用，也没有给出网站恢复的时间。目前公开信息只能确认，这是储备银行出于防范目的主动下线官网，并非已确认的入侵事件。后续需要关注储备银行是否披露漏洞细节、官网何时恢复，以及新西兰金融监管机构对金融业网络安全的进一步评估。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：1News、NZ Herald、RNZ 均称新西兰储备银行 12 月 11 日（周五）下午主动将官网下线，理由是防范潜在网络安全问题或处理新发现的漏洞，并设立临时网站。</li>
+<li>多方一致：同一天早些时候，储备银行建议民众考虑在第二家银行开户，以应对网络攻击或故障导致的服务中断。</li>
+<li>时间核对：NZ Herald 报道储备银行 4:40pm（新西兰夏令时）更新声明，约为上海时间 11:40；彭博相关报道时间为上海时间 11:11，均在本窗口内。</li>
+<li>待确认：漏洞细节、是否遭利用、官网恢复时间，储备银行未公布。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.1news.co.nz/2026/12/11/reserve-bank-takes-website-offline-over-potential-cyber-exploit/" target="_blank" rel="noopener">1News：Reserve Bank takes website offline over potential cyber exploit</a><span class="role">主来源</span></li>
+        <li><a href="https://www.nzherald.co.nz/business/companies/banking-finance/reserve-bank-takes-its-website-offline-in-face-of-potential-cybersecurity-exploit/VCCOAQ5H3NHPJGBJ3T2Y7XOFX4/" target="_blank" rel="noopener">NZ Herald：Reserve Bank takes website offline over vulnerabilities, tells regulated entities to be prepared to respond to incidents over summer</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/040/359.htm" target="_blank" rel="noopener">IT之家（据路透社）：新西兰储备银行提醒民众：应对网络攻击，最好多开一个银行账户</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
