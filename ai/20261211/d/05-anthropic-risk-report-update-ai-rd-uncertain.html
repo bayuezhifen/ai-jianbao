@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic 更新 8 月风险报告：失对齐灾难性风险仍为“低”但有所上升，AI 研发自动化风险由“低”改为“不确定” · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Claude / Anthropic</div>
+    <h1>Anthropic 更新 8 月风险报告：失对齐灾难性风险仍为“低”但有所上升，AI 研发自动化风险由“低”改为“不确定”</h1>
+    <p class="lede">Anthropic 发布对 8 月风险报告的两项更新，调整了对失对齐和 AI 研发自动化两类灾难性风险的评估，并介绍了推迟下一代前沿模型预训练等应对措施。</p>
+    <div class="meta">
+      <span>2026-12-11</span>
+      <span class="dot"></span>
+      <span>Claude / Anthropic</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Anthropic 在新闻页发布公告，称正在发布对 2026 年 8 月风险报告的两项更新，以反映最新内部模型如何改变公司对两类灾难性风险的评估：一是模型失对齐带来的风险，二是自动化 AI 研发（即用 AI 模型训练其后继模型）带来的风险。Anthropic 官方账号在 X 上发帖宣布：“我们正在发布对 2026 年 8 月风险报告的两项更新。这些更新反映了我们最新的内部模型如何改变我们对两类风险的评估：自动化 AI 研究和失对齐。”该帖发布于世界时 12 月 11 日 00:35，对应上海时间 12 月 11 日 08:35，在本期截稿前。</p>
+<p>关于失对齐，Anthropic 的最新评估是灾难性风险为“低”，但比 8 月有所上升。8 月时，公司认为证据指向“很低”的风险，但出于谨慎仍评为“低”，以便分析几起网络安全评估事件。Anthropic 强调，这次调整并非基于任何内部事件，也不是因为观察到某种与对齐有关的具体行为，而是因为当前最好的内部模型（在更新中称为“Model 7”）比 8 月报告涵盖的模型能力强得多，使公司比以往更难对自己的评估有把握。公司也承认，现有证据容许对风险有多种看法，新评估部分依赖主观判断。</p>
+<p>关于 AI 研发自动化，Anthropic 在 8 月报告中将其灾难性风险评为“低”，现在改为“不确定”。公司解释，“不确定”是指已不能再说风险很低，但认为称之为“中”或“高”又言过其实。调整的一个主要原因是安全：尽管已采取的措施提升了安全水平，但正如 8 月所说，公司认为目前没有任何前沿模型开发商的安全措施，足以阻止最老练、资源最充足的威胁行为者窃取模型权重或其他关键资产。</p>
+<p>Anthropic 表示，公司尚未完全实现 AI 研发自动化，即模型还不能完全从零开始构建自己的后继者；但已经开始看到一些案例，模型能独立从头到尾完成一项改进，并且效果好到可以直接用于生产。公司认为，如果不有意识地控制能力提升的节奏，AI 开发可能进一步加速，从而增加多方面风险。</p>
+<p>应对措施方面，Anthropic 表示已将下一个前沿模型的预训练推迟到 1 月，以便改进保护模型权重的安全和模型对齐质量，如果对进展不满意还会继续推迟。公司没有暂停较小规模的研发、实验性预训练和对现有基础模型的后训练。此外，公司正在试验一项措施：在把新的前沿模型用于能力研究之前，先等待 14 天。公司还开发了访问受到高度限制的计算集群，用于训练和运行能力最强的模型，使模型权重更难被窃取。</p>
+<p>Anthropic 称，发布这些更新是为了公开自身在开发强大 AI 时面临的风险，并帮助公众理解 AI 公司总体上需要在哪些方面降低风险，同时鼓励各家前沿实验室报告其模型（包括内部模型）的风险。公司计划在未来几个月发布下一份完整的风险报告。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>一致：Anthropic 官方公告与官方 X 帖均称发布对 8 月风险报告的两项更新，涉及自动化 AI 研发和失对齐两类风险。</li>
+<li>时间：官方 X 帖发布于上海时间 12 月 11 日 08:35。</li>
+<li>待确认：下一代前沿模型预训练推迟到 1 月的具体日期，以及 14 天等待期是否会调整；未检索到主流媒体对该更新的详细报道。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener">Anthropic：Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</a><span class="role">官方</span></li>
+        <li><a href="https://x.com/AnthropicAI/status/2131186019987063040" target="_blank" rel="noopener">Anthropic 官方 X 帖（宣布发布风险报告更新）</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic 宣布主动式工作智能体 Claude Duet 结束研究预览，取消等候名单，向 150 多个国家和地区的付费用户开放 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Claude / Anthropic</div>
+    <h1>Anthropic 宣布主动式工作智能体 Claude Duet 结束研究预览，取消等候名单，向 150 多个国家和地区的付费用户开放</h1>
+    <p class="lede">Anthropic 当地时间 12 月 10 日宣布 Claude Duet 结束研究预览，取消等候名单，向 150 多个国家和地区的 Pro、Max、Ultra 和 Team 订阅用户开放。</p>
+    <div class="meta">
+      <span>2026-12-11</span>
+      <span class="dot"></span>
+      <span>Claude / Anthropic</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Anthropic 当地时间 12 月 10 日宣布，主动式工作智能体 Claude Duet 结束研究预览，并取消等候名单。Duet 现已在 150 多个国家和地区，面向 Pro、Max、Ultra 和 Team 订阅用户开放，包含在订阅内，不额外收费。官方说明，欧洲经济区、英国和瑞士暂未开放，公司正在推进这些地区的支持；企业版客户可以通过客户团队申请参加私测。</p>
+<p>Duet 于今年 10 月以研究预览形式推出，最初面向美国的 Pro 和 Max 用户。它是一个独立应用，可在 iOS、Android、Mac 和网页端使用。与等待用户提问的聊天机器人不同，Duet 会在一天中主动检查用户连接的邮箱、日历等工具，不等吩咐就接手任务，例如为下一次客户通话提议时间、制作拖延已久的幻灯片，或根据会议记录搭建网页原型。</p>
+<p>Anthropic 介绍，Duet 默认运行在 Claude Opus 5.5 上，在云端拥有自己的计算机和浏览器，用户离开后仍可继续工作。它每天早晨发送一份简短汇报，内容可能包括当日优先事项、夜间进展和会议准备；白天则提示哪些事情紧急、哪些可以稍后处理。用户可以通过打字或语音，在同一个持续对话中向它交代目标。</p>
+<p>与研究预览相比，正式版在四个方面做了调整：更多工作由智能体自己完成后再交给用户审阅；请求批准的次数减少，在邮件、日历和文档相关工作开始前，询问次数比预览期少约三分之一；与 Claude 其他产品的结合更紧密，可以从 Duet 启动项目或 Claude Code 会话；用户也可以查看它的浏览器操作，随时接手。付款、删除等风险较高的操作仍需用户批准。发送敏感信息、付款等关键操作前，一个独立的安全分类器会检查该操作是否符合用户要求。</p>
+<p>在团队版方面，Anthropic 更新日志写明，Team 方案的 Duet 将于 2026 年 12 月 17 日开启，团队所有者可以提前开启或保持关闭。SiliconANGLE 报道，企业客户可通过客户团队申请私测，Duet 与 Claude 和 Claude Code 共用同一套用量额度。</p>
+<p>9to5Mac 指出，这次扩大开放使 Duet 与 ChatGPT 的 Dots、Meta 的 Muse 以及 Grok Bot 处于同一类产品竞争中，这些智能体都能跨多个已连接的应用处理任务。Anthropic 表示，接下来将推进欧洲经济区、英国和瑞士的支持，并计划支持通过电子邮件和更多即时通讯平台联系 Duet。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：Anthropic 官方文章、更新日志、9to5Mac、SiliconANGLE、IT之家均称 Claude Duet 结束研究预览、取消等候名单，向 150 多个国家和地区的 Pro、Max、Ultra 和 Team 用户开放。</li>
+<li>多方一致：欧洲经济区、英国和瑞士暂未开放；正式版请求批准的次数比预览期减少约三分之一。</li>
+<li>补充：更新日志称 Team 方案于 12 月 17 日开启 Duet。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener">Anthropic：Work has a new rhythm with Claude Duet</a><span class="role">官方</span></li>
+        <li><a href="https://claude.com/changelog/claude-duet-out-of-research-preview" target="_blank" rel="noopener">Anthropic 更新日志：Claude Duet is out of research preview</a><span class="role">官方</span></li>
+        <li><a href="https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/" target="_blank" rel="noopener">9to5Mac：Claude Duet drops waitlist, expands to more than 150 countries</a><span class="role">次要</span></li>
+        <li><a href="https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/" target="_blank" rel="noopener">SiliconANGLE：Anthropic&#x27;s Claude Duet AI agent for work leaves research preview and drops its waitlist</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/040/203.htm" target="_blank" rel="noopener">IT之家：Anthropic 开放主动式 AI 智能体 Claude Duet</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
