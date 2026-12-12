@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyhorse Publishing 起诉 SpaceXSI，指控其从盗版“影子图书馆”获取该社图书训练 Grok · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Grok / xAI</div>
+    <h1>Skyhorse Publishing 起诉 SpaceXSI，指控其从盗版“影子图书馆”获取该社图书训练 Grok</h1>
+    <p class="lede">美国独立出版商 Skyhorse Publishing 在加州北区联邦法院起诉 SpaceXSI，指控对方使用盗版图书训练 Grok。这是继《纽约时报》之后，SpaceXSI 近期再次因 Grok 训练数据被图书或新闻出版方起诉。</p>
+    <div class="meta">
+      <span>2026-12-12</span>
+      <span class="dot"></span>
+      <span>Grok / xAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Wisevoter 援引路透社报道称，美国独立出版商 Skyhorse Publishing Inc 于当地时间 12 月 11 日（周五）在美国加州北区联邦地区法院起诉 SpaceX Super Intelligence Corp，指控对方不当使用其图书训练聊天机器人 Grok。路透社的报道标题为“图书出版商就 Grok 的 AI 训练起诉 SpaceXSI”。</p>
+<p>起诉书称，SpaceXSI 从非法的“影子图书馆”盗取了 Skyhorse 的作品，用来训练 Grok 回应人类提问。影子图书馆通常指未经授权大量收录并传播图书、论文等作品的网站。Skyhorse 由西蒙与舒斯特负责发行，其 1.2 万多种图书中有相当一部分是实用类和操作指南类书籍，涉及烹饪、园艺、飞蝇钩制作、手工艺和户外等主题。该公司也以出版塔克·卡尔森、史蒂夫·班农和罗伯特·F·肯尼迪 Jr. 等人的作品而知名。</p>
+<p>Skyhorse 在诉讼中要求赔偿因涉嫌侵犯版权造成的损失，但没有提出具体金额。报道称，SpaceXSI 发言人没有立即回应置评请求。</p>
+<p>这起诉讼是版权方围绕 AI 训练数据起诉科技公司的又一例。Wisevoter 援引路透社称，版权所有者针对 OpenAI、Anthropic 等公司提起的此类诉讼已有数十起。就 SpaceXSI 而言，图书出版方此前已有动作：Cognella、Cambronne 和 Chicken Soup for the Soul 等在 11 月 4 日分别在加州北区联邦法院对 SpaceX Super Intelligence 提起版权诉讼。</p>
+<p>新闻出版方方面，《纽约时报》12 月 7 日晚在旧金山起诉 SpaceXSI，指控其未经许可使用时报文章训练 Grok，并索赔数十亿美元。该案本简报 12 月 9 日两期已作报道。Skyhorse 的起诉发生在时报起诉后的同一周。</p>
+<p>Wisevoter 在文章中附上了一个投票问题，询问 AI 公司是否可以在未经作者许可的情况下用图书训练聊天机器人。Wisevoter 列出的时间线显示，SpaceX 于 2026 年 2 月收购 xAI，2026 年 10 月将 AI 部门更名为 SpaceX Super Intelligence；《纽约时报》于 12 月 7 日晚对 SpaceXSI 提起类似的 AI 训练诉讼，Skyhorse 则在 12 月 11 日提起诉讼。</p>
+<p>目前法院尚未就 Skyhorse 一案作出任何裁定，案件后续进展有待观察。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：路透社报道及援引路透社的 Wisevoter 均称 Skyhorse Publishing 于 12 月 11 日在加州北区联邦法院起诉 SpaceXSI，指控其使用盗版图书训练 Grok。</li>
+<li>多方一致：起诉书称相关图书来自非法“影子图书馆”，Skyhorse 要求赔偿但未提出具体金额；SpaceXSI 未立即回应。</li>
+<li>待确认：路透社原文返回 401，未能直接读取全文，细节以援引路透社的 Wisevoter 报道为准；案号等法院信息未在已读报道中列出。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.reuters.com/legal/legalindustry/book-publisher-sues-spacexsi-over-grok-ai-training-2026-12-11/" target="_blank" rel="noopener">路透社：Book publisher sues SpaceXSI over Grok AI training</a><span class="role">主来源</span></li>
+        <li><a href="https://wisevoter.com/world/us/2026/12/11/skyhorse-publishing-sues-spacex-grok-training" target="_blank" rel="noopener">Wisevoter：Skyhorse Publishing Sues SpaceX Over Alleged Use of Its Books to Train Grok Chatbot</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

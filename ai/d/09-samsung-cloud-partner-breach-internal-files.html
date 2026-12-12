@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩媒：黑客借外包合作伙伴入侵三星电子云办公系统，数千份内部文件疑似外泄 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>韩媒：黑客借外包合作伙伴入侵三星电子云办公系统，数千份内部文件疑似外泄</h1>
+    <p class="lede">据韩国媒体 IT Chosun 报道，攻击者先攻破一家负责管理三星电子云办公系统的韩国国内外包合作伙伴，再借此进入三星的云环境，数千份内部文件疑似外泄。三星表示正在调查。</p>
+    <div class="meta">
+      <span>2026-12-12</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>韩国媒体 IT Chosun 12 月 11 日报道，三星电子的云端办公系统出现遭黑客入侵的迹象，数千份内部文件疑似外泄。SamMobile、Android Headlines、SammyGuru 以及 IT之家等媒体随后转述了这一报道。</p>
+<p>报道称，攻击者并没有直接攻入三星自身的网络，而是先攻破了一家负责管理三星云端办公系统的韩国国内外包合作伙伴，借此取得访问权限，再进入三星的云环境。泄露的内容主要是与工作相关的文件，其中包括 Office 文档。关于数据量，IT之家和 SammyGuru 转述为“可能达到数十 GB”，SamMobile 和 Android Headlines 则写作“超过 10GB”。</p>
+<p>目前，这家外包合作伙伴的名称没有公开，攻击者也未被指认。泄露文件具体包含哪些信息、是否涉及敏感的商业数据，同样不清楚。多家媒体指出，报道没有说明客户账户或半导体生产系统是否受到影响。三星电子告诉 IT Chosun，公司正在调查事件的具体经过，尚未公布攻击和涉事文件的更多细节。</p>
+<p>这起事件凸显了外包服务商和云办公系统带来的供应链风险。外包合作伙伴往往持有客户系统的合法访问权限，攻击者一旦拿下这类服务商，就可能绕过大企业自身的网络防护，直接进入共享的工作文件夹。即便泄露的是日常办公文档，数量庞大时也可能暴露内部流程、项目进度和员工联系方式等信息。</p>
+<p>时间上，这起事件发生在韩国多家大型科技企业接连遭遇云端入侵之后。据 Android Headlines 和 SammyGuru 报道，12 月 6 日，LG CNS 运营的一个云电脑管理服务器被发现存在未授权活动，LG 电子、LG 新能源和 LG CNS 受到影响；韩国科学技术信息通信部已组建公私联合调查组调查该事件。目前没有迹象表明三星事件与 LG 相关事件有关联。</p>
+<p>对企业而言，这类事件再次提醒：对外部服务商的账号权限、访问范围和安全状况进行审查，与保护自身网络同样重要。三星方面的调查结果、泄露范围以及是否涉及敏感数据，仍有待官方进一步披露。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：IT之家、SamMobile、SammyGuru、Android Headlines 均援引 IT Chosun 报道，称攻击者通过一家韩国国内外包合作伙伴进入三星电子云办公系统，数千份内部文件疑似外泄，合作伙伴未被点名。</li>
+<li>多方一致：三星表示正在调查事件经过，尚未公布更多细节。</li>
+<li>分歧：泄露数据量，IT之家、SammyGuru 称“数十 GB”，SamMobile、Android Headlines 称“超过 10GB”。</li>
+<li>待确认：是否涉及敏感商业数据、客户账户或生产系统，目前均未确认。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/040/823.htm" target="_blank" rel="noopener">IT之家：三星云办公系统被“跳板”攻击，数千份内部 Office 文件疑遭泄露</a><span class="role">主来源</span></li>
+        <li><a href="https://www.sammobile.com/news/thousands-of-internal-samsung-documents-leaked-in-latest-cyberattack/" target="_blank" rel="noopener">SamMobile：Thousands of internal Samsung documents leaked in latest cyberattack</a><span class="role">次要</span></li>
+        <li><a href="https://www.androidheadlines.com/2026/12/samsung-cloud-partner-breach-internal-documents.html" target="_blank" rel="noopener">Android Headlines：Hackers Leak Thousands of Samsung Internal Documents After Breaching a Cloud Partner</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

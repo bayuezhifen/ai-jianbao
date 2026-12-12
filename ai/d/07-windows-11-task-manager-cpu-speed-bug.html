@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>微软确认 Windows 11 任务管理器 CPU 频率显示错误，将在后续更新中修复 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面</div>
+    <h1>微软确认 Windows 11 任务管理器 CPU 频率显示错误，将在后续更新中修复</h1>
+    <p class="lede">安装 12 月更新后，部分 Windows 11 电脑的任务管理器会把 CPU 频率固定显示在基础频率附近。微软确认该问题影响 24H2 至 26H2，表示只是显示错误，将在未来的更新中修复，但没有给出时间。</p>
+    <div class="meta">
+      <span>2026-12-12</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Neowin 12 月 11 日（美国东部时间）报道，微软已确认 Windows 11 存在任务管理器 CPU 频率显示错误。安装相关更新后，任务管理器“性能”页 CPU 选项卡中的“速度”数值可能停在基础频率或明显偏低的数值上，不再随负载变化。微软确认问题影响 Windows 11 24H2 至 26H2，并将在未来的更新中修复，但没有给出具体时间。</p>
+<p>这个问题最早可以追溯到 11 月。Pureinfotech 报道，最早的反馈出现在 11 月 23 日的微软技术社区，一名运行 Windows 11 26H2 的用户发现，安装 11 月可选预览更新 KB5132057 后，任务管理器显示的频率一直在 1.33 至 1.37 GHz 之间，而 CPU-Z 和 HWiNFO 显示处理器实际可达到 4 GHz 以上。随后，使用英特尔和 AMD 处理器的用户陆续报告了类似现象。</p>
+<p>12 月 8 日发布的安全更新 KB5135566 没有修复这一问题，12 月 10 日针对 IIS 漏洞推出的紧急更新之后，问题依然存在。Windows Latest 表示，作者在自己的英特尔、AMD 乃至高通平台电脑上都能复现。在一台搭载英特尔酷睿 Ultra 7 155H 的惠普 Spectre 笔记本上，任务管理器一直显示 1.15 GHz，即使处理器满载也不变；而 HWiNFO 同时显示平均活动频率约 1.63 GHz、平均有效频率约 1.55 GHz，部分性能核心接近 2 GHz。</p>
+<p>多家媒体和用户的交叉验证都指向同一个结论：处理器本身仍在正常升降频，出问题的只是任务管理器显示的数据，电脑性能并没有因此下降。因此，如果用户在更新后发现任务管理器里的 CPU 频率一动不动，可以先用 CPU-Z、HWiNFO 等第三方工具核对，不必据此判断处理器出现了性能问题。</p>
+<p>Windows Latest 和 Pureinfotech 都提到，这一问题在预览阶段和 Windows 预览体验计划中已有用户反馈，但仍然进入了正式更新。Windows Latest 还称已就此联系 Windows 更新团队，认为修复很快会推出。</p>
+<p>这是 12 月 Windows 11 更新之后又一个被微软确认的已知问题。本简报此前已报道，12 月更新导致部分设备蓝牙免提通话异常，以及部分设备无法使用 Windows Hello 登录。对普通用户来说，任务管理器显示错误影响较小，但如果依赖任务管理器判断 CPU 状态，在修复发布前应以第三方监控工具为准。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：Neowin、Windows Latest、Pureinfotech、快科技均称 12 月 Windows 11 更新后任务管理器 CPU 频率显示异常，属于显示错误，处理器实际频率正常。</li>
+<li>多方一致：Neowin 称微软已确认问题影响 Windows 11 24H2 至 26H2，将在未来更新中修复，未给出时间。</li>
+<li>补充：问题最早见于 11 月预览更新 KB5132057，12 月安全更新 KB5135566 与之后的紧急更新均未修复。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.neowin.net/news/windows-11-task-manager-cpu-speed-bug-confirmed-by-microsoft/" target="_blank" rel="noopener">Neowin：Windows 11 Task Manager CPU speed bug confirmed by Microsoft</a><span class="role">主来源</span></li>
+        <li><a href="https://www.windowslatest.com/2026/12/12/its-not-just-you-if-your-windows-11-pc-looks-underclocked-after-the-december-2026-update-its-a-task-manager-cpu-speed-bug-that-even-this-weeks-emergency-update-didnt-fix/" target="_blank" rel="noopener">Windows Latest：Windows 11 PC looks underclocked after the December 2026 update, Task Manager CPU speed bug</a><span class="role">次要</span></li>
+        <li><a href="https://pureinfotech.com/windows-11-task-manager-cpu-speed-bug/" target="_blank" rel="noopener">Pureinfotech：KB5135566 for Windows 11 appears to break Task Manager CPU speed reporting</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

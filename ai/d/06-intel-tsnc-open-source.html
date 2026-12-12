@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英特尔开源纹理集神经压缩技术 TSNC，称显存占用最多可降至未压缩贴图的 1/18 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">CPU / 服务器</div>
+    <h1>英特尔开源纹理集神经压缩技术 TSNC，称显存占用最多可降至未压缩贴图的 1/18</h1>
+    <p class="lede">英特尔以 MIT 许可证在 GitHub 开源面向实时渲染的纹理集神经压缩技术 TSNC（Texture Set Neural Compression），用于降低基于物理的渲染材质在存储、传输、显存和显存带宽上的开销。</p>
+    <div class="meta">
+      <span>2026-12-12</span>
+      <span class="dot"></span>
+      <span>CPU / 服务器</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Phoronix 12 月 11 日（美国东部时间）报道，英特尔本周发布了开源的纹理集神经压缩技术 TSNC，并称之为送给开发者的“early Christmas gift”。IT之家 12 月 12 日转述了这一消息。TSNC 全称 Texture Set Neural Compression，面向实时渲染，主要针对基于物理的渲染（PBR）材质占用资源过多的问题，目标是降低这类材质在存储、流式传输、显存占用和 GPU 显存带宽方面的开销。</p>
+<p>在游戏和实时图形中，一种材质通常由多张贴图组成，例如颜色、法线、粗糙度等，叠加起来体积很大。TSNC 的思路是用神经网络把一整套贴图一起压缩，利用同一材质中各张贴图之间的相关性，把整套纹理编码成一份紧凑的表示，并配合一个小型神经网络，在渲染时再还原出来。英特尔称，与未压缩的原始纹理相比，TSNC 最多可将显存占用缩小到原来的 1/18。</p>
+<p>从 Phoronix 和 IT之家的介绍看，TSNC 软件开发工具包（SDK）分为开发阶段和应用阶段两部分。开发阶段使用压缩 API，这是一个 C/C++ 库，把纹理集压缩成 TSNC 格式；应用内使用解压 API，同样是 C/C++ 库，把 TSNC 资源还原为原始图像。此外还有 HLSL 解压接口，可以直接在着色器中解压 TSNC 资源。工具方面提供了命令行工具，用于编码、解码、导出和验证资源，另有图形界面的 TSNC 编辑器。</p>
+<p>平台支持方面，Phoronix 指出，TSNC 虽然开源且号称跨平台，但目前的构建脚本主要面向 Windows 11 和支持 Direct3D 12 的设备。硬件上，英特尔 Arc B 系列显卡是重点支持对象，大部分功能也适用于 Arc A 系列，以及 AMD 和英伟达的 GPU。</p>
+<p>代码托管在 GitHub 的 intel/tsnc 仓库，采用 MIT 许可证。GitHub 页面显示，该仓库的 v1.0.0 版本于 12 月 3 日发布；Phoronix 的报道则在 12 月 11 日刊出，让这一开源项目进入更多开发者的视野。</p>
+<p>对游戏开发者和图形工程师来说，贴图是显存占用和加载时间的主要来源之一。神经压缩如果能在画质损失可接受的前提下大幅缩小材质体积，就有助于在显存有限的设备上使用更高质量的材质。不过，实际压缩效果、解压开销以及在不同硬件上的表现，还需要开发者在具体项目中验证；英特尔公布的“最多 1/18”是最佳情况下的数字。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：Phoronix、IT之家均称英特尔开源 TSNC，用于降低 PBR 材质的存储、传输、显存和带宽开销，最多可将显存占用缩小到未压缩纹理的 1/18。</li>
+<li>多方一致：SDK 包含压缩/解压 C/C++ API、HLSL 解压接口、命令行工具和图形界面编辑器；代码在 GitHub 以 MIT 许可证开源。</li>
+<li>补充：GitHub intel/tsnc 仓库显示 v1.0.0 于 12 月 3 日发布；英特尔官网 TSNC 页面返回 403，未能直接读取。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://phoronix.com/news/Intel-Texture-Set-Neural-TSNC" target="_blank" rel="noopener">Phoronix：Intel Announces Open-Source Texture Set Neural Compression &quot;TSNC&quot;</a><span class="role">主来源</span></li>
+        <li><a href="https://github.com/intel/tsnc" target="_blank" rel="noopener">GitHub：intel/tsnc — Intel(R) Texture Set Neural Compression SDK</a><span class="role">官方</span></li>
+        <li><a href="https://www.ithome.com/1/040/890.htm" target="_blank" rel="noopener">IT之家：英特尔开源 TSNC：游戏贴图最高可缩小至 1/18</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
