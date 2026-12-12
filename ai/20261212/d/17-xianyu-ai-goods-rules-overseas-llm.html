@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>闲鱼发布 AI 商品治理公告，禁止交易境外大模型账号、Token 与 API 中转服务 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">大厂平台政策</div>
+    <h1>闲鱼发布 AI 商品治理公告，禁止交易境外大模型账号、Token 与 API 中转服务</h1>
+    <p class="lede">闲鱼发布规范 AI 相关商品及服务的治理公告，明确六类禁止发布或交易的对象，并要求卖家自查删除违规商品。平台将视情节对违规账号采取限制发布、冻结等措施。</p>
+    <div class="meta">
+      <span>2026-12-12</span>
+      <span class="dot"></span>
+      <span>大厂平台政策</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>IT之家 12 月 11 日报道，闲鱼官方当天发布关于规范 AI 相关商品及服务的治理公告，明确了重点治理范围、发布与交易要求及处理方式。公告称依据《生成式人工智能服务管理暂行办法》等法规制定，目的是维护平台交易秩序。界面新闻同日报道，闲鱼列出的重点治理范围包括境外大模型相关商品及服务、境内外大模型 API 密钥及中转服务等六类。</p>
+<p>第一类针对境外大模型。平台禁止发布或交易境外大模型账号买卖、出租、共享服务，会员订阅代购、代充值服务，以及面向境外大模型提供的代注册、代下载、代部署、代问答、代生成内容等服务，涉及的产品包括但不限于 ChatGPT、Claude、Gemini、Sora 等。通过改名、隐去模型名称、使用谐音或暗语发布，但实际提供上述服务的，同样属于治理范围。</p>
+<p>第二类和第三类涉及调用资源。平台禁止发布或交易大模型 API 密钥，以及通过自建或第三方中转站、代理接口、镜像接口、聚合调用平台等方式向买家提供大模型调用能力的商品及服务，不区分境内、境外模型。平台还禁止发布或交易大模型 Token 或以 Token 计量的调用额度，无论以“额度”“积分”“充值”“代充”等名义发布，还是通过兑换码、API 密钥等形式交付，只要实际出售的是 Token 或调用额度，都按公告处理。</p>
+<p>第四类是以绕过 AI 模型内容安全限制、访问控制或其他安全保护措施为目的的工具、教程及服务，包括提供模型越狱、破解工具，教授解除内容安全限制的方法，提供越狱环境搭建服务等。第五类是以删除、篡改、隐匿依法应当保留的 AI 生成合成内容显式或隐式标识为目的的工具、教程及处理服务，包括以“去 AI 标识”“去 AI 水印”等名义提供的商品。</p>
+<p>第六类是利用 AI 技术实施深度伪造、批量骚扰、学术不端或投毒攻击的工具、软件及服务，公告举例包括 AI 换脸软件、AI 去衣服务、AI 辅助论文代写、AI 短信骚扰工具，以及针对 AI 模型的投毒工具、对抗样本生成工具等。</p>
+<p>闲鱼要求发布者对照上述范围检查已发布商品，及时删除违规商品，不得通过更换名称、打码遮挡或暗示性描述等方式规避管理。平台核实后将删除违规商品或信息，视情节对账号采取限制发布、冻结账号等措施。用户对处理结果有异议可以申诉，发现违规商品可以通过商品详情页的举报入口反馈。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：IT之家与界面新闻均称，闲鱼 12 月 11 日发布 AI 相关商品及服务治理公告，列出六类重点治理对象。</li>
+<li>多方一致：治理范围包括境外大模型账号及代充服务、境内外大模型 API 密钥及中转服务、Token 交易、越狱破解、去除 AI 标识和深度伪造等滥用工具。</li>
+<li>待确认：公告未说明具体的执行时间表和已处理商品数量。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/040/761.htm" target="_blank" rel="noopener">IT之家：闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易</a><span class="role">主来源</span></li>
+        <li><a href="https://www.jiemian.com/article/15439315.html" target="_blank" rel="noopener">界面新闻：闲鱼规范AI相关商品及服务，明确重点治理范围</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

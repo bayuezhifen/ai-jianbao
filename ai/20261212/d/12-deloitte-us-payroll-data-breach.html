@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>德勤确认美国业务 9 月遭网络入侵，部分美国员工的薪酬记录个人信息受影响 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>德勤确认美国业务 9 月遭网络入侵，部分美国员工的薪酬记录个人信息受影响</h1>
+    <p class="lede">德勤当地时间 12 月 11 日公开确认，其美国业务在 9 月发生网络安全事件，部分美国员工薪酬记录中的个人信息受到影响。公司称客户和客户系统未受影响。</p>
+    <div class="meta">
+      <span>2026-12-12</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>路透社 12 月 11 日报道，德勤当天表示，其美国业务发生了一起网络安全事件，涉及与员工薪酬记录相关的个人信息，但没有客户或客户数据受到影响。彭博社同日援引其看到的一封内部邮件报道，德勤美国员工薪酬记录在 9 月的一次入侵中被访问，其中包括部分员工的个人信息。</p>
+<p>据阿纳多卢通讯社援引彭博社的报道，德勤高管在给员工的邮件中说，9 月 21 日发生的入侵中，一名“未授权第三方”访问了“与部分美国公司员工薪酬记录有关的内部数据”。公司当时立即采取措施控制事态，但直到 11 月才确认部分员工的个人信息受到影响。邮件称，公司没有发现被窃数据已被公开的证据。</p>
+<p>德勤美国公司董事总经理乔纳森·甘德尔在邮件中表示：“没有客户或客户系统受到影响。”他还说，公司已向执法部门报告此事，正在向监管机构通报，并通知受影响员工、为其提供支持。阿纳多卢通讯社称，德勤承认了此次入侵，但没有回复彭博社关于事件的提问。</p>
+<p>Techish 报道，德勤本周通过邮件告知美国员工，近三个月前发生的入侵进入了公司的薪酬记录；公司在 11 月才确认员工个人信息受到影响，并于 12 月 11 日公开确认。报道还提到，德勤的公开确认是在雀巢确认黑客访问了部分公司数据（包括员工信息）的一天之后。</p>
+<p>德勤是全球四大会计师事务所之一，除审计外还提供税务、咨询和网络安全服务。Techish 称，德勤表示其客户包括近九成的全球财富 500 强企业，截至 2026 年 5 月 31 日的财年收入为 745 亿美元。德勤是由各国或地区成员所组成的网络，各成员所在法律上相互独立，此次事件发生在美国成员所，德勤的声明也只涉及美国业务。</p>
+<p>目前德勤没有说明攻击者是谁、具体有多少员工受到影响，以及被访问的个人信息包含哪些类别。员工被提醒留意针对个人信息的诈骗。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：路透社、彭博社及转述报道均称，德勤美国业务在 9 月发生网络安全事件，部分美国员工薪酬记录中的个人信息受到影响。</li>
+<li>多方一致：德勤称没有客户或客户系统受到影响，已向执法部门报告并向监管机构通报。</li>
+<li>待确认：攻击者身份和受影响员工人数未公布；路透社原文未能直接读取，其内容依据标题和转述。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.aa.com.tr/en/world/deloitte-us-payroll-data-compromised-in-september-cyberattack/4156287" target="_blank" rel="noopener">阿纳多卢通讯社：Deloitte US payroll data compromised in September cyberattack</a><span class="role">次要</span></li>
+        <li><a href="https://www.reuters.com/" target="_blank" rel="noopener">路透社：Deloitte says US employee payroll data affected by cybersecurity incident</a><span class="role">主来源</span></li>
+        <li><a href="https://tech-ish.com/2026/12/12/deloitte-us-payroll-data-breach/" target="_blank" rel="noopener">Techish：Hackers got into Deloitte&#x27;s US payroll records in September, and staff are only hearing about it now</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

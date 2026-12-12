@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>微软承认 12 月更新 KB5135566 导致部分 Windows 11 设备无法用 Windows Hello 登录 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面</div>
+    <h1>微软承认 12 月更新 KB5135566 导致部分 Windows 11 设备无法用 Windows Hello 登录</h1>
+    <p class="lede">微软确认，安装 12 月安全更新 KB5135566 后，部分由 Intune 管理并启用特定增强登录安全策略的 Windows 11 设备出现 Windows Hello 登录故障。问题与此前已报的蓝牙免提通话故障不同。</p>
+    <div class="meta">
+      <span>2026-12-12</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>BleepingComputer 12 月 11 日报道，微软正在处理一个已知问题：部分用户安装 12 月安全更新 KB5135566 后，无法使用 Windows Hello 登录账户。Windows Hello 是 Windows 内置的无密码登录方式，支持面部识别、指纹和 PIN 码。IT之家同日援引微软发给 Microsoft 365 客户的服务运行状况通知（编号 MO1587500）作了报道。</p>
+<p>影响范围有明确限制。微软在通知中说明，受影响的是由 Microsoft Intune 管理、并且启用了“EnableESSwithSupportedPeripherals”策略的 Windows 11 设备，并非所有安装 KB5135566 的用户都会遇到问题。IT之家指出，这类故障可能影响企业设备的日常登录，尤其是依赖外接生物识别设备进行身份验证的用户。</p>
+<p>微软把原因归于 Windows 增强型登录安全（Enhanced Sign-in Security，ESS）要求的近期更新。微软表示，这次调整导致部分此前受支持的设备无法让用户通过面部识别、指纹或 PIN 码登录。微软称正在开发修复，同时在一部分受影响用户中验证一种可能的临时解决办法。正式修复补丁尚未发布。</p>
+<p>BleepingComputer 回顾，微软 2025 年 4 月曾修复过一个类似的已知问题，当时在启用 Credential Guard 的 Windows 11 和 Windows Server 2025 系统上，使用 Kerberos PKINIT 协议的 Windows Hello 出现认证问题；同年 6 月又处理了另一个影响 Active Directory 域控制器的登录问题，但后者只涉及 Windows Hello for Business 密钥信任环境和部署了设备公钥认证的客户。</p>
+<p>同一周，微软还确认 12 月 Windows 11 KB5135566 安全更新会导致蓝牙免提设备通话出现问题，该问题本简报 12 月 11 日早报已报；微软近期还处理了 SQL Server 性能问题，以及 10 月补丁星期二以来部分 Windows 11 更新引发的启动循环和启动失败。</p>
+<p>IT之家提醒，这次故障并非所有安装 KB5135566 的用户都会遇到，主要影响由 Intune 管理并启用上述策略的设备。它与同一更新引发的蓝牙免提通话问题是两个不同的已知问题，前者影响登录，后者影响通话，排查时应分别确认。</p>
+<p>对企业管理员而言，目前的建议是关注 Microsoft 365 管理中心的服务通知，确认受管设备是否启用了上述 ESS 策略，并留意微软后续发布的修复或临时解决办法。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：BleepingComputer 与 IT之家均称，KB5135566 之后的 Windows Hello 故障主要影响由 Intune 管理并启用 EnableESSwithSupportedPeripherals 策略的 Windows 11 设备。</li>
+<li>多方一致：面部识别、指纹和 PIN 码登录均可能受影响，微软正在验证临时解决办法，正式修复尚未发布。</li>
+<li>说明：这是与 12 月 11 日早报所报蓝牙免提通话问题不同的另一个已知问题。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/" target="_blank" rel="noopener">BleepingComputer：Microsoft confirms Windows Hello issues after December updates</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ithome.com/1/040/680.htm" target="_blank" rel="noopener">IT之家：微软承认 Win11 更新引发 Windows Hello 故障：面部识别、指纹和 PIN 码均受影响</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
