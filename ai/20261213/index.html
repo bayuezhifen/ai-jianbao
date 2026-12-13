@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT 行业简报 · 2026-12-13 08:20</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  header { margin-bottom: 1.25rem; }
+  .when {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: .45rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  h1 {
+    font-size: 1.7rem;
+    letter-spacing: -.02em;
+    line-height: 1.25;
+    margin: 0;
+  }
+  .sec {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .75rem;
+    margin: 1.6rem 0 .7rem;
+  }
+  .sec h2 {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    margin: 0;
+    color: var(--muted);
+  }
+  .badge {
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .5rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .badge.warn { background: #ffedd5; color: var(--accent); }
+  .badge.ok { background: #ecfccb; color: var(--ok); }
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1rem 1.05rem 1.05rem;
+    box-shadow: var(--shadow);
+    margin: 0 0 .7rem;
+  }
+  .card h3 {
+    font-size: 1.05rem;
+    line-height: 1.4;
+    margin: 0 0 .4rem;
+  }
+  .card p {
+    margin: 0;
+    color: #3f3a36;
+    font-size: .95rem;
+  }
+  .src {
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+    margin-top: .7rem;
+    font-size: .8rem;
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .src:hover { text-decoration: underline; }
+  .src::after { content: "↗"; font-size: .75em; opacity: .7; }
+  /* Detail pages: card title + .src.detail → d/NN-slug.html (no external arrow) */
+  .src.detail::after { content: "→"; font-size: .75em; opacity: .7; }
+  .card h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .card h3 a:hover { color: var(--accent); }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="when">
+        <span>2026-12-13</span>
+        <span class="dot"></span>
+        <span>周日 08:20</span>
+        <span class="dot"></span>
+        <span>上海</span>
+      </div>
+      <h1>IT 行业简报</h1>
+    </header>
+    <div class="sec"><h2>行业</h2></div>
+    <article class="card">
+      <h3><a href="d/01-openai-math-manuscripts-riemann-abc.html">OpenAI 向公开数学仓库加入 12 篇手稿，声称给出扩展黎曼猜想、abc 猜想等证明</a></h3>
+      <p>OpenAI 当地时间 12 月 12 日在 GitHub 上的 openai/math 仓库新增 12 篇数学手稿，称由一个尚未公开的内部模型完成，其中包括扩展黎曼猜想、abc 猜想和 Schanuel 猜想的证明。OpenAI 表示部分结果已用 Lean 做了形式化验证，但这些结论尚未经过数学界的独立检验。</p>
+      <a class="src detail" href="d/01-openai-math-manuscripts-riemann-abc.html" data-original="https://www.businessinsider.com/openai-math-solutions-list-2026-12">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>OpenAI</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>OpenAI 新闻页在本窗口没有新公告。本窗口 OpenAI 相关报道主要是公开数学手稿（见行业栏），以及 Codex“持续模式”的说明文档，后者属于 12 月 12 日早报已报的 GPT-6.3 Astra 发布的配套说明；IPO 时间表和四季度营收目标报道昨日午报已报。</p>
+    </article>
+    <div class="sec"><h2>Claude / Anthropic</h2></div>
+    <article class="card">
+      <h3><a href="d/02-anthropic-crypto-research-limits-open-letter.html">200 多名学者和业界人士联署公开信，反对 Anthropic 限制 Claude 回答密码学研究问题</a></h3>
+      <p>据 Business Insider 报道，约 200 名密码学专家和学者签署公开信，批评 Anthropic 更新 Claude 使用政策、不再让模型回答与密码学相关的数学问题，并称 OpenAI 也加了类似限制。签署者希望两家公司恢复合格研究人员使用这些工具的权限。</p>
+      <a class="src detail" href="d/02-anthropic-crypto-research-limits-open-letter.html" data-original="https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>英伟达 / NVIDIA</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口关于英伟达的报道主要是路透社对其向区域云服务商改以租赁方式提供 AI 系统的分析，属于 12 月 11 日早报已报内容的跟进，另有国会议员批评和股价评论；Meta 与英伟达合作优化 PyTorch 训练的博客发布于 12 月 11 日，早于本窗口。本窗口没有英伟达新的产品或官方进展。</p>
+    </article>
+    <div class="sec"><h2>Grok / xAI</h2></div>
+    <article class="card">
+      <h3><a href="d/03-grok-1-6t-eu-training-summary-cursor-data.html">SpaceX.SI 的欧盟训练内容摘要披露尚未公开发布的 Grok 1.6T，训练数据含匿名化 Cursor 工作流数据</a></h3>
+      <p>SpaceX Super Intelligence 按欧盟《人工智能法》要求发布的训练内容公开摘要显示，名为 Grok 1.6T 的模型于 12 月 11 日进入欧盟市场，但公司没有同步发布产品公告。摘要称其训练数据包括匿名化的 Cursor 工作流数据和用户与 Grok 的交互，但没有说明具体包含哪些 Cursor 记录。</p>
+      <a class="src detail" href="d/03-grok-1-6t-eu-training-summary-cursor-data.html" data-original="https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>Cursor</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>Cursor 更新日志最新一条仍为 12 月 7 日的更新。SpaceX.SI 披露 Grok 1.6T 训练使用了匿名化 Cursor 工作流数据，已放在 Grok / xAI 栏。</p>
+    </article>
+    <div class="sec">
+      <h2>CPU / 服务器</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口 CPU 相关报道多为英特尔酷睿 Ultra 9 4970K 跑分曝光、Nova Lake 工程样机笔记本亮相等传闻和展示，以及英特尔槟城封装厂进展的转述，没有英特尔、AMD 新的产品发布或官方进展。</p>
+    </article>
+    <div class="sec"><h2>手机与端侧 SoC</h2></div>
+    <article class="card">
+      <h3><a href="d/04-qualcomm-sm8a75-bare-die-laptop-style-package.html">曝高通下一代旗舰芯片 SM8A75 改用笔记本式封装，不再把内存堆叠在处理器上</a></h3>
+      <p>Notebookcheck 报道，预计以第七代骁龙 8 至尊至尊版（Snapdragon 8 Elite Extreme Gen 7）名义发布的 SM8A75，不再采用把内存堆在处理器上方的封装，而是让芯片裸露在封装表面，内存作为独立芯片放到手机主板上。报道估算，芯片加内存占用的主板面积明显增加，最多相当于约 250mAh 电池容量所需的空间。</p>
+      <a class="src detail" href="d/04-qualcomm-sm8a75-bare-die-laptop-style-package.html" data-original="https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html">阅读详情</a>
+    </article>
+    <div class="sec"><h2>存储与网络硬件</h2></div>
+    <article class="card">
+      <h3><a href="d/05-seagate-hdd-capacity-sold-out-next-year.html">希捷称未来一年的机械硬盘产能已全部售出，仍在小幅提价试探需求</a></h3>
+      <p>希捷首席财务官在巴克莱全球科技大会上表示，公司未来一年能够合理生产的机械硬盘产能已经全部售出，并持续小幅提价以观察需求，目前还没有碰到价格上限。公司称行业已连续 14 个季度供不应求，毛利率从约 20% 升至 60%。</p>
+      <a class="src detail" href="d/05-seagate-hdd-capacity-sold-out-next-year.html" data-original="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>群晖 / Synology</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>群晖中英文新闻页最新一条仍为 11 月的安全更新；中英文安全通告最新仍为 SA-26:24（12 月 3 日），SA-26:20 最近一次更新为 12 月 11 日 10:49，早于本窗口。网页检索也未见本窗口内的群晖产品、DSM 或安全通告更新；威联通安全通告源同样未见本窗口新通告。</p>
+    </article>
+    <div class="sec"><h2>操作系统与桌面</h2></div>
+    <article class="card">
+      <h3><a href="d/06-bcachefs-1-40-fully-rust.html">Bcachefs 1.40 完成从 C 到 Rust 的改写，开发者称代码库已“100% Rust”</a></h3>
+      <p>Phoronix 报道，Bcachefs 文件系统发布 1.40 版，完成了从 C 到 Rust 的改写，除随附的内核 Rust 支持中的少量衔接代码外，代码库里已没有 C 代码。主导开发者肯特·奥弗斯特里特称，改写过程中顺带发现并修掉了一批缺陷，普通用户短期内不一定会感到明显变化。</p>
+      <a class="src detail" href="d/06-bcachefs-1-40-fully-rust.html" data-original="https://www.phoronix.com/news/Bcachefs-100p-Rust">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>语言 / 运行时 / 框架</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口没有编程语言、运行时或框架的重要新版本或新公告；DeepSeek Harness 0.3.0 候选版属于开发工具类更新，未达到单列标准。</p>
+    </article>
+    <div class="sec">
+      <h2>开源治理与许可证</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口没有新的开源许可证变更或开源治理事件。Bcachefs 完成 Rust 改写已放在操作系统与桌面栏。</p>
+    </article>
+    <div class="sec"><h2>开发者工具</h2></div>
+    <article class="card">
+      <h3><a href="d/07-github-copilot-decision-models-preview.html">GitHub Copilot 公开预览决策模型，供 SDK 和命令行做分类、路由和打分</a></h3>
+      <p>GitHub 12 月 12 日宣布，开发者可以通过 Copilot SDK 和命令行，在公开预览中以程序方式调用决策模型，用于是非判断、多选和打分，并给出每个答案的概率。一次请求最多可基于同一段上下文提出 32 个结构化问题，这类模型不会出现在交互式的模型选择列表中。</p>
+      <a class="src detail" href="d/07-github-copilot-decision-models-preview.html" data-original="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/">阅读详情</a>
+    </article>
+    <div class="sec"><h2>漏洞与勒索</h2></div>
+    <article class="card">
+      <h3><a href="d/08-ukaea-cyber-incident-microsoft-services.html">英国原子能管理局确认遭遇网络事件，预防性关闭部分微软服务</a></h3>
+      <p>英国原子能管理局在 12 月 12 日的更新中表示，该机构遭遇网络安全事件，已预防性关闭部分微软服务，各运行场所和业务仍然安全。机构称事件已被控制，正在分阶段恢复，英国国家网络安全中心参与了应对。</p>
+      <a class="src detail" href="d/08-ukaea-cyber-incident-microsoft-services.html" data-original="https://www.ukaea.org/news/incident-update-12/">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/09-lot-polish-airlines-claims-provider-breach.html">波兰航空集团称 LOT 波兰航空的外部理赔服务商遭网络攻击，部分航司数据被下载</a></h3>
+      <p>波兰航空集团 12 月 12 日表示，负责 LOT 波兰航空理赔系统的外部服务商遭到网络攻击，攻击者利用从该服务商处获取的登录凭证，未经授权访问并下载了部分航司数据。受影响人数尚未公布。</p>
+      <a class="src detail" href="d/09-lot-polish-airlines-claims-provider-breach.html" data-original="https://pgl.pl/centrum-prasowe/informacja-o-incydencie-bezpieczenstwa-u-zewnetrznego-dostawcy-pll-lot/">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/10-ssa-cuts-state-unemployment-connections.html">后续：美国社会保障局暂停与部分州失业保险系统的连接，防止网络攻击扩散</a></h3>
+      <p>美联社报道，美国社会保障局当地时间 12 月 12 日表示，已暂时切断与州失业保险系统的部分计算机连接，防止本月针对多州政府系统的网络攻击扩散到联邦数据。此举可能影响部分新申请失业救济人员的身份核验，恢复时间尚未说明。</p>
+      <a class="src detail" href="d/10-ssa-cuts-state-unemployment-connections.html" data-original="https://www.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/11-mediatek-mt-wifi-driver-auth-bypass.html">研究者未经厂商协调公开联发科 mt_wifi 驱动多项漏洞，称附近攻击者可不凭密码接入部分路由器网络</a></h3>
+      <p>Notebookcheck 报道，一名研究者在没有事先通知联发科的情况下，公开了联发科闭源 Wi-Fi 驱动 mt_wifi 的多项漏洞和验证代码。其中最严重的问题是附近的攻击者可以在不知道密码的情况下加入 WPA2 或 WPA3 网络，研究者在 GL.iNet Flint 2 路由器上做了实测。</p>
+      <a class="src detail" href="d/11-mediatek-mt-wifi-driver-auth-bypass.html" data-original="https://www.notebookcheck.net/Wi-Fi-password-may-not-protect-some-MediaTek-powered-Asus-TP-Link-and-Xiaomi-routers.1476091.0.html">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>身份与访问</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口没有 SSO、零信任或身份认证产品的重要新进展。</p>
+    </article>
+    <div class="sec"><h2>隐私与监管</h2></div>
+    <article class="card">
+      <h3><a href="d/12-india-sim-binding-new-accounts-jan-2027.html">印度再次收紧通讯应用 SIM 卡绑定：2027 年 1 月 1 日起新账号必须完成绑定</a></h3>
+      <p>路透社和印度媒体报道，印度通信部 12 月 12 日表示，自 2027 年 1 月 1 日起，WhatsApp、Telegram 等通讯应用只能为完成 SIM 卡绑定的用户注册新账号。现有用户也需要逐步完成绑定，经多次提醒仍不符合要求的账号最终会被登出，但政府没有给出截止日期。这距离 12 月 10 日政府放弃对现有用户立即强制绑定只隔了两天。</p>
+      <a class="src detail" href="d/12-india-sim-binding-new-accounts-jan-2027.html" data-original="https://www.livemint.com/technology/sim-binding-mandatory-for-new-whatsapp-other-messaging-app-accounts-from-jan-1-existing-users-face-phased-logout-11797089343829.html">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>消费电子</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>本窗口消费电子报道多为小米 18 系列、苹果未来机型等新品和传闻，以及配件开售信息，没有需要单列的重大新品发布。</p>
+    </article>
+    <div class="sec"><h2>大厂平台政策</h2></div>
+    <article class="card">
+      <h3><a href="d/13-apple-pay-paypal-pay-later-us.html">美国 Apple Pay 开始接入 PayPal“先买后付”，支持分四期或按月付款</a></h3>
+      <p>据 9to5Mac 和 MacRumors 报道，PayPal 的“先买后付”服务开始向美国符合条件的 Apple Pay 用户推出。用户可以选择免息分四期付款，或按月分期，线上、应用内和线下门店都可以使用。</p>
+      <a class="src detail" href="d/13-apple-pay-paypal-pay-later-us.html" data-original="https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/">阅读详情</a>
+    </article>
+    <footer>搜打撤 · 每天 08:20 / 14:00 更新 · HTML 在我电脑上</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美国 Apple Pay 开始接入 PayPal“先买后付”，支持分四期或按月付款 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">大厂平台政策</div>
+    <h1>美国 Apple Pay 开始接入 PayPal“先买后付”，支持分四期或按月付款</h1>
+    <p class="lede">PayPal 宣布，其“先买后付”（Pay Later）服务开始向美国符合条件的 Apple Pay 用户推出。获批用户可以把消费分成四期免息支付，或选择按月分期，线上、应用内和线下门店都可以使用。</p>
+    <div class="meta">
+      <span>2026-12-13</span>
+      <span class="dot"></span>
+      <span>大厂平台政策</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>9to5Mac 援引 MacRumors 报道，Apple Pay 为美国的 iPhone 和 iPad 用户增加了一个新的先买后付选项。PayPal 宣布，其 Pay Later 服务开始向符合条件的 Apple Pay 用户推出。至此，PayPal 与 Affirm、Klarna 一起，成为苹果自家短暂运营的 Apple Pay Later 服务之外的第三方选择。</p>
+<p>IT之家 12 月 13 日转述 MacRumors 的报道称，启用该功能后，用户在使用 Apple Pay 结账时可以申请 PayPal 的两种分期方案：“Pay in 4”把订单金额分成 4 期支付且不收利息；“Pay Monthly”可把付款期限延长至 3 个月、6 个月、9 个月或 12 个月，利息根据适用条件计算。功能同时支持线下实体店和线上购物。</p>
+<p>在线下门店使用时，用户需要打开 iPhone 上的 Apple 钱包，点击右上角的添加按钮，依次选择“Pay Later Options”和“PayPal”，输入购买金额并提交申请。9to5Mac 称，审核通过后，用户有 24 小时可以使用一张一次性虚拟卡，通过 Apple Pay 完成付款。</p>
+<p>在线上购物时，用户在结账页面选择 Apple Pay 后，进入“Other Cards & Pay Later”选项，选择 PayPal 并登录账户，确认信息后同意并提交申请，再选择分期方案、设置自动还款，最后通过面容 ID 或触控 ID 验证身份完成交易。线上和应用内购买支持 iPhone 和 iPad，门店购买支持 iPhone。</p>
+<p>使用上有几点需要注意。分期需要先通过 PayPal 的审核，并非所有用户都能获批；“Pay in 4”免息，而按月分期的利息取决于适用条件，用户在选择前需要看清具体条款。门店场景下的一次性虚拟卡有 24 小时使用期限，适合当场或当天完成的购买。线上场景则要求用户登录 PayPal 账户并设置自动还款。</p>
+<p>对 PayPal 来说，接入 Apple Pay 意味着其分期付款服务可以出现在苹果设备用户日常的结账流程中；对用户来说，则是在已有的 Affirm、Klarna 之外多了一个分期选项。目前该功能仅面向美国符合条件的用户推出，其他国家和地区是否跟进，PayPal 和苹果没有公布计划。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：9to5Mac（援引 MacRumors）与 IT之家（转述 MacRumors）均称，PayPal Pay Later 开始向美国符合条件的 Apple Pay 用户推出，支持分四期免息或按月分期。</li>
+<li>多方一致：线上、应用内和线下门店均可使用；门店场景需先在钱包中申请，获批后使用一次性虚拟卡。</li>
+<li>待确认：推出进度和覆盖用户范围，报道只称“开始推出”。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/" target="_blank" rel="noopener">9to5Mac：Apple Pay is gaining another buy now, pay later option</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ithome.com/1/041/074.htm" target="_blank" rel="noopener">IT之家：苹果 Apple Pay 在美国市场正式接入 PayPal“先买后付”服务</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

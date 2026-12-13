@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceX.SI 的欧盟训练内容摘要披露尚未公开发布的 Grok 1.6T，训练数据含匿名化 Cursor 工作流数据 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Grok / xAI</div>
+    <h1>SpaceX.SI 的欧盟训练内容摘要披露尚未公开发布的 Grok 1.6T，训练数据含匿名化 Cursor 工作流数据</h1>
+    <p class="lede">SpaceX Super Intelligence（原 xAI）发布了《Grok 1.6T 训练内容公开摘要》，这是欧盟《人工智能法》要求通用人工智能模型提供方公开的文件。文件把 12 月 11 日列为该模型进入欧盟市场的日期，但公司没有同步发布产品公告，也没有说明这个名称对应什么模型。</p>
+    <div class="meta">
+      <span>2026-12-13</span>
+      <span class="dot"></span>
+      <span>Grok / xAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>这份文件题为“Public Summary of Training Content for Grok 1.6T”，版本为 V1，最近更新日期和进入欧盟市场的日期都写的是 2026 年 12 月 11 日，模型依赖一栏为“不适用”。提供方写明是 SpaceX Super Intelligence LLC，并注明该公司原名 xAI LLC。TeslaNorth 上海时间 12 月 13 日凌晨刊文，i10X 等网站随后也报道了这份披露。</p>
+<p>按欧盟委员会的模板，文件对训练数据规模只勾选区间。Grok 1.6T 在文本、图像、音频和视频四类上都勾选了最高一档：文本超过 10 万亿个词元，图像超过 10 亿张，音频和视频各超过 100 万小时。文本来源举例包括科学文献、法律和官方文件、X 平台帖子和源代码，并写明训练数据包含匿名化的 Cursor 工作流数据；图像来源包括艺术作品、信息图和 X 平台图片。文件称训练数据收集时间不晚于 2026 年 11 月，语种为多语言，英语覆盖较强。</p>
+<p>在公开数据集方面，文件列出了 Pleias 的 Common Corpus，以及 OpenAlex 和 Crossref 的元数据。网络爬虫部分写明由“SpaceX.SI Web Crawler”在 2024 年 1 月至 2026 年 11 月间采集。据 i10X 梳理，文件还提到用 Grok 4.6 生成了面向科学、软件工程和知识工作的监督微调样本。</p>
+<p>用户数据是开发者最关心的部分。文件对“是否使用与模型本身的交互”和“是否使用与提供方其他产品的交互”两个问题都回答了“是”。其表述是，公司可能使用与 Grok 的交互来训练模型，但要受隐私设置、用户请求、退出选项和公司政策约束，并会对训练数据过滤以减少个人信息。TeslaNorth 指出，文件没有说明 Cursor 工作流记录具体包含什么、如何匿名化，也没有说明 Cursor 数据在训练集中占多大比例；Cursor 的数据使用政策规定，开启隐私模式时不会用客户数据训练模型。</p>
+<p>文件没有给出参数量、跑分、价格，也没有说明用户在哪里可以选择这个模型。i10X 称，截至欧洲中部时间 12 月 12 日下午，没有找到 Grok 1.6T 的发布公告，xAI API 的模型列表中也没有名为 1.6T 的条目。因此，目前能够确定的只是：一个叫 Grok 1.6T 的模型在这份欧盟文件中被列为已进入欧盟市场，其训练数据构成如文件所述。本期不据此推断 Grok 版本路线的变化。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：官方 PDF、TeslaNorth 和 i10X 均显示文件日期为 2026 年 12 月 11 日，提供方为 SpaceX Super Intelligence，训练数据包含匿名化 Cursor 工作流数据。</li>
+<li>多方一致：文本训练数据超过 10 万亿词元，图像超过 10 亿张，音频和视频各超过 100 万小时；数据收集不晚于 2026 年 11 月。</li>
+<li>待确认：文件未说明 Grok 1.6T 的定位、参数量和可用渠道，也未说明 Cursor 工作流数据具体包含哪些内容；截至报道时未见产品发布公告。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf" target="_blank" rel="noopener">SpaceX.SI：Public Summary of Training Content for Grok 1.6T（PDF）</a><span class="role">官方</span></li>
+        <li><a href="https://teslanorth.com/2026/12/12/spacex-grok-1-6t-cursor-training-data/" target="_blank" rel="noopener">TeslaNorth：SpaceX Used Cursor Workflow Data to Train Grok 1.6T</a><span class="role">主来源</span></li>
+        <li><a href="https://i10x.ai/news/grok-1-6t-eu-market-training-data-summary-user-chats-cursor-data" target="_blank" rel="noopener">i10X：Grok 1.6T: What Its EU Training Data Summary Shows</a><span class="role">次要</span></li>
+        <li><a href="https://www.neoteo.com/en/grok-cursor-training-data-what-spacex-disclosed" target="_blank" rel="noopener">NeoTeo：Grok, Cursor training data: what SpaceX disclosed</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

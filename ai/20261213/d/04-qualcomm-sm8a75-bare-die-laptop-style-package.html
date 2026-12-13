@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>曝高通下一代旗舰芯片 SM8A75 改用笔记本式封装，不再把内存堆叠在处理器上 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">手机与端侧 SoC</div>
+    <h1>曝高通下一代旗舰芯片 SM8A75 改用笔记本式封装，不再把内存堆叠在处理器上</h1>
+    <p class="lede">Notebookcheck 报道，预计以第七代骁龙 8 至尊至尊版名义推出的 SM8A75，不再把运行内存封装在处理器上方，而是改用类似笔记本处理器的裸片封装，把内存作为独立芯片放到手机主板上。这一说法来自工程样片信息，高通尚未确认。</p>
+    <div class="meta">
+      <span>2026-12-13</span>
+      <span class="dot"></span>
+      <span>手机与端侧 SoC</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Notebookcheck 12 月 12 日发布独家报道称，两周前该媒体曾报道 SM8A75 取消对 LPDDR6 内存的支持，现在看来内存方面的变化不止于此。根据其掌握的信息，SM8A75 上方不再带有内存，高通改用板上芯片式设计：处理器裸片直接暴露在 14.1 × 17.5 毫米的封装表面，内存则作为独立芯片移到手机主板上。IT之家和 Wccftech 随后转述了这一报道。</p>
+<p>多年来，手机芯片节省主板空间的办法就是把内存堆在处理器上方。Notebookcheck 给出的对比是：骁龙 8 Elite Gen 6 把全部部件放进 14.0 × 15.95 毫米、约 223 平方毫米的封装；至尊至尊版 Gen 6 把内存移到一侧后，封装增大到 21.2 × 14.0 毫米、约 297 平方毫米，这也是小米此前表示只有更大的 18 Pro Max 才能容纳它的原因之一。如果在 SM8A75 旁边放一颗常见的 12.4 × 15 毫米 LPDDR5X 芯片，两者合计约占 433 平方毫米，还不算走线所需的间距，接近 8 Elite Gen 6 的两倍，比至尊至尊版 Gen 6 多出约 46%。</p>
+<p>多出来的空间通常要从电池里挤。Notebookcheck 估算，按目前约 950Wh/L 的高能量密度电芯计算，相比 8 Elite Gen 6 多出的约 210 平方毫米，最多相当于 250mAh 电池容量；手机厂商也可以把这部分空间用于升级线性马达或扬声器。该媒体还认为，封装变化可能解释了 LPDDR6 为何被取消：LPDDR6 把内存总线从 64 位加宽到 96 位，在至尊至尊版 Gen 6 上，仅 LPDDR6 版本的封装顶部就需要 1295 个引脚；内存移到主板后，这些信号都要经过手机电路板重新布线，难度远高于直接堆叠。</p>
+<p>至于高通为何改变封装，Notebookcheck 表示无法确定，但怀疑散热是主要原因。高通的笔记本芯片骁龙 X Elite 和 X2 Elite 同样采用裸片外露、LPDDR5X 焊接在旁边主板上的布局，便于散热器或均热板直接压在芯片上。没有内存遮挡后，SM8A75 的裸片可以紧贴手机散热系统，而至尊至尊版 Gen 6 偏置的内存仍会盖住部分芯片。</p>
+<p>不过，散热改善的代价可能转嫁给手机厂商。多数旗舰机采用双层夹心式主板，只有朝向均热板的一层能直接散热；处理器和内存并排占用这一层的大量面积后，UFS 闪存等其他发热部件可能被挤到内层，热量难以散出。原本可以使用单层主板的机型，则可能要在扩大主板、缩小电池和改用双层主板之间取舍。IT之家还提到，苹果 A20 Pro 把内存放在处理器一侧但仍在同一封装内，三星据称也计划在 Exynos 2700 上采用并排封装并保留 LPDDR6。目前 SM8A75 的封装方案仍是媒体报道，尚未得到高通官方确认。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：Notebookcheck 原文、IT之家和 Wccftech 均称 SM8A75 不再堆叠内存，裸片封装尺寸为 14.1 × 17.5 毫米，内存移至主板。</li>
+<li>多方一致：芯片加 LPDDR5X 合计约 433 平方毫米，相比 8 Elite Gen 6 多出约 210 平方毫米，最多相当于约 250mAh 电池容量。</li>
+<li>待确认：散热是改用该封装的原因，这是 Notebookcheck 的推测；高通未确认封装方案和产品名称。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html" target="_blank" rel="noopener">Notebookcheck：Exclusive: Qualcomm builds its next flagship phone chip like a laptop processor</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ithome.com/1/040/954.htm" target="_blank" rel="noopener">IT之家：曝高通 SM8A75 改用笔记本电脑式封装</a><span class="role">次要</span></li>
+        <li><a href="https://wccftech.com/snapdragon-8-elite-extreme-gen-7-bare-die-250mah-battery/" target="_blank" rel="noopener">Wccftech：Snapdragon 8 Elite Extreme Gen 7 Reportedly Drops On-Package Memory</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>研究者未经厂商协调公开联发科 mt_wifi 驱动多项漏洞，称附近攻击者可不凭密码接入部分路由器网络 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>研究者未经厂商协调公开联发科 mt_wifi 驱动多项漏洞，称附近攻击者可不凭密码接入部分路由器网络</h1>
+    <p class="lede">Notebookcheck 报道，一名研究者在没有事先通知联发科的情况下，公开了联发科闭源 Wi-Fi 驱动 mt_wifi 的一系列漏洞和概念验证代码。其中最严重的问题允许附近的攻击者在不知道密码的情况下加入 WPA2 或 WPA3 网络。</p>
+    <div class="meta">
+      <span>2026-12-13</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Notebookcheck 报道，部分华硕、TP-Link、小米、GL.iNet 和 Cudy 路由器的用户，可能并不像自己以为的那样受到 Wi-Fi 密码保护。一名研究者公开了联发科闭源 Wi-Fi 驱动 mt_wifi 中的一长串漏洞，并附上概念验证代码，事前没有把这些内容交给联发科。</p>
+<p>最严重的漏洞允许附近的攻击者在不知道密码的情况下加入 WPA2 或 WPA3 网络。研究者在一台运行 4.11.4 版固件的 GL.iNet Flint 2（GL-MT6000）上通过无线方式进行了测试，攻击设备完成了握手，还从路由器获得了 IP 地址。关闭 WPS 也没有帮助，在 WPS 关闭的情况下，这一绕过同样有效。</p>
+<p>其他发现包括：从截获的 WPA3 登录过程中恢复密钥；发送能在没有密码的情况下让路由器重启的数据帧；以及把已连接设备踢下网络的方法。报道解释，这个驱动在内核内部自行检查 Wi-Fi 登录，而不是交给大多数 Linux 路由器用于这项工作的开源软件 hostapd。联发科自己的源代码已经修复了其中部分漏洞，但研究者称，这些修复没有进入他检查过的任何厂商的 7.6.x 版固件。</p>
+<p>影响范围需要谨慎看待。联发科 2021 年曾表示，全球约一半的零售路由器使用其 Wi-Fi 芯片，但并非所有这些路由器都运行这个驱动。研究者检查过的 Wi-Fi 7 路由器使用 hostapd，因此最严重的漏洞很可能不适用于这些设备。此外，只有一款路由器在真实硬件上做过测试，部分影响是根据代码推断出来的。</p>
+<p>研究者在 GL.iNet 官方论坛 12 月 12 日的帖子中说，他在自己的 Flint 2 上测试，设备运行当前稳定版固件 4.11.4，其中的 mt_wifi 版本为 7.6.7.1。他列出的无线测试包括：在不知道 Wi-Fi 密码的情况下加入仅支持 WPA3 的网络和 WPA2 网络并获得 DHCP 地址；从被动截获的数据中恢复他人 WPA3 登录的主密钥；断开客户端连接，包括使用受保护管理帧的客户端；以及用两三个数据帧让路由器重启。他还写道，文章另外列出了约 45 个通过模糊测试和阅读二进制代码发现的问题，其中多数是内存安全漏洞。论坛用户随后询问 GL.iNet 是否会为受影响的路由器推出新固件。</p>
+<p>这些发现并非凭空出现。今年 3 月，台湾安全公司戴夫寇尔（Devco/Devcore）曾就联发科 MT7981 芯片发表题为“什么！Wi-Fi 不需要密码！？”的演讲，本次报告中的一个漏洞所对应的 CVE 归功于该公司。2024 年，一个评分 9.8 分的联发科零点击漏洞也曾影响 Ubiquiti、小米和 Netgear 的路由器。研究者建议，在硬件支持的情况下改用 OpenWrt。Notebookcheck 表示已向联发科和 GL.iNet 寻求置评。截至报道时，未见联发科发布针对此次披露的新安全通告。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>主要来源：Notebookcheck 报道，研究者公开 mt_wifi 驱动漏洞和概念验证代码，事前未通知联发科。</li>
+<li>一致信息：RuntimeWire、MLQ.ai 等同日报道标题均指向 GL.iNet Flint 2 上的认证绕过和未修复的驱动漏洞。</li>
+<li>待确认：受影响的具体厂商和固件版本、联发科和厂商的修复计划；联发科与 GL.iNet 尚未公开回应。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.notebookcheck.net/Wi-Fi-password-may-not-protect-some-MediaTek-powered-Asus-TP-Link-and-Xiaomi-routers.1476091.0.html" target="_blank" rel="noopener">Notebookcheck：Wi-Fi password may not protect some MediaTek-powered Asus, TP-Link and Xiaomi routers</a><span class="role">主来源</span></li>
+        <li><a href="https://forum.gl-inet.com/t/wifi-auth-bypass-and-other-vulnerabilities-in-the-mediatek-wifi-driver/73842" target="_blank" rel="noopener">GL.iNet 官方论坛：Wifi auth bypass and other vulnerabilities in the Mediatek Wifi driver</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

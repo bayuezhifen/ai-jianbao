@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI 向公开数学仓库加入 12 篇手稿，声称给出扩展黎曼猜想、abc 猜想等证明 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">行业</div>
+    <h1>OpenAI 向公开数学仓库加入 12 篇手稿，声称给出扩展黎曼猜想、abc 猜想等证明</h1>
+    <p class="lede">OpenAI 当地时间 12 月 12 日在 GitHub 公开仓库 openai/math 中新增 12 篇数学手稿，称由一个尚未发布的内部模型完成，其中包括扩展黎曼猜想和 abc 猜想的证明。这些结果尚未经过数学界的独立检验，OpenAI 自己也把这些手稿定位为“原始研究数据”。</p>
+    <div class="meta">
+      <span>2026-12-13</span>
+      <span class="dot"></span>
+      <span>行业</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Business Insider 和 IT之家报道，OpenAI 当地时间周六（12 月 12 日）公布了对十多个长期悬而未决数学问题的解决方案。根据 Unite.AI 对仓库提交记录的梳理，这次更新向公开仓库新增了 12 篇手稿，目录从 736 篇、376 个结果家族扩大到 748 篇、379 个家族；所谓家族，是把一个主要结果与相关的辅助论证、推论或另一种证明归在一起。</p>
+<p>新增内容主要分为三组。黎曼方向的手稿声称，对任意数域，其戴德金 zeta 函数在临界带内的零点实部都是 1/2；由于有理数域上的戴德金 zeta 函数就是黎曼 zeta 函数，这一说法如果成立，也就包含了经典的黎曼猜想。abc 方向的手稿给出了一个显式上界，并把结论推广到任意固定数域。另有八篇手稿围绕超越数论展开，包括谢努瓦猜想及其 p 进版本；Business Insider 称，周六最让数学家意外的正是谢努瓦猜想的证明。</p>
+<p>仓库说明写道，绝大多数结果是用同一个流程、由一个未公开的内部 OpenAI 模型得到的，平均每个结果用了相当于三小时 ChatGPT Pro 思考算力，评估期间模型大约被提出了 4000 个问题。OpenAI 表示，这些手稿最好被理解为一种原始研究数据，而不是经过打磨的学术论文，并表示在署名、优先权和同期工作等问题上完全尊重数学界的判断。</p>
+<p>验证程度是这次发布最受关注的一点。OpenAI 称结果已在 Lean 中得到验证，Lean 是一种可以让计算机自动检查证明的语言；但仓库同时说明，约 42% 的主要结果完成了形式化，并非每个结果都附有 Lean 形式化证明，未形式化的结果可能存在问题。仓库发布记录还记载，10 月 7 日曾因一个符号错误导致论证失效，OpenAI 为此撤回了 3 篇手稿，并修改了另外 14 篇。</p>
+<p>这次发布也带有 AI 实验室之间竞争的意味。仓库记录显示，Anthropic 数学家莱文特·阿尔珀格 12 月 7 日宣布，他和同事借助 Claude 在丢番图方程和黎曼方向的若干问题上取得了结果；OpenAI 表示希望展示自己的思路，相关手稿没有主张优先权，并称其工作独立于阿尔珀格公告中提到的证明。OpenAI 首席执行官萨姆·奥尔特曼在 X 上转发了研究负责人丹·罗伯茨的发布声明，配文“enjoy!”。Business Insider 指出，这些结果尚未得到数学家验证，OpenAI 过去也出现过发布后又撤回结果的情况。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：Business Insider、IT之家、Unite.AI 和 openai/math 仓库均称，结果由一个尚未公开发布的内部模型完成。</li>
+<li>多方一致：OpenAI 表示结果在 Lean 中得到验证；仓库说明约 42% 的主要结果已形式化，未形式化的结果可能有问题。</li>
+<li>待确认：这些证明尚未经过数学界独立检验，能否成为公认结果取决于完整的同行审阅和数学界对同期工作的判断。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.businessinsider.com/openai-math-solutions-list-2026-12" target="_blank" rel="noopener">Business Insider：OpenAI Just Released a Bunch of New Math Solutions</a><span class="role">主来源</span></li>
+        <li><a href="https://github.com/openai/math" target="_blank" rel="noopener">GitHub：openai/math</a><span class="role">官方</span></li>
+        <li><a href="https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/" target="_blank" rel="noopener">Unite.AI：OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/041/063.htm" target="_blank" rel="noopener">IT之家：OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
