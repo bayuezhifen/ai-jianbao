@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>后续：MIT 数学家萨瑟兰独立复核 OpenAI 的 Lean 证明，扩展黎曼猜想方向全部通过，abc 猜想四项挑战中三项通过 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">OpenAI</div>
+    <h1>后续：MIT 数学家萨瑟兰独立复核 OpenAI 的 Lean 证明，扩展黎曼猜想方向全部通过，abc 猜想四项挑战中三项通过</h1>
+    <p class="lede">OpenAI 12 月 12 日公开一批数学手稿后，MIT 数学家安德鲁·萨瑟兰对其 Lean 形式化证明做了独立机器复核，并在个人网站公布结果。复核显示大部分挑战通过，但也留下了机器检查无法回答的问题。</p>
+    <div class="meta">
+      <span>2026-12-13</span>
+      <span class="dot"></span>
+      <span>OpenAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>今早的简报报道，OpenAI 当地时间 12 月 12 日在 GitHub 公开仓库 openai/math 中新增 12 篇数学手稿，声称给出扩展黎曼猜想、abc 猜想、谢努瓦猜想等证明，当时这些结果尚未经过独立检验。此后，麻省理工学院数学系高级研究科学家安德鲁·萨瑟兰在个人网站上发布了三份复核页面，分别对应扩展黎曼猜想（戴德金 zeta 函数）、abc 猜想和谢努瓦猜想的 Lean 证明。他的复核记录显示，检查在协调世界时 12 月 12 日 19 时前后开始，即上海时间 13 日凌晨。</p>
+<p>Lean 是一种证明语言，计算机可以逐步检查用它写出的证明是否符合规则。萨瑟兰在租用的 192 核 AWS 服务器上运行 OpenAI 的代码，所有执行证明代码的步骤都放在断网的沙箱中。他先确认代码能无错误编译，再让 Lean 自带的检查器重新检查每个模块，并额外使用 nanoda、con-leche、con-ron、lean4lean 等独立编写的检查器。最后一步是 lake comparator，它用来比对证明得出的结论是否与 OpenAI 在“挑战文件”中写下的命题一致。</p>
+<p>扩展黎曼猜想方向的结果最好。萨瑟兰的页面显示，这部分证明共 1081 个模块、199784 行 Lean 代码，建立在数学库 Mathlib 之上；两项挑战，即扩展黎曼猜想本身以及关于 Hecke 和 Artin L 函数的命题，全部检查通过，页面状态为“all pass”。扩展黎曼猜想是黎曼猜想的推广，适用于任意数域；OpenAI 的发布记录称，有理数的情形就是黎曼猜想。</p>
+<p>abc 猜想方向共有四项挑战。经典 abc、有效形式 abc 和高阶 abc 三项全部通过；第四项 MinimalFourTermException 在两次 comparator 比对中没有通过，报错为“挑战与目标之间的常量不一致”。萨瑟兰的页面解释，原因是 Lean 在展开定义时自动生成的一个辅助定理，它在挑战文件和解答文件中陈述相同，但证明过程不同，因为两边搜索类型类实例时走了不同路径。页面认为，只是证明不同“不会改变定理的内容”，但由于 comparator 遇到第一处不一致就会停止，可能还有其他同类常量。</p>
+<p>谢努瓦猜想方向规模最大，共 5993 个模块、1410020 行 Lean 代码。九项挑战在针对整个证明的检查中全部通过，包括 e 与 π 的代数无关性、四指数猜想等。不过，逐模块重放在处理后面的模块时每个进程需要 24 至 36GB 内存，因此 Lean 内核重放在检查了 5993 个模块中的 1896 个后停止，lean4lean 重放停在 1177 个，已检查的模块都没有被拒绝。截至本次整理，这一页的状态仍为“running”。</p>
+<p>需要注意复核的边界。萨瑟兰在页面上写道，他检查的是 OpenAI 挑战文件中的命题，“这些命题是否表达了论文所声称的内容，是另一个问题，这些检查并不能解决”。换句话说，机器复核说明 Lean 代码在逻辑上成立，并且证明了 OpenAI 写下的形式化命题，但不能代替数学家对论文论证的审阅。目前还不知道是否已有数学家开始审稿，相关结论能否得到数学界承认，仍取决于后续的同行检验。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul>
+<li>多方一致：萨瑟兰的复核页面、MACCUS 和 MLQ.ai 均称，扩展黎曼猜想方向的 Lean 证明通过了全部检查。</li>
+<li>多方一致：abc 猜想四项挑战中三项全部通过，MinimalFourTermException 在 comparator 比对中未通过，原因被归结为自动生成的辅助定理证明不同。</li>
+<li>多方一致：谢努瓦猜想九项挑战全部通过，但逐模块重放因内存不足未完成。</li>
+<li>待确认：挑战文件中的形式化命题是否等同于论文的结论，以及论文本身能否通过数学家审阅，目前都还没有结论。</li>
+</ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://math.mit.edu/~drew/erh/" target="_blank" rel="noopener">Andrew Sutherland（MIT）：The extended Riemann hypothesis: verification status</a><span class="role">主来源</span></li>
+        <li><a href="https://math.mit.edu/~drew/abc/" target="_blank" rel="noopener">Andrew Sutherland（MIT）：The abc conjecture: verification status</a><span class="role">主来源</span></li>
+        <li><a href="https://math.mit.edu/~drew/schanuel/" target="_blank" rel="noopener">Andrew Sutherland（MIT）：Schanuel&#x27;s conjecture: verification status</a><span class="role">主来源</span></li>
+        <li><a href="https://maccus.fr/en/openai-riemann-lean-checks/" target="_blank" rel="noopener">MACCUS：OpenAI&#x27;s Riemann proof passes independent checks in 23 minutes</a><span class="role">次要</span></li>
+        <li><a href="https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/" target="_blank" rel="noopener">MLQ.ai：MIT mathematician&#x27;s checks pass OpenAI&#x27;s Lean Riemann and abc proofs</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
