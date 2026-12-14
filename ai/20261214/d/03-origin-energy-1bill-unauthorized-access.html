@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>澳大利亚 Origin Energy 称旗下账单管理子公司 1Bill 的客户系统遭未经授权访问 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>澳大利亚 Origin Energy 称旗下账单管理子公司 1Bill 的客户系统遭未经授权访问</h1>
+    <p class="lede">澳大利亚能源公司 Origin Energy 披露，全资子公司 1Bill 的客户系统遭到未经授权访问，相关系统已出于预防关闭。受影响的数据范围仍在调查中。</p>
+    <div class="meta">
+      <span>2026-12-14</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>澳大利亚大型电力和燃气零售商 Origin Energy 在澳大利亚证券交易所发布公告，称其全资子公司 1Bill 正在调查一起网络安全事件。公告日期为 12 月 13 日，澳大利亚当地时间为 12 月 14 日周一上午；彭博社在上海时间 12 月 14 日 06:22 报道了此事，《悉尼先驱晨报》和 Capital Brief 也作了报道。</p>
+<p>Origin 在公告中介绍，1Bill 是一家经营家庭账单管理以及公用事业开户、比价业务的公司，拥有自己独立的客户应用和系统。也就是说，受影响的是 1Bill 自己的客户系统，而不是 Origin 的核心能源零售系统。</p>
+<p>Origin 表示，对 1Bill 客户系统的未经授权访问是在 Origin 进行安全测试时发现的。公司已立即采取措施控制事件，并出于预防关闭了 1Bill 的系统。调查正在加紧进行，包括确定访问的范围和受影响数据的范围。Origin 向 1Bill 提供了支持，包括专业的 IT 和网络安全资源。</p>
+<p>Origin 称已通知澳大利亚网络安全中心，并将就此事与澳大利亚信息专员办公室沟通。Origin 和 1Bill 对可能引起的担忧表示歉意，并提醒使用过 1Bill 服务的客户留意潜在的诈骗，以及异常的邮件、短信和电话。</p>
+<p>Origin 还表示，公司继续监控日益增多的网络活动，并采取预防和加固措施，同时指出目前没有证据表明 Origin 自身系统面临特定威胁。《悉尼先驱晨报》报道，Origin 在全澳大利亚为近 500 万个客户账户提供能源供应。</p>
+<p>此事发生在澳大利亚企业接连遭遇网络攻击的时期。伍尔沃思、澳大利亚邮政、澳洲国民银行等机构近期都受到影响，伍尔沃思同一天披露攻击已造成约 1.8 亿澳元销售损失。Capital Brief 也把 1Bill 事件放在这一系列攻击中报道。目前没有公开信息说明 1Bill 事件与其他攻击之间是否存在关联，也没有披露攻击者身份。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多家一致：Origin 全资子公司 1Bill 的客户系统遭未经授权访问，在 Origin 的安全测试中发现；1Bill 系统已出于预防关闭。</li><li>多家一致：Origin 已通知澳大利亚网络安全中心，并将与信息专员办公室沟通。</li><li>一致：Origin 表示目前没有证据显示其自身系统面临特定威胁。</li><li>待确认：访问范围、受影响数据与人数、攻击者身份。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident/" target="_blank" rel="noopener">Origin Energy</a><span class="role">官方</span></li>
+        <li><a href="https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html" target="_blank" rel="noopener">The Sydney Morning Herald</a><span class="role">次要</span></li>
+        <li><a href="https://www.capitalbrief.com/briefing/origin-flags-unauthorised-access-to-1bill-customer-system-a4cc2619-e552-4800-a237-51ac8968494c/" target="_blank" rel="noopener">Capital Brief</a><span class="role">次要</span></li>
+        <li><a href="https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary" target="_blank" rel="noopener">Bloomberg</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
