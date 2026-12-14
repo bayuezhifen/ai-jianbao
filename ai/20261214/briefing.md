@@ -1,31 +1,36 @@
-# IT 行业简报 · 2026-12-14 08:20（上海）
+# IT 行业简报 · 2026-12-14 14:00（上海）
 
-覆盖窗口：2026-12-13 14:00 至 2026-12-14 约 08:25（上海）· 路径 /ai/20261214 · 不重复 12 月 13 日两期和 12 月 12 日两期已报且无实质新进展的内容（阿尔巴尼斯抵达迈阿密、OpenAI 12 篇数学手稿及 MIT 复核、Grok 1.6T 欧盟训练内容摘要、全日空未经授权访问、TeamViewer 漏洞预警、高通 SM8A75、希捷硬盘产能售罄、Bcachefs 1.40、GitHub Copilot 决策模型、英国原子能管理局网络事件、波兰航空 LOT 理赔服务商遭攻击、美国社保局暂停州失业系统连接、联发科 mt_wifi 驱动漏洞、印度 SIM 卡绑定、Apple Pay 接入 PayPal 先买后付等）。
+覆盖窗口：2026-12-14 08:20 至约 14:00（上海）· 路径 /ai/20261214（覆盖晨报）· 不重复晨报已报且无实质新进展的内容（阿尔巴尼斯会见 AI 公司负责人、伍尔沃思 1.8 亿澳元损失、Origin Energy 1Bill、密西西比州交通厅、BTEE、中国信通院 11 月手机出货等）。
 
 ## 本窗口检索来源
-- IT之家 RSS 与滚动新闻列表（窗口内 112 条）、快科技首页、少数派 RSS、Google News 中英文按来源与主题检索（路透社、彭博社、美联社、OpenAI、Anthropic、英伟达、Grok/xAI、Cursor、AMD/Intel、高通/联发科/苹果芯片、存储、Synology/群晖、QNAP、安全事件、勒索、监管、应用商店政策）。
-- The Register、Ars Technica、The Verge、TechCrunch、Phoronix、Hacker News、SecurityWeek、The Record、Tom's Hardware RSS。
-- 官方：OpenAI 新闻 RSS（最新 12 月 11 日 GPT-6.3 Astra）、Anthropic 新闻页（未见新公告）、spacexsi.com/news（最新产品公告仍为 9 月 21 日 Grok 4.7）、Cursor 更新日志（最新 12 月 7 日）、GitHub Changelog（最新 12 月 12 日决策模型）、CISA 已知被利用漏洞目录（版本仍为 2026.12.11，最新仍为 CVE-2026-140097 Vite）、CNCERT 首页（最新 12 月 11 日）、中国信通院 11 月手机市场报告 PDF、Origin Energy 公告。
-- 群晖英文新闻页（最新 11 月 20 日）、中文新闻页（最新 11 月 23 日）、中英文安全通告（最新仍为 SA-26:24，12 月 3 日；SA-26:20 最近更新 12 月 11 日 10:49）；威联通安全通告未见本窗口新通告。
-- 马斯克 X 帖：通过 X 接口拉取窗口内帖子（上海时间约 12 月 13 日 14:43 至 12 月 14 日 08:23），内容多为特斯拉、SpaceX、Cybercab、FSD 和政治话题，没有马斯克本人关于 Grok 训练、版本或发布时间的新说法；SpaceXSI 账号窗口内无帖子；grok 账号窗口内帖子为用户回复，不是产品消息。
-- 访问问题：36氪快讯返回安全验证页；CNVD 返回验证页；360 安全通报读取失败；路透社原文 401；BleepingComputer 首页和 RSS 403；威联通安全通告 RSS 403，列表页由脚本渲染；Neowin 原文 403；《卫报》伍尔沃思报道 curl 读取 403（搜索结果可见标题与摘要，改用《悉尼先驱晨报》、《西澳大利亚人报》核对）；《悉尼先驱晨报》部分付费墙，正文可读。
+- IT之家 RSS（窗口内条目）、Google News 中英文按来源与主题检索（路透社、彭博社、美联社、OpenAI、Anthropic、英伟达、Grok/xAI、Cursor、AMD/Intel、高通/联发科/苹果芯片、存储、Synology/群晖、QNAP、勒索与数据泄露、监管、应用商店政策）。
+- The Register、Ars Technica、The Verge、TechCrunch、Phoronix、SecurityWeek、The Record、Tom's Hardware、BleepingComputer、Hacker News RSS。
+- 官方：OpenAI 新闻 RSS（最新仍为 12 月 11 日 GPT-6.3 Astra）、Anthropic 新闻页（无本窗口新公告）、Cursor 更新日志（最新 12 月 7 日）、GitHub Changelog（最新 12 月 12 日）、CISA 已知被利用漏洞目录（版本仍为 2026.12.11）、CNCERT 首页（最新 12 月 11 日）、Monash IVF 官方声明、Bunnings 官方声明、PureDarwin 官方发布说明。
+- 群晖英文新闻页（最新 11 月 20 日）、中文新闻页（最新 12 月 10 日 MailPlus Migration Assistant）、中英文安全通告（最新仍为 SA-26:24，12 月 3 日；SA-26:20 最近更新 12 月 11 日 10:49）；威联通安全通告列表页未见本窗口新通告。
+- 马斯克 X 帖：通过 X 接口拉取 12 月 14 日 08:00（上海）以后的帖子。马斯克 11:06 转发并写道“Access your Grok Bots from your Tesla!”，为本窗口 Grok 相关的一手消息；其余多为模拟宇宙、特斯拉 Cybercab、SpaceX 等话题。
+- 访问问题：x.ai/news 返回 Cloudflare 拦截页；路透社原文 401（使用标题与其他媒体核对）；本轮 httpFetch 调用达到上限后改用网页搜索与抓取。
 
 ## 非空卡片
-01 行业 — 后续：阿尔巴尼斯在迈阿密会见奥尔特曼、阿莫代伊和皮查伊，OpenAI 称未发现自家模型与澳大利亚近期网络攻击有关（《悉尼先驱晨报》、澳大利亚金融评论报、The New Daily）
-02 漏洞与勒索 — 后续：伍尔沃思称网络攻击已造成约 1.8 亿澳元销售损失，尚未给出系统和网购恢复时间表（《卫报》、《悉尼先驱晨报》、《西澳大利亚人报》、The New Daily）
-03 漏洞与勒索 — 澳大利亚 Origin Energy 称旗下账单管理子公司 1Bill 的客户系统遭未经授权访问（Origin Energy 公告、《悉尼先驱晨报》、Capital Brief、彭博社）
-04 漏洞与勒索 — 美国密西西比州交通厅确认遭遇网络安全事件，正在调查是否有数据泄露；勒索团伙 Pear 声称窃取 164TB 数据（WLBT、Tippah News、Ransomnews）
-05 漏洞与勒索 — 勒索团伙 Ven0m 声称入侵瑞士机场服务商 BTEE，称掌握包括巴黎戴高乐、奥利在内 62 个机场的敏感数据（FrenchBreaches、HookPhish；未经官方确认）
-06 消费电子 — 中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%（中国信通院、IT之家、新浪财经）
+01 行业 — Meta 旗下 Instagram、Facebook、WhatsApp 出现全球性故障，美国 Instagram 故障报告一度超过 3 万条（Android Authority、路透社）
+02 行业 — AI 数据中心抢购存储芯片，多国电脑价格同比涨幅创约十年来新高（IT之家转述央视新闻、快科技、界面新闻）
+03 Grok / xAI — 特斯拉 2026 假日更新把 Grok Bot 带进车内，可代发短信；马斯克发帖：在你的特斯拉上使用 Grok Bot（马斯克 X 帖、Sawyer Merritt X 帖、Not a Tesla App、GrokShelf、IT之家）
+04 手机与端侧 SoC — 消息称苹果 2027 年起将私有云计算服务器芯片升级为 M5 Ultra（IT之家转述彭博社、AppleInsider）
+05 存储与网络硬件 — 消息称博通与凸版的合资公司 AST 计划在新加坡建设半导体玻璃基板中试线（IT之家转述 ETNEWS）
+06 操作系统与桌面 — PureDarwin 发布 2026.12，8 年来首个正式版本（PureDarwin 官方、Phoronix、IT之家）
+07 开发者工具 — 腾讯 CodeBuddy 正式更名为 WorkBuddy Code，5.0 版本计划次日推出（IT之家）
+08 漏洞与勒索 — 澳大利亚 Monash IVF 确认被盗患者数据已被发布到网上，已获新南威尔士州最高法院临时禁令（Monash IVF 官方声明、IT之家、路透社）
+09 漏洞与勒索 — 后续：澳大利亚 Bunnings 发现更多客户信息遭未经授权访问（7NEWS、RNZ、Bunnings 官方声明、路透社）
+10 漏洞与勒索 — 123 云盘回应“PC 客户端 3.3.3 版本遭供应链攻击”传言：涉事包非官方发布，已取证报警（IT之家转述官方声明）
+11 隐私与监管 — 习近平会见德国总理梅尔茨后，中国商务部将 ASML 德国供应商 Sindlhauser 移出出口管制名单（中央社、彭博社）
+12 消费电子 — 豆包手机助手宣布今晚 22 时下线系统级智能体服务，努比亚 M153 和 NaviX Ultra 受影响（IT之家、澎湃新闻、BlockBeats）
 
 ## 空栏（徽章“这窗口无新产品/无新进展”）
-OpenAI；Claude / Anthropic；英伟达 / NVIDIA；Grok / xAI；Cursor；CPU / 服务器；手机与端侧 SoC；存储与网络硬件；群晖 / Synology；操作系统与桌面；语言 / 运行时 / 框架；开源治理与许可证；开发者工具；身份与访问；隐私与监管；大厂平台政策。
+OpenAI；Claude / Anthropic；英伟达 / NVIDIA；Cursor；CPU / 服务器；群晖 / Synology；语言 / 运行时 / 框架；开源治理与许可证；身份与访问；大厂平台政策。
 
 ## 未收录
-- Anthropic 49 万名 Claude 用户调查：官方 12 月 10 日发布，本窗口为媒体跟进。
-- 百度用受限英伟达 B300 训练模型（已删除的 GitHub 帖子）：12 月 11 日已被发现，Tom's Hardware 12 月 13 日再报道。
-- 全日空会员服务继续暂停：仍在持续，没有实质新进展。
-- 微软总裁史密斯呼吁加快 AI 监管：节目访谈中的观点性表态。
-- Azure 存储故障（The Register 12 月 14 日 06:22 上海）：公共云服务，不在专项目范围。
-- Unicode 联盟接手 OpenType 规范：12 月 10 日宣布；日本证书序列号缺陷：12 月 12 日通知；魅族停止海外 Flyme 云服务：11 月 30 日宣布。
-- Grok Bot 个人财务仪表盘：小幅功能更新，未单列。
+- 微软 Azure 存储故障及印度靛蓝航空取消约 270 个航班：公共云服务故障，晨报已列为不在专项目范围。
+- 谷歌 Antigravity 磁盘过度写入：用户报告，谷歌未确认修复。
+- 恒一纪元 RISC-V“长风 1 号”：12 月 10 日发布，本窗口为再报道。
+- 思科 OpenDNS 12 月 17 日起停止在比利时服务：官方 12 月 10 日公告。
+- OpenAI 设立中国子公司、Claude Duet 取消候补名单：均为 12 月 11 日旧闻。
+- 阿莫迪《60 分钟》访谈：观点性内容。

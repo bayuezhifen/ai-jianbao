@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>澳大利亚 Monash IVF 确认被盗患者数据已被发布到网上，已获新南威尔士州最高法院临时禁令 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>澳大利亚 Monash IVF 确认被盗患者数据已被发布到网上，已获新南威尔士州最高法院临时禁令</h1>
+    <p class="lede">澳大利亚生殖医疗服务机构 Monash IVF 表示，网络犯罪分子已经把本月初攻击中窃取的患者数据发布到网上。公司已取得法院临时禁令，并呼吁外界不要传播这些数据。</p>
+    <div class="meta">
+      <span>2026-12-14</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Monash IVF Group 在 12 月 13 日发布的声明中说，公司已经成为近期澳大利亚多家被盗数据遭网络犯罪分子公开的机构之一。声明称，这是对患者隐私的严重侵犯，公司理解这一进展可能给患者带来的不安。</p>
+<p>声明说，Monash IVF 已从新南威尔士州最高法院获得临时禁令，用于防止被盗数据被进一步访问、发布、传播和推广。公司呼吁所有人，包括媒体机构、技术平台和其他方面，尊重患者隐私，不要访问、发布、推广或分享这些被盗信息及其链接。声明提醒，知悉该命令的第三方如果采取破坏命令效力的行为，可能构成藐视法庭，面临监禁或其他处罚。澳大利亚国家网络安全办公室也表示，在相关网络事件中，查找或访问被盗的敏感或个人信息可能构成刑事犯罪。</p>
+<p>Monash IVF Group 首席执行官兼董事总经理维多利亚·阿特金森（Victoria Atkinson）在声明中说：“任何公开我们患者私人信息的行为都令人深感不安。这些犯罪分子蓄意把如此敏感的信息当作武器，是一种令人憎恶的残忍行为。”她表示，公司已通过法院采取行动，并将继续与网络安全专家和政府机构合作，同时支持受影响的患者。</p>
+<p>IT之家 12 月 14 日报道，上周该机构曾表示，网络犯罪分子获取了 53 名患者的财务信息，主要包括银行账户详情和少量信用卡信息。此外，姓名、地址、出生日期或电话号码等个人信息，以及驾照、护照和医疗保险（Medicare）号码等政府身份识别信息也遭到访问。彭博社、澳大利亚金融评论报等媒体也报道了患者数据被公开一事。</p>
+<p>公司表示，将直接联系信息受到影响的患者，由于数据情况复杂，这需要更多时间。公司正在与有关部门、网络安全和取证专家一起评估已公开的信息，了解对患者的影响。</p>
+<p>运营方面，Monash IVF 表示旗下诊所、实验室和日间医院维持正常运营，治疗按计划继续进行，储存的卵子、精子、胚胎和卵巢组织没有受到影响。</p>
+<p>这起事件发生在澳大利亚近期一系列网络安全事件之中，包括伍尔沃思、Origin Energy 旗下 1Bill 等企业披露的事件。与一般的客户资料泄露相比，生殖医疗数据涉及高度敏感的健康和个人信息，数据被公开后对患者的影响也更难挽回。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>官方声明：被盗患者数据已被发布到网上；已获新南威尔士州最高法院临时禁令。</li><li>多家一致：此前披露的受影响信息包括 53 名患者的财务信息，以及身份证件和 Medicare 号码等。</li><li>官方声明：诊所正常运营，储存的生殖材料未受影响。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.monashivfgroup.com.au/statement-from-monash-ivf/" target="_blank" rel="noopener">Monash IVF 官方声明</a><span class="role">官方</span></li>
+        <li><a href="https://www.ithome.com/1/041/471.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://www.reuters.com/legal/litigation/australias-monash-ivf-says-stolen-patient-data-published-online-after-2026-12-14/" target="_blank" rel="noopener">Reuters</a><span class="role">次要</span></li>
+        <li><a href="https://www.bloomberg.com/" target="_blank" rel="noopener">Bloomberg</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
