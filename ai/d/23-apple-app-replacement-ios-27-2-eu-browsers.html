@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>苹果在 iOS 27.2 中加入“应用替换”功能，可把用户迁移到同用途的新应用，有望回应欧盟浏览器厂商的诉求 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">大厂平台政策</div>
+    <h1>苹果在 iOS 27.2 中加入“应用替换”功能，可把用户迁移到同用途的新应用，有望回应欧盟浏览器厂商的诉求</h1>
+    <p class="lede">苹果开发者网站 12 月 14 日宣布，从 iOS 和 iPadOS 27.2 开始提供“应用替换”（App Replacement）功能，开发者可以把现有用户迁移到用途和功能相同的新应用。新应用会接管原应用在主屏幕上的位置，并保留用户数据和设置。</p>
+    <div class="meta">
+      <span>2026-12-15</span>
+      <span class="dot"></span>
+      <span>大厂平台政策</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>苹果开发者网站的文章题为“使用应用替换把现有用户迁移到新应用”，日期为 12 月 14 日。MacRumors 和 IT之家随后报道了这项功能。</p>
+<p>IT之家介绍，用户第一次打开替代应用时会看到一个弹窗，可以选择把原应用的数据和设置迁移过来。确认后，新应用会继承原有设置，并接替原应用在主屏幕上的位置；迁移完成后，原应用会自动删除。</p>
+<p>使用这项功能有条件。苹果规定，参与替换的两个应用必须属于同一个 Apple Developer Program 账户，主要用途和功能必须一致，新应用还必须取得苹果授予的“应用替换权限”。</p>
+<p>MacRumors 认为，这项功能有望缓解 Mozilla、谷歌等浏览器厂商此前的抱怨。自 iOS 17.4 起，苹果允许欧盟地区的应用使用非 WebKit 浏览器引擎，但浏览器厂商一直认为苹果设置的条件让其他引擎难以实际使用。按照苹果的规定，采用替代浏览器引擎的应用只能在欧盟发行，因此 Mozilla 只能另外推出一款浏览器。Mozilla 曾指出，欧盟用户很可能不愿意为了换一种浏览器引擎而更换应用。应用替换可以让这种迁移变得更简单。</p>
+<p>近期，多家欧盟企业要求欧盟委员会出面，促使苹果修改浏览器规则。MacRumors 11 月 24 日报道，欧盟委员会正与苹果就这些限制进行磋商。</p>
+<p>这项功能并不是专门为浏览器设计的，任何满足条件的开发者都可以用它把用户迁移到新应用。它能否真正解决欧盟浏览器厂商的问题，还要看浏览器厂商是否采用，以及欧盟委员会与苹果的磋商结果。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多家一致：苹果从 iOS 和 iPadOS 27.2 起提供应用替换功能，新应用接管原应用位置并保留数据和设置，迁移完成后原应用自动删除。</li><li>多家一致：两个应用须属于同一开发者账户、用途和功能一致，新应用须取得相应权限。</li><li>MacRumors：该功能有望回应欧盟浏览器厂商对苹果浏览器引擎规定的抱怨。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://developer.apple.com/news/migrate-users-with-app-replacement" target="_blank" rel="noopener">苹果开发者网站</a><span class="role">官方</span></li>
+        <li><a href="https://www.macrumors.com/2026/12/14/apple-app-replacement-feature/" target="_blank" rel="noopener">MacRumors</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/041/837.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>苹果发布 iOS、iPadOS、macOS 27.3 等系统更新，Apple 智能首批核心功能正式面向中国用户推出 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面</div>
+    <h1>苹果发布 iOS、iPadOS、macOS 27.3 等系统更新，Apple 智能首批核心功能正式面向中国用户推出</h1>
+    <p class="lede">苹果北京时间 12 月 15 日凌晨推送 iOS 和 iPadOS 27.3 等系统更新。中国境内用户随这次更新首次获得 Apple 智能的核心功能，相关功能接入了阿里巴巴的千问模型。</p>
+    <div class="meta">
+      <span>2026-12-15</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>IT之家 12 月 15 日 2:25 报道，苹果向 iPhone 和 iPad 用户推送 iOS / iPadOS 27.3 更新，内部版本号为 24C69，距离上一次正式版发布间隔 35 天。更新说明写道，本次更新在中国境内推出由 Apple 智能提供支持的首批核心功能，同时带来 Safari 的“竖排标签页”和“自适应深色模式”、针对 iPhone Duo 的增强，以及其他功能、错误修复和安全更新。同一时段，苹果还发布了 macOS、watchOS 和 visionOS 27.3。</p>
+<p>MacRumors 报道，Apple 智能最早在美国随 iOS 18.1 推出，但苹果直到与本地 AI 厂商阿里巴巴合作并获得中国监管部门批准后，才得以在中国推出。在中国，Siri、写作工具和视觉智能等 Apple 智能功能接入了阿里的千问模型。</p>
+<p>澎湃新闻等中文媒体也报道了中国用户首次用上 Apple 智能的消息。此前苹果在 10 月底已宣布，Apple 智能将在 12 月随 iOS 27.3 进入中国，并从 11 月 4 日起开展测试。</p>
+<p>这次在中国推出的是 Apple 智能的首批核心功能，不包含 Siri AI 以及苹果今年在开发者大会上公布的其他新一代 Apple 智能功能。对国内用户来说，这意味着系统层面的翻译、图片处理和写作辅助等功能开始可用，而更进一步的 Siri 能力何时进入中国，苹果没有给出时间。</p>
+<p>同一批 27.3 更新还在全球范围内带来了其他变化，例如 Safari 新增“全局隐私控制”，Siri AI 增加了繁体中文等语言支持。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多家一致：iOS / iPadOS 27.3 于北京时间 12 月 15 日凌晨发布，在中国境内推出 Apple 智能首批核心功能。</li><li>多家一致：中国版 Apple 智能功能接入阿里巴巴千问模型。</li><li>IT之家：更新内部版本号为 24C69。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/041/820.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/" target="_blank" rel="noopener">MacRumors</a><span class="role">次要</span></li>
+        <li><a href="https://www.thepaper.cn/newsDetail_forward_34700267" target="_blank" rel="noopener">澎湃新闻</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

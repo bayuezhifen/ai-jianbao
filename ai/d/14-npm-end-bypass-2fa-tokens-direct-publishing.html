@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PureDarwin 发布 2026.12，8 年来首个正式版本，内核基于苹果当前开源的 XNU · IT 行业简报</title>
+<title>npm 将于 2027 年 2 月 28 日停止允许用绕过双重验证的访问令牌直接发布软件包 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,34 +171,32 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">操作系统与桌面</div>
-    <h1>PureDarwin 发布 2026.12，8 年来首个正式版本，内核基于苹果当前开源的 XNU</h1>
-    <p class="lede">开源操作系统 PureDarwin 发布 2026.12，这是该项目 8 年来的首个版本更新。新版内核基于苹果当前开源的 XNU，并加入了运行 FreeBSD 驱动和 Linux 程序的兼容层。</p>
+    <div class="sec-label">开发者工具</div>
+    <h1>npm 将于 2027 年 2 月 28 日停止允许用绕过双重验证的访问令牌直接发布软件包</h1>
+    <p class="lede">GitHub 12 月 14 日在更新日志中宣布，npm 计划于 2027 年 2 月 28 日停止允许使用可绕过双重验证（2FA）的细粒度访问令牌直接发布软件包。届时，这类具有直接发布权限的令牌会被自动设为过期。</p>
     <div class="meta">
-      <span>2026-12-13</span>
+      <span>2026-12-15</span>
       <span class="dot"></span>
-      <span>操作系统与桌面</span>
+      <span>开发者工具</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>PureDarwin 项目 12 月 13 日发布 PureDarwin 2026.12，并在官网发布说明《PureDarwin 2026.12: A Fresh Start》。Phoronix 和 IT之家随后报道，称这是该项目 8 年来的首个版本更新。IT之家的报道时间为 12 月 14 日。</p>
-<p>PureDarwin 是基于苹果开源的 Darwin 组件构建的操作系统。项目在说明中写道，新版内核基于苹果当前的 XNU 版本，系统报告自身为 Darwin 25.5，也就是 macOS 26.5 背后的内核。</p>
-<p>版本号也发生了变化。项目原本准备发布 20.5.0，但这一版本一直停留在开发镜像阶段，没有正式发布。项目解释说，26.5 最初只是一个概念验证，用来证明可以用开源 SDK 从苹果最新的 XNU 构建当前版本的 Darwin，原计划仍以 20.5 作为发布版本。后来 26.5 的功能不断增加，并逐步与 20.5 持平，同时维护两个版本不再划算，于是工作转向 26.5。新的版本号以发布的年份和月份命名。</p>
-<p>新版的一个重点是驱动兼容层 fbsdkpi，它让 FreeBSD 驱动可以在 XNU 上运行。这个兼容层建立在 Haiku 项目的 FreeBSD 网络兼容代码之上，并结合 FreeBSD 的 LinuxKPI，目前用于运行 Wi‑Fi 驱动和 drm-kmod 显卡驱动。项目称，NVIDIA 的闭源驱动随后也得到支持。</p>
-<p>另一项新增内容是 elftrans，它可以在 Darwin 内核上运行 x86_64 Linux 程序。它会提前转换这些程序的系统调用，再用程序自带的解释器加载。</p>
-<p>项目在说明中感谢了 Haiku、FreeBSD、drm-kmod 的维护者，以及 uACPI 的作者 Daniil Tatianin。20.5 的开发镜像仍保留在主仓库的分支中，项目称它仍是唯一对 arm32 有较完整支持的版本，可用于树莓派 3 和 iPad 6。</p>
-<p>PureDarwin 面向希望在苹果生态之外使用 Darwin 系统的开发者和爱好者。新版能否成为日常可用的桌面系统，还要看后续驱动、软件包和安装体验的完善程度。</p></div>
+      <div class="body"><p>GitHub 的更新日志写道，npm 的目标日期是 2027 年 2 月 28 日。变更生效后，npm 会自动让所有具有直接发布权限、可绕过 2FA 的细粒度访问令牌（GAT）失效。</p>
+<p>对于使用这类令牌的发布流程，GitHub 给出了两种替代办法。一是改用可信发布（trusted publishing），继续从 CI 直接发布；二是改用新的可绕过 2FA 的细粒度令牌进行分阶段发布，由维护者通过 2FA 逐个批准每次发布。使用 2FA 的直接发布方式不受影响。</p>
+<p>GitHub 还提到，npm 在 GitHub 社区发布了迁移路线图，列出分阶段发布和可信发布的后续改进计划，并欢迎开发者反馈迁移中遇到的障碍。</p>
+<p>这一调整延续了 npm 今年以来收紧令牌权限的做法。GitHub 7 月 31 日曾宣布，配置为绕过 2FA 的 npm 细粒度访问令牌不能再执行部分敏感操作。绕过 2FA 的令牌一旦泄露，攻击者可以不经过二次验证就发布软件包，过去多次 npm 供应链攻击都与被盗的发布凭据有关。取消这类令牌的直接发布权限，目的是让发布环节重新需要人工确认或可信的 CI 身份。</p>
+<p>对维护大量软件包、依赖自动化发布的团队来说，距离 2027 年 2 月底还有两个多月，需要提前检查现有 CI 流程是否依赖这类令牌，并决定迁移到可信发布还是分阶段发布。</p>
+<p>同一天，GitHub 还宣布软件包防火墙（package firewall）新增对 Python 软件包的支持，进一步扩展对依赖安装环节的保护。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
-      <ul><li>官方说明：PureDarwin 2026.12 于 12 月 13 日发布，内核报告为 Darwin 25.5；20.5.0 未正式发布。</li><li>多家一致：这是项目 8 年来的首个版本更新，基于苹果开源代码。</li><li>官方说明：新版包含 fbsdkpi 驱动兼容层和运行 x86_64 Linux 程序的 elftrans。</li></ul>
+      <ul><li>GitHub 官方：npm 计划 2027 年 2 月 28 日停止用可绕过 2FA 的细粒度令牌直接发布，届时相关令牌自动过期。</li><li>GitHub 官方：可改用可信发布或分阶段发布；使用 2FA 的直接发布不受影响。</li><li>目前只检索到 GitHub 官方公告，暂未找到独立媒体报道。</li></ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html" target="_blank" rel="noopener">PureDarwin 官方发布说明</a><span class="role">官方</span></li>
-        <li><a href="https://www.phoronix.com/news/PureDarwin-2026.12" target="_blank" rel="noopener">Phoronix</a><span class="role">次要</span></li>
-        <li><a href="https://www.ithome.com/1/041/476.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/" target="_blank" rel="noopener">GitHub 更新日志</a><span class="role">官方</span></li>
+        <li><a href="https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/" target="_blank" rel="noopener">GitHub 更新日志（软件包防火墙支持 Python）</a><span class="role">官方</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>

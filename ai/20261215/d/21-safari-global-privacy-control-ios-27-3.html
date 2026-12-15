@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>苹果在 iOS、iPadOS、macOS 27.3 的 Safari 中新增“全局隐私控制”，可一键要求网站不出售或共享个人信息 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">隐私与监管</div>
+    <h1>苹果在 iOS、iPadOS、macOS 27.3 的 Safari 中新增“全局隐私控制”，可一键要求网站不出售或共享个人信息</h1>
+    <p class="lede">苹果在 27.3 系统更新中为 Safari 加入“全局隐私控制”（Global Privacy Control）选项。开启后，Safari 会向用户访问的每个网站发出请求，要求不要出售或共享用户数据。</p>
+    <div class="meta">
+      <span>2026-12-15</span>
+      <span class="dot"></span>
+      <span>隐私与监管</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>IT之家 12 月 15 日 7:56 报道，苹果在 iOS 27.3、iPadOS 27.3、macOS 27.3 和 visionOS 27.3 中为 Safari 新增了这一选项。苹果支持文档也写明，从这些系统的 27.3 版本开始，Safari 支持全局隐私控制，可以请求网站不要出售或共享用户的个人信息。MacRumors 同样报道了这项变化。</p>
+<p>这项功能的目的，是让用户不必在每个网站上逐一手动拒绝共享个人信息。不过苹果提醒，网站如何回应这一请求由网站自行决定。在部分国家、地区或州，例如加利福尼亚州，法律规定特定企业必须遵守这一设置；在加州，该设置等同于《加州消费者隐私法》下的“拒绝出售”请求。</p>
+<p>功能默认关闭。用户可以在 iPhone、iPad、Vision Pro 和 Mac 上 Safari 设置的“高级”选项中找到并开启。</p>
+<p>开启后可能出现一些副作用。IT之家介绍，部分网站的运行方式可能改变，甚至无法正常工作，遇到这种情况可以关闭该功能。关闭时，Safari 会询问是否清除网站数据，因为部分网站会把用户的偏好保存在 Cookie 等网站数据中，在手动清除之前，这些网站可能仍显示异常。此外，开启后部分网站可能不再显示 Cookie 同意弹窗，但这取决于各网站自身的策略。</p>
+<p>全局隐私控制此前已在 Firefox、Brave 等浏览器中得到支持。Safari 加入后，苹果设备用户也能用系统自带浏览器统一表达这一隐私偏好，不过实际效果仍取决于网站是否遵守。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多家一致：Safari 在 iOS、iPadOS、macOS、visionOS 27.3 中新增全局隐私控制，默认关闭。</li><li>多家一致：网站是否遵从该请求由网站决定，部分地区法律要求企业遵守。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://support.apple.com/en-au/149195" target="_blank" rel="noopener">苹果支持文档</a><span class="role">官方</span></li>
+        <li><a href="https://www.ithome.com/1/041/838.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/" target="_blank" rel="noopener">MacRumors</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

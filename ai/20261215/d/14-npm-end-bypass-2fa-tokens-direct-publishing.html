@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>npm 将于 2027 年 2 月 28 日停止允许用绕过双重验证的访问令牌直接发布软件包 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">开发者工具</div>
+    <h1>npm 将于 2027 年 2 月 28 日停止允许用绕过双重验证的访问令牌直接发布软件包</h1>
+    <p class="lede">GitHub 12 月 14 日在更新日志中宣布，npm 计划于 2027 年 2 月 28 日停止允许使用可绕过双重验证（2FA）的细粒度访问令牌直接发布软件包。届时，这类具有直接发布权限的令牌会被自动设为过期。</p>
+    <div class="meta">
+      <span>2026-12-15</span>
+      <span class="dot"></span>
+      <span>开发者工具</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>GitHub 的更新日志写道，npm 的目标日期是 2027 年 2 月 28 日。变更生效后，npm 会自动让所有具有直接发布权限、可绕过 2FA 的细粒度访问令牌（GAT）失效。</p>
+<p>对于使用这类令牌的发布流程，GitHub 给出了两种替代办法。一是改用可信发布（trusted publishing），继续从 CI 直接发布；二是改用新的可绕过 2FA 的细粒度令牌进行分阶段发布，由维护者通过 2FA 逐个批准每次发布。使用 2FA 的直接发布方式不受影响。</p>
+<p>GitHub 还提到，npm 在 GitHub 社区发布了迁移路线图，列出分阶段发布和可信发布的后续改进计划，并欢迎开发者反馈迁移中遇到的障碍。</p>
+<p>这一调整延续了 npm 今年以来收紧令牌权限的做法。GitHub 7 月 31 日曾宣布，配置为绕过 2FA 的 npm 细粒度访问令牌不能再执行部分敏感操作。绕过 2FA 的令牌一旦泄露，攻击者可以不经过二次验证就发布软件包，过去多次 npm 供应链攻击都与被盗的发布凭据有关。取消这类令牌的直接发布权限，目的是让发布环节重新需要人工确认或可信的 CI 身份。</p>
+<p>对维护大量软件包、依赖自动化发布的团队来说，距离 2027 年 2 月底还有两个多月，需要提前检查现有 CI 流程是否依赖这类令牌，并决定迁移到可信发布还是分阶段发布。</p>
+<p>同一天，GitHub 还宣布软件包防火墙（package firewall）新增对 Python 软件包的支持，进一步扩展对依赖安装环节的保护。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>GitHub 官方：npm 计划 2027 年 2 月 28 日停止用可绕过 2FA 的细粒度令牌直接发布，届时相关令牌自动过期。</li><li>GitHub 官方：可改用可信发布或分阶段发布；使用 2FA 的直接发布不受影响。</li><li>目前只检索到 GitHub 官方公告，暂未找到独立媒体报道。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/" target="_blank" rel="noopener">GitHub 更新日志</a><span class="role">官方</span></li>
+        <li><a href="https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/" target="_blank" rel="noopener">GitHub 更新日志（软件包防火墙支持 Python）</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
