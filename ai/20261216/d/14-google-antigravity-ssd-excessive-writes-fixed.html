@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anthropic、OpenAI、Meta 联合披露并处置一起利用 AI 欺骗性招募外国人赴俄参战的行动 · IT 行业简报</title>
+<title>谷歌修复 AI 编程工具 Antigravity 过度写入 SSD 的问题，桌面版 2.40.1 和命令行版 1.5.31 改为只追加新日志 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,31 +171,33 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">行业</div>
-    <h1>Anthropic、OpenAI、Meta 联合披露并处置一起利用 AI 欺骗性招募外国人赴俄参战的行动</h1>
-    <p class="lede">Anthropic 12 月 15 日发布报告，介绍一起以工作为诱饵、诱骗外国公民赴俄参战的行动如何使用 Claude，并说明三家公司各自的处置情况。</p>
+    <div class="sec-label">开发者工具</div>
+    <h1>谷歌修复 AI 编程工具 Antigravity 过度写入 SSD 的问题，桌面版 2.40.1 和命令行版 1.5.31 改为只追加新日志</h1>
+    <p class="lede">此前有用户反映 Antigravity 在数小时内写入数百 GB 数据，更新后仍建议用户确认版本。</p>
     <div class="meta">
       <span>2026-12-16</span>
       <span class="dot"></span>
-      <span>行业</span>
+      <span>开发者工具</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>Anthropic 当地时间 12 月 15 日发布威胁情报报告，称 2026 年 Anthropic、OpenAI 和 Meta 各自在自家服务上发现并处置了属于同一起行动的活动。这起行动以欺骗手段招募外国公民，为俄罗斯对乌克兰的战争提供支持。三家公司表示，公开细节是为了帮助其他平台识别类似活动。</p>
-<p>据报告，Anthropic 的自动化系统在 2026 年 9 月标记了一个违反使用政策的账号，该账号已活跃约三个半月。Anthropic 封禁该账号后，威胁情报团队进一步调查，发现它是同一行动使用的至少 12 个账号之一。行动由至少 52 人运营，这些人在一家注册于莫斯科的软件公司工作，Anthropic 调查认为这家公司是招募活动的幌子。</p>
-<p>行动针对津巴布韦、刚果（金）、厄瓜多尔等低收入国家经济困难的求职者，向他们提供俄军中的司机、水管工、技术员等非战斗岗位，承诺约 1.5 万美元的一次性付款和约 2500 美元的月薪。Anthropic 称，根据其查阅的记录，行动方从未打算全额支付一次性款项，招募对象抵达俄罗斯后会被编入前线部队。报告还提到，多家媒体报道过俄罗斯在非洲和拉丁美洲招募外国人的情况，国际特赦组织认为这种做法构成人口贩卖。</p>
-<p>据报告，行动方主要把 Claude 用作“后台”，处理运营所需的技术和行政工作：搭建并维护从初次接触到抵达俄罗斯全程跟踪招募对象的软件，起草招募人员用来诱骗目标的话术，规划绕行路线以掩盖最终目的地，以及制作员工的工资表、日报和绩效看板。行动方还让 Claude 开发一款手机应用，用来监控招募对象的位置，并获取其通话记录和短信。</p>
-<p>报告中有一节由 Meta 提供。Meta 称，行动方使用 Facebook、Instagram、Threads 和 WhatsApp 接触潜在招募对象，冒充招聘人员、签证和移民中介以及私人雇主，主要针对南部非洲，也尝试在亚洲、东欧、拉丁美洲和中东招募，并试图把人引导到网站和 Telegram 频道。</p>
-<p>发现这些活动后，三家公司封禁或暂停了涉事账号，Anthropic 还与其他平台共享了行动方的相关指标。OpenAI 另行发布了报告，说明其发现并处置的活动。</p></div>
+      <div class="body"><p>多位开发者此前证实，谷歌的 AI 集成开发环境 Antigravity 会频繁写入和重写磁盘，造成固态硬盘不必要的磨损，Windows、Linux 和 macOS 都受到影响。IT之家 12 月 16 日报道，谷歌已通过 Antigravity 桌面版 v2.40.1 和命令行版 v1.5.31 修复这一问题。</p>
+<p>问题出在 Antigravity 记录后台任务的方式上。它没有把新输出追加到已有的日志文件，而是在后台任务每次产生新输出时重写整个文件。有用户称，该工具在约三个半小时内写入了 287GB 数据；GitHub 用户称，在长达八小时的任务中，写入量可能达到约 400GB，因为总写入量会随后台任务运行时间呈平方级增长。另有用户在谷歌开发者论坛上称，Antigravity 消耗了其 SSD 20% 的寿命。</p>
+<p>桌面版 2.40.1 和命令行版 1.5.31 分别于当地时间 12 月 14 日和 15 日发布。更新日志提到修复了“冗余的本地数据库写入”和“每次更新都重写日志文件”的问题；命令行版 1.5.31 的更新说明写明，长时间运行或输出较多的后台命令不再每秒重写整个任务日志，而是只增量追加新的输出。</p>
+<p>修复过程中出现过一段小插曲。GitHub 上有用户提交问题，称命令行版 1.5.31 仍然存在整文件重写的问题；随后另一位用户指出 Linux 上的 1.5.31 已经改为追加写入。提交者复查后承认，自己测试时程序实际仍在运行旧版 1.5.30，因为自动更新在进程启动后才替换了磁盘上的程序文件，该问题随后被关闭。</p>
+<p>Antigravity 默认会自动更新，但用户仍应检查当前运行的版本，必要时手动重启或更新。此前 Antigravity 还曾因清理缓存时误删用户文件、对话数据写入过多等问题受到关注。</p>
+<p>日志文件被反复整体重写，是一种典型的写放大问题：每次只新增很少内容，却要把此前积累的全部内容重新写入磁盘。任务运行时间越长，日志越大，每次重写的代价也越高，因此总写入量会快速增长。</p>
+<p>SSD 的写入寿命有限，在存储价格上涨的背景下，开发者对工具造成的额外写入更加敏感。社区中也出现了第三方修补工具，用来把相关写入改成追加模式。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
-      <ul><li>多方一致：Anthropic 官方报告说明了三家公司的联合处置；OpenAI 另有单独报告。</li><li>单一来源部分：行动规模（至少 52 人、至少 12 个账号）和报酬数字均出自 Anthropic 报告。</li><li>待确认：行动背后公司的身份及执法部门是否介入。</li></ul>
+      <ul><li>多方一致：IT之家的报道、官方更新说明和 GitHub 问题讨论都指向桌面版 2.40.1 和命令行版 1.5.31 已改为追加写入。</li><li>更正说明：称 CLI 1.5.31 仍有问题的 GitHub 反馈，后来由提交者自行更正为测试时实际运行的是 1.5.30。</li></ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia" target="_blank" rel="noopener">Anthropic</a><span class="role">官方</span></li>
+        <li><a href="https://www.ithome.com/1/042/552.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://github.com/google-antigravity/antigravity-cli/issues/2579" target="_blank" rel="noopener">GitHub：antigravity-cli issue #2579</a><span class="role">次要</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>

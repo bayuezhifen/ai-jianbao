@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>研究人员称 iOS 27.3 的改动让已修复的 iCloud 私人中继 IP 泄露问题再次出现 · IT 行业简报</title>
+<title>Meta 在印度推出 AI 智能体 Muse，此前刚切断 Instinct 等第三方智能体对 WhatsApp 的接入 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,35 +171,34 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">漏洞与勒索</div>
-    <h1>研究人员称 iOS 27.3 的改动让已修复的 iCloud 私人中继 IP 泄露问题再次出现</h1>
-    <p class="lede">安全研究团队 Mysk 称，苹果 iOS 27.3 中一个已修复的隐私漏洞重新出现，可能导致用户真实 IP 地址暴露。</p>
+    <div class="sec-label">大厂平台政策</div>
+    <h1>Meta 在印度推出 AI 智能体 Muse，此前刚切断 Instinct 等第三方智能体对 WhatsApp 的接入</h1>
+    <p class="lede">印度是 WhatsApp 最大的市场，Muse 在美国上线三个多月后才进入印度，首发仅支持 iOS。</p>
     <div class="meta">
       <span>2026-12-16</span>
       <span class="dot"></span>
-      <span>漏洞与勒索</span>
+      <span>大厂平台政策</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>安全研究团队 Mysk 北京时间 12 月 15 日凌晨在 X 上发帖称，iOS 27.3 似乎出现了回归问题：iCloud 私人中继再次通过 WebTransport 泄露设备的真实 IP 地址。Privacy Guides、9to5Mac 和 IT之家随后报道了这一问题。</p>
-<p>Mysk 表示，这个问题最初在 iOS 26.6.1 中修复，并一直保持到 iOS 27.2.1。一位关注者在周末向他们反映了问题，他们等到 iOS 27.3 正式发布后才公开说明。</p>
-<p>iCloud 私人中继是苹果的代理服务，用于在 Safari 浏览时向网站隐藏用户的真实 IP 地址。它采用双方架构，苹果作为第一跳，另一家服务商作为第二跳，确保没有任何一方同时知道用户是谁以及用户访问了什么。</p>
-<p>今年 8 月，Mysk 的研究人员发现，WebKit 的 DNS 预取、WebAuthn 相关来源请求和 WebTransport 等功能会绕过配置的代理，直接从设备发出流量，从而暴露真实 IP 地址。私人中继的这一问题后来得到修复。</p>
-<p>Mysk 解释，iOS 27.3 对 WebTransport 做了较大改动。此前 WebTransport 完全绕过代理配置，在 iOS 上的 Tor 浏览器和 Psylo 中会泄露设备真实 IP。在 iOS 27.3 中，WebTransport 开始遵循代理配置，只有存在兼容的 HTTP/3 代理服务器时才会建立连接，否则连接失败，而不是绕过代理。但同一改动之后，WebTransport 又绕过了私人中继。</p>
-<p>Mysk 推测，苹果的代码中可能存在两个分支，一个修复了私人中继问题，另一个修复了 WebTransport 代理配置问题，两者没有正确合并，导致漏洞重新出现。9to5Mac 提到，8 月的问题曝光后，苹果曾因私人中继泄露 IP 面临一起集体诉讼。苹果目前尚未公开回应此次回归问题。</p>
-<p>对开启私人中继的用户来说，IP 地址泄露意味着网站或追踪者可能重新获得定位用户大致位置、关联不同访问行为的能力，这与该功能的设计目标相冲突。尤其是依赖私人中继保护隐私的用户，可能在不知情的情况下暴露真实 IP。</p>
-<p>Mysk 的推测如果成立，说明苹果在合并不同分支的修复时出现了疏漏。由于问题出在 WebKit 的 WebTransport 组件上，影响可能不限于 Safari，还包括 iOS 上使用 WebKit 的其他浏览器。在苹果发布修复之前，用户如果特别在意 IP 地址隐私，可以关注系统更新，或考虑使用其他经过验证的隐私保护工具。苹果是否会在后续的系统更新中修复这一问题，目前尚无官方消息。</p></div>
+      <div class="body"><p>TechCrunch 报道，Meta 已在印度推出 AI 智能体 Muse。印度是 WhatsApp 最大的市场，用户超过 5 亿。Muse 在美国上线三个多月后才进入印度，而且是在 Meta 刚切断 Instinct、Twin 等第三方 AI 智能体对 WhatsApp 的接入之后。路透社也报道了这一消息。</p>
+<p>Muse 首发仅支持 iOS，之后会扩展到安卓。安卓在印度智能手机市场的份额超过 90%，因此初期覆盖范围有限。Muse 可以协助购物、生成每日和每周简报、管理日程和邮件，并能连接 Gmail、Drive、GitHub、Canva、Asana、Todoist、Calendly 和 Spotify 等工具。</p>
+<p>针对印度用户，Meta 还接入了 Zomato、Swiggy、Blinkit、JioMart、BigBasket 等外卖和生鲜配送平台，MakeMyTrip、Ixigo、BookMyShow 等出行和娱乐平台，以及 Urban Company、Uber Parcel 等服务和多家健康类应用，并支持用 UPI 付款。</p>
+<p>价格方面，Muse 在印度的 Power 档为每月 1799 卢比，Maximum 档为每月 8999 卢比，用于解锁更高的使用量，与美国每月 20 美元和 100 美元的定价大体相当。作为对比，OpenAI 的智能体产品包含在 ChatGPT Plus 订阅中，印度价格为每月 1999 卢比。Muse 的基础档免费。</p>
+<p>此前几天，Meta 已把 Muse 扩展到欧盟、巴西和海湾地区多个国家。TechCrunch 认为，印度上线较晚，可能与 Meta 需要时间评估算力成本和模型安全有关。在 Meta 切断第三方智能体接入 WhatsApp 之后推出自家智能体，也让外界关注平台对 AI 智能体的开放程度。</p>
+<p>WhatsApp 是 Meta 旗下最重要的通讯平台之一，在印度拥有庞大的用户基础。第三方 AI 智能体此前可以通过 WhatsApp 向用户提供服务，Meta 限制这些智能体接入后，引发了关于平台竞争的讨论。</p>
+<p>Meta 表示 Muse 的基础档免费，希望借助庞大的用户基础推动采用。印度市场的竞争还包括 OpenAI、Anthropic 等公司的智能体产品。</p>
+<p>Meta 在印度的定价与美国大体相当，但考虑到两地收入水平的差异，付费档的接受程度还有待观察。免费基础档可能是 Meta 吸引用户的主要方式。</p>
+<p>Meta 切断第三方智能体接入 WhatsApp 的做法，也让竞争对手和开发者关注平台是否会给予自家智能体更有利的位置。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
-      <ul><li>多方一致：Mysk 称 iOS 27.3 中私人中继再次通过 WebTransport 泄露真实 IP，问题此前在 iOS 26.6.1 修复。</li><li>待确认：苹果是否确认问题及修复版本。</li></ul>
+      <ul><li>多方一致：TechCrunch 和路透社都报道了 Muse 进入印度，以及此前第三方智能体被切断 WhatsApp 接入。</li><li>待确认：安卓版在印度的上线时间尚未公布。</li></ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://www.privacyguides.org/news/2026/12/15/private-relay-flaw-returns-in-ios-27-3/" target="_blank" rel="noopener">Privacy Guides</a><span class="role">主来源</span></li>
-        <li><a href="https://9to5mac.com/2026/12/15/icloud-private-relay-privacy-failure-is-back-in-ios-27-3/" target="_blank" rel="noopener">9to5Mac</a><span class="role">次要</span></li>
-        <li><a href="https://www.ithome.com/1/042/540.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/" target="_blank" rel="noopener">TechCrunch</a><span class="role">主来源</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>

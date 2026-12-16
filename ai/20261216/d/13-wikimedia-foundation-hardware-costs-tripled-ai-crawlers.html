@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CISA 将 ONLYOFFICE Workspace 的未授权远程代码执行漏洞 CVE-2026-142119 列入已知被利用漏洞目录 · IT 行业简报</title>
+<title>维基媒体基金会称过去一年硬件成本增至三倍，每年约 1300 万美元，AI 机器人和爬虫流量同时给基础设施带来压力 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,34 +171,34 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">漏洞与勒索</div>
-    <h1>CISA 将 ONLYOFFICE Workspace 的未授权远程代码执行漏洞 CVE-2026-142119 列入已知被利用漏洞目录</h1>
-    <p class="lede">美国网络安全机构确认 ONLYOFFICE Workspace 的一个严重漏洞已遭利用，并要求联邦机构在三天内完成修复。</p>
+    <div class="sec-label">开源治理与许可证</div>
+    <h1>维基媒体基金会称过去一年硬件成本增至三倍，每年约 1300 万美元，AI 机器人和爬虫流量同时给基础设施带来压力</h1>
+    <p class="lede">存储芯片等零部件涨价叠加自动化抓取流量，让这家支撑维基百科的非营利机构面临更高的技术支出。</p>
     <div class="meta">
       <span>2026-12-16</span>
       <span class="dot"></span>
-      <span>漏洞与勒索</span>
+      <span>开源治理与许可证</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>美国网络安全和基础设施安全局（CISA）12 月 15 日更新已知被利用漏洞（KEV）目录，新增两个漏洞，其中包括 ONLYOFFICE Workspace 的 CVE-2026-142119。目录显示，该漏洞的修复期限为 12 月 18 日。</p>
-<p>根据 CVE 记录，运行在 Mono 上的 ONLYOFFICE Workspace 12.8 及更早版本，没有校验受影响认证页面中 ViewState 数据的完整性。未经认证的远程攻击者可以利用这一缺陷，以 ONLYOFFICE 服务的权限执行任意命令。该记录由空客担任编号机构，于 12 月 7 日发布。</p>
-<p>ViewState 是 ASP.NET 应用用于在请求之间保存页面状态的机制。如果服务端不对 ViewState 做完整性校验，攻击者就可能构造恶意数据，让服务器在反序列化时执行攻击者指定的操作。此次漏洞仅影响运行在 Mono 上的部署，也就是常见于 Linux 服务器的部署方式。</p>
-<p>CISA 将漏洞列入 KEV 目录，意味着有可靠证据表明该漏洞已在实际攻击中被利用。根据美国的约束性操作指令，联邦民事行政部门机构须在规定期限内完成修复；对其他组织来说，KEV 目录也常被用作确定修补优先级的参考。</p>
-<p>同一天加入目录的还有 VMware vCenter Server 的身份验证绕过漏洞 CVE-2026-123903，修复期限同样为 12 月 18 日。</p>
-<p>使用 ONLYOFFICE Workspace 的组织应尽快确认版本和运行环境，升级到修复版本，并检查服务器是否已出现被入侵的迹象。ONLYOFFICE 方面的修复版本信息，建议以厂商公告为准。</p>
-<p>ViewState 相关的反序列化漏洞在 ASP.NET 应用中并不少见。如果服务器使用的密钥泄露，或者没有对 ViewState 数据进行完整性校验，攻击者就可能构造恶意数据触发代码执行。ONLYOFFICE 这一漏洞只影响运行在 Mono 上的部署，管理员在判断是否受影响时，需要同时确认软件版本和运行环境。</p>
-<p>ONLYOFFICE Workspace 是一套集成了文档、邮件、项目和客户关系管理等功能的办公协作平台，常由企业和机构自行部署。由于漏洞允许未经认证的远程攻击者执行命令，暴露在互联网上的服务器风险较高。CISA 将漏洞列入 KEV 目录后，建议相关组织优先修补，并检查日志和系统中是否存在异常账户、文件或进程。由于漏洞在 12 月 7 日就已公开，部分服务器可能在列入目录之前就已经遭到攻击。</p></div>
+      <div class="body"><p>IT之家援引维基媒体基金会当地时间 12 月 11 日发布的博客文章报道，受内存及其他零部件持续短缺引发的涨价影响，过去一年基金会的硬件成本已增至原来的三倍。基金会目前每年用于硬件采购的支出达到 1300 万美元，而此前几年这一数字仅为 400 万至 500 万美元，这还不包括其他运营成本。Ars Technica 也在 12 月 16 日凌晨报道了这一问题。</p>
+<p>基金会表示，来自 AI 机器人和爬虫的流量激增让情况更加严峻。它写道，成本高昂的机器人程序和爬虫流量正在给基础设施带来巨大压力，用于支持维基百科背后技术的投资，包括维护开源软件所需的人员开支，已占基金会总预算的约一半。</p>
+<p>基金会预计，尽管已经采取措施缓解技术和财务压力，这些不断攀升的成本在未来几年仍会对整体支出产生更深远的影响。它还表示，自动化流量的激增“可能消耗掉不成比例的资源份额”，并且“偶尔会导致运行变慢甚至服务中断”。</p>
+<p>这并不是基金会第一次提到 AI 抓取带来的负担。上个月，维基媒体曾表示，由 OpenAI 运营的机器人程序可能导致了今年早些时候的一次服务中断。</p>
+<p>维基百科的内容被大量用于训练和检索 AI 模型，但流量成本由基金会承担。硬件价格上涨和抓取流量增加叠加在一起，也让开源软件维护所需的人力投入面临预算压力。</p>
+<p>维基媒体基金会主要依靠捐款运营，硬件和人员成本上升会直接影响其可持续性。基金会近年来多次呼吁 AI 公司通过正规渠道获取内容，并为大规模抓取承担相应成本。</p>
+<p>AI 爬虫给网站带来的压力并不只限于维基百科。许多内容网站都在讨论如何限制自动化抓取、与 AI 公司达成授权协议。维基媒体作为非营利机构，其处境也引发了关于开放知识基础设施如何维持的讨论。</p>
+<p>基金会表示，用于支持维基百科背后技术的投资已占总预算的约一半，其中包括维护开源软件所需的人员开支。这意味着硬件成本上升可能挤占其他方面的投入。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
-      <ul><li>多方一致：CISA 目录版本 2026.12.15 新增 CVE-2026-142119，加入日期 12 月 15 日，期限 12 月 18 日。</li><li>来源说明：漏洞细节来自 CVE/NVD 记录；媒体报道多为转述 CISA 目录。</li><li>待确认：实际利用的范围和攻击者。</li></ul>
+      <ul><li>多方一致：IT之家和 Ars Technica 都报道了基金会硬件成本增至三倍、AI 爬虫流量带来压力的说法。</li><li>时间说明：基金会博客发布于 12 月 11 日，相关报道在 12 月 16 日集中出现，此前各期简报未收录。</li></ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA 已知被利用漏洞目录</a><span class="role">官方</span></li>
-        <li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142119" target="_blank" rel="noopener">NVD：CVE-2026-142119</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/042/563.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-center" target="_blank" rel="noopener">Ars Technica</a><span class="role">次要</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
