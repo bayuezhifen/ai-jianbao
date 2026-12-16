@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>苹果在 App Store 推出团体购买，开发者可提供最多 100 人共用、统一付费的订阅 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">大厂平台政策</div>
+    <h1>苹果在 App Store 推出团体购买，开发者可提供最多 100 人共用、统一付费的订阅</h1>
+    <p class="lede">苹果允许开发者通过 App Store 向团队和企业按席位销售订阅，购买者统一付费并邀请成员加入。</p>
+    <div class="meta">
+      <span>2026-12-16</span>
+      <span class="dot"></span>
+      <span>大厂平台政策</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>苹果当地时间 12 月 15 日表示，App Store 开始支持团体购买（Group Purchases），允许用户通过一次应用内购买，购买多个席位的应用订阅。TechCrunch 报道，此举让 App Store 从面向个人消费者的商店，扩展为开发者向团队和企业销售软件的平台。</p>
+<p>TechCrunch 报道，随着团队成员来去变动，这些席位可以重新分配给不同的人。苹果已经允许企业通过 Apple Developer Enterprise Program 在内部发布定制应用，而新方案让开发者可以开发适用于各类企业的软件，并通过 App Store 推广应用和服务。</p>
+<p>这一功能最早在今年 6 月的苹果全球开发者大会上公布，当时苹果向开发者介绍，这是通过 App Store 接触另一类客户的方式。Analytics Insight 报道，该功能随 iOS 27.3、iPadOS 27.3 和 macOS 27.3 推出。</p>
+<p>按苹果的文档，一个团体最多可容纳 100 人，开发者的 App Store Connect 后台默认启用这一选项。购买者占用第一个席位，并邀请其他人用各自的 Apple 账户加入。每位成员使用自己的 Apple 账户登录，通过个人账户使用应用，邀请由苹果负责处理，购买者可以在订阅设置中管理成员。</p>
+<p>购买者需要支付全部费用，包括空置的席位。需要时可以增加席位，也可以在下次续订日期前减少席位。开发者可以按成员收取统一价格，也可以提供团体折扣，最多可设置五个价格档位。要提供这一功能，开发者需要使用 Xcode 27.3 或更高版本，在应用中加入苹果的团体购买工具。</p>
+<p>TechCrunch 分析，这一变化出现在消费者收紧开支、苹果服务业务收入增速今年放缓的背景下，服务收入增速放缓的部分原因是美国一项法院裁决，要求苹果允许开发者通过自己的网站收取订阅和应用内付款费用。通过把 App Store 变成向更大群体分发应用的平台，苹果可能希望推动商店收入重回较快增长。对小型团队和企业来说，团体购买意味着不必再为每位成员单独管理付款。</p>
+<p>团体购买也可能改变开发者的定价策略。开发者可以按成员统一定价，也可以设置最多五个价格档位提供团体折扣，从而针对团队和小型企业设计不同的方案。不过，并非所有应用都会提供团体方案，价格也会因应用而不同。购买者需要留意，空置席位同样需要付费，因此应根据实际使用人数选择席位数量。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：团体购买支持一次购买多个订阅席位，一个团体最多 100 人，席位可以重新分配。</li><li>背景：功能在今年 6 月的 WWDC 上首次公布，随 27.3 系列系统推出。</li><li>待确认：各地区开放情况和首批支持的应用。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/" target="_blank" rel="noopener">TechCrunch</a><span class="role">主来源</span></li>
+        <li><a href="https://www.analyticsinsight.net/news/ios-273-brings-single-bill-app-subscriptions-for-groups-of-up-to-100" target="_blank" rel="noopener">Analytics Insight</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

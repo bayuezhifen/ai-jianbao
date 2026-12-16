@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT 行业简报 · 2026-12-16 08:20</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  header { margin-bottom: 1.25rem; }
+  .when {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: .45rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  h1 {
+    font-size: 1.7rem;
+    letter-spacing: -.02em;
+    line-height: 1.25;
+    margin: 0;
+  }
+  .sec {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .75rem;
+    margin: 1.6rem 0 .7rem;
+  }
+  .sec h2 {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    margin: 0;
+    color: var(--muted);
+  }
+  .badge {
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .5rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .badge.warn { background: #ffedd5; color: var(--accent); }
+  .badge.ok { background: #ecfccb; color: var(--ok); }
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1rem 1.05rem 1.05rem;
+    box-shadow: var(--shadow);
+    margin: 0 0 .7rem;
+  }
+  .card h3 {
+    font-size: 1.05rem;
+    line-height: 1.4;
+    margin: 0 0 .4rem;
+  }
+  .card p {
+    margin: 0;
+    color: #3f3a36;
+    font-size: .95rem;
+  }
+  .src {
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+    margin-top: .7rem;
+    font-size: .8rem;
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .src:hover { text-decoration: underline; }
+  .src::after { content: "↗"; font-size: .75em; opacity: .7; }
+  /* Detail pages: card title + .src.detail → d/NN-slug.html (no external arrow) */
+  .src.detail::after { content: "→"; font-size: .75em; opacity: .7; }
+  .card h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .card h3 a:hover { color: var(--accent); }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="when">
+        <span>2026-12-16</span>
+        <span class="dot"></span>
+        <span>周三 08:20</span>
+        <span class="dot"></span>
+        <span>上海</span>
+      </div>
+      <h1>IT 行业简报</h1>
+    </header>
+    <div class="sec"><h2>行业</h2></div>
+    <article class="card">
+      <h3><a href="d/01-nyt-google-ai-content-licensing-deal.html">《纽约时报》与谷歌达成多年 AI 内容授权协议，允许谷歌用其文章训练模型并在 AI 产品中展示摘要和摘录</a></h3>
+      <p>《纽约时报》当地时间 12 月 15 日宣布与谷歌达成多年期 AI 内容授权协议，扩大双方原有的商业合作。据知情人士，协议允许谷歌在其 AI 产品中展示时报内容的实时摘要和简短摘录，并用时报的文字内容训练基础模型；这是时报继 2025 年与亚马逊签约后的第二份生成式 AI 授权协议，财务条款未披露。</p>
+      <a class="src detail" href="d/01-nyt-google-ai-content-licensing-deal.html" data-original="https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/02-anthropic-openai-meta-disrupt-russia-deceptive-recruitment.html">Anthropic、OpenAI、Meta 联合披露并处置一起利用 AI 欺骗性招募外国人赴俄参战的行动</a></h3>
+      <p>Anthropic 12 月 15 日发布报告，称 Anthropic、OpenAI 和 Meta 各自发现并处置了同一起行动在自家服务上的活动：该行动由至少 52 人运营，以司机、水管工等非战斗岗位和高额报酬为诱饵，欺骗津巴布韦、刚果（金）、厄瓜多尔等低收入国家的求职者赴俄，实际是让他们上前线作战。报告称行动方用 Claude 搭建跟踪招募对象的软件、撰写招募话术并规划行程。</p>
+      <a class="src detail" href="d/02-anthropic-openai-meta-disrupt-russia-deceptive-recruitment.html" data-original="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">阅读详情</a>
+    </article>
+    <div class="sec"><h2>OpenAI</h2></div>
+    <article class="card">
+      <h3><a href="d/03-openai-pitches-federal-and-international-ai-agencies.html">OpenAI 提议设立新的联邦 AI 监管机构并配套国际机构，奥尔特曼、布罗克曼赴华盛顿推介</a></h3>
+      <p>据 Axios 和美联社报道，OpenAI CEO 萨姆·奥尔特曼和总裁格雷格·布罗克曼当地时间 12 月 15 日在华盛顿向国会和政府推介一项构想：设立一个专注 AI 的联邦机构，并与一个同类国际机构配合。按 OpenAI 的说法，新机构应为最强大的 AI 系统设定能力上限、设置安全检查点，可自行或委托独立专家检查 AI 开发情况，并要求不达标的公司先解决风险再继续推进。</p>
+      <a class="src detail" href="d/03-openai-pitches-federal-and-international-ai-agencies.html" data-original="https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies">阅读详情</a>
+    </article>
+    <div class="sec"><h2>Claude / Anthropic</h2></div>
+    <article class="card">
+      <h3><a href="d/04-claude-code-voice-conversations-beta.html">Anthropic 为 Claude Code 推出语音对话 Beta，Pro、Max、Ultra、Team 用户可在桌面端和网页端使用</a></h3>
+      <p>Anthropic 向付费订阅用户开放了 Claude Code 的语音对话 Beta。用户在会话中选择“与 Claude 对话”后，可以用语音提出请求并听到语音回复，Claude 执行任务时还会边做边说明进度；语音可用于云端和本地会话，执行某些命令前仍需人工确认，移动端暂不在测试范围内。</p>
+      <a class="src detail" href="d/04-claude-code-voice-conversations-beta.html" data-original="https://www.ithome.com/1/042/535.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/05-anthropic-amodei-deeply-involved-biology-research.html">彭博社：Anthropic 联合创始人克拉克称 CEO 阿莫迪“深度参与”公司的生物科研 AI 工作</a></h3>
+      <p>据彭博社报道，Anthropic 联合创始人杰克·克拉克在伦敦的媒体圆桌会上表示，CEO 达里奥·阿莫迪如今把大量时间投入公司刚起步的科研工作，甚至亲自参加生命科学团队的每日例会。克拉克说，公司需要拿出更多有说服力的现实案例，让人们看到 AI 能如何造福大众。</p>
+      <a class="src detail" href="d/05-anthropic-amodei-deeply-involved-biology-research.html" data-original="https://www.ithome.com/1/042/543.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>英伟达 / NVIDIA</h2></div>
+    <article class="card">
+      <h3><a href="d/06-nvidia-nemotron-3-5-decision-open-weight-model.html">英伟达推出首款开放权重决策模型 Nemotron 3.5 Decision，80 亿参数，可免费下载</a></h3>
+      <p>英伟达当地时间 12 月 15 日推出 Nemotron 3.5 Decision，这是一款 80 亿参数、权重开放的决策模型，面向评估决策概率等简单、重复的任务，常与 AI 智能体配合使用。与闭源的 Jev 不同，用户可从 Hugging Face 免费下载，并可用自有数据做后训练；模型会对低概率的决策转交更大的模型或人工处理。</p>
+      <a class="src detail" href="d/06-nvidia-nemotron-3-5-decision-open-weight-model.html" data-original="https://www.ithome.com/1/042/532.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/07-nvidia-provided-oracle-15-7-billion-equipment-financing.html">Semafor：甲骨文披露的 157 亿美元设备融资由英伟达提供，外界担忧“循环融资”</a></h3>
+      <p>据 Semafor 报道，甲骨文本周披露的 157 亿美元融资额度由英伟达提供。甲骨文 CFO 此前在财报电话会议上称，这笔借款采用 5.5% 的固定利率，期限五年，以所购设备作抵押，甲骨文可自行决定是否动用。报道指出，英伟达加大为芯片客户提供融资支持，引发外界对 AI 基建“循环融资”的担忧。</p>
+      <a class="src detail" href="d/07-nvidia-provided-oracle-15-7-billion-equipment-financing.html" data-original="https://www.ithome.com/1/042/533.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>Grok / xAI</h2></div>
+    <article class="card">
+      <h3><a href="d/08-grok-bot-code-mode-routines-faster-fewer-tokens.html">Grok Bot 推出 code mode：把例行任务转成可重复脚本，例行任务运行速度快一倍，复杂任务少用 30% token</a></h3>
+      <p>Grok Bot 官方账号北京时间 12 月 16 日凌晨在 X 上宣布：“通过 code mode，我们把例行任务转化为可重复执行的脚本。例行任务现在运行速度快一倍，在复杂任务上少用 30% token。”马斯克随后转发并写道“Grok @Bot upgrades”。</p>
+      <a class="src detail" href="d/08-grok-bot-code-mode-routines-faster-fewer-tokens.html" data-original="https://teslanorth.com/2026/12/15/grok-bot-code-mode-fewer-tokens/">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>Cursor</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>Cursor 更新日志最新一条仍为 12 月 7 日的更新，本窗口没有 Cursor 新产品或新进展。</p>
+    </article>
+    <div class="sec"><h2>CPU / 服务器</h2></div>
+    <article class="card">
+      <h3><a href="d/09-sugon-new-scalex-supernode-192-accelerators-per-cabinet.html">中科曙光发布新一代 scaleX 系列超节点，scaleX192 单柜实现 192 卡一级全互连</a></h3>
+      <p>中科曙光 12 月 15 日在光合组织 2026 人工智能创新大会上发布新一代 scaleX 系列超节点，包括 scaleX8、scaleX32/64、scaleX96/192。其中 scaleX192 单柜实现 192 卡一级全互连，FP4 算力 1.2 EFLOPS，统一编址显存 55.3TB；该系列采用开放计算架构，支持国产 AI 计算芯片。</p>
+      <a class="src detail" href="d/09-sugon-new-scalex-supernode-192-accelerators-per-cabinet.html" data-original="https://www.ithome.com/1/042/116.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/10-samsung-foundry-candidate-google-axion-3-lpu-2nm.html">消息称三星晶圆代工有望包揽谷歌 Axion 3-LPU 服务器芯片的设计与制造，采用二代 2nm GAA 工艺</a></h3>
+      <p>据《Economy Tribune》报道，三星晶圆代工已成为谷歌芯片路线图上的潜在候选方，有望同时承担设计与制造，计划用第二代 2nm GAA 工艺（SF2P）生产预计 2028 年第四季度推出的 Axion 3-LPU。消息源自一份援引 Counterpoint Research 数据的三星证券报告，双方均未正式确认。</p>
+      <a class="src detail" href="d/10-samsung-foundry-candidate-google-axion-3-lpu-2nm.html" data-original="https://www.ithome.com/1/042/000.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>手机与端侧 SoC</h2></div>
+    <article class="card">
+      <h3><a href="d/11-qualcomm-completes-aimotive-acquisition-from-stellantis.html">高通完成对 Stellantis 旗下自动驾驶软件公司 aiMotive 的收购，并入 Snapdragon Ride 平台</a></h3>
+      <p>高通 12 月 15 日宣布完成对匈牙利自动驾驶软件与仿真公司 aiMotive 的收购，交易金额未披露。aiMotive 的仿真、验证软件及工程团队将并入高通的 Snapdragon Ride 平台，Stellantis 将继续使用 aiMotive 的工具开发下一代车型。</p>
+      <a class="src detail" href="d/11-qualcomm-completes-aimotive-acquisition-from-stellantis.html" data-original="https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon">阅读详情</a>
+    </article>
+    <div class="sec"><h2>存储与网络硬件</h2></div>
+    <article class="card">
+      <h3><a href="d/12-omdia-commodity-dram-prices-fall-2028-2029.html">Omdia：通用 DRAM 价格预计 2028 年转跌 12%、2029 年再跌 30%，但仍约为 2025 年水平的 3.4 倍</a></h3>
+      <p>路透社报道，Omdia 高级首席分析师 MS Song 12 月 15 日在首尔的论坛上表示，通用 DRAM 价格预计在 2028 年转向下跌。报告给出的 2026 至 2029 年价格变化分别为 +322%、+30%、-12%、-30%，并预计 DRAM 产能增速将加快。</p>
+      <a class="src detail" href="d/12-omdia-commodity-dram-prices-fall-2028-2029.html" data-original="https://www.ithome.com/1/042/512.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/13-solidigm-first-plc-3d-nand-isscc-february-2027.html">Solidigm 确认研发 PLC 3D NAND，将于明年 2 月 ISSCC 公布首款产品：240 层、单颗 2.5Tb</a></h3>
+      <p>Solidigm 向 Tom&#x27;s Hardware 确认正在研发五级单元（PLC）3D NAND，并将在 2027 年 2 月的国际固态电路会议（ISSCC）上公布。该芯片以 240 层堆叠实现 2.5Tb 容量，面向超大规模数据中心 SSD。</p>
+      <a class="src detail" href="d/13-solidigm-first-plc-3d-nand-isscc-february-2027.html" data-original="https://www.ithome.com/1/042/263.htm">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>群晖 / Synology</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>群晖英文新闻页最新一条仍为 11 月 20 日，中文新闻页最新一条仍为 12 月 10 日；中英文安全通告最新仍为 SA-26:24（12 月 3 日）。本窗口未发现群晖 DSM、套件更新或相关勒索事件的新进展。</p>
+    </article>
+    <div class="sec"><h2>操作系统与桌面</h2></div>
+    <article class="card">
+      <h3><a href="d/14-windows-11-november-update-no-tpm-cpu-slow-signin-freezes.html">微软调查：11 月更新后，部分没有 TPM 或使用某些虚拟 TPM 的 Windows 11 设备出现 CPU 占用高、登录慢和卡死</a></h3>
+      <p>The Register 报道，微软正在调查 11 月安全更新后部分 Windows 11 设备出现的 CPU 占用高、登录缓慢和卡死问题，涉及没有 TPM 的设备以及某些第三方虚拟 TPM 配置，VDI 环境也可能受影响。微软建议在可用时启用 TPM 2.0，暂时无法启用的管理员可通过组策略应用已知问题回滚。</p>
+      <a class="src detail" href="d/14-windows-11-november-update-no-tpm-cpu-slow-signin-freezes.html" data-original="https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/15-debian-14-forky-freeze-schedule-initial-freeze-march-2027.html">Debian 公布 Debian 14“Forky”冻结时间表：2027 年 3 月 15 日启动初始冻结，稳定版计划 2027 年下半年发布</a></h3>
+      <p>Debian 发布团队 12 月 15 日公布 Debian 14“Forky”的初步冻结时间表：初始冻结和工具链冻结定于 2027 年 3 月 15 日，软冻结 4 月 15 日，硬冻结 5 月 15 日，完整冻结日期尚未公布。稳定版计划于 2027 年下半年推出。</p>
+      <a class="src detail" href="d/15-debian-14-forky-freeze-schedule-initial-freeze-march-2027.html" data-original="https://www.ithome.com/1/042/407.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>语言 / 运行时 / 框架</h2></div>
+    <article class="card">
+      <h3><a href="d/16-python-3-16-0-alpha-3-none-coalescing-operator.html">Python 3.16.0 alpha 3 发布，新增用于在值为 None 时提供回退值的 ?? 运算符</a></h3>
+      <p>Python 官方博客 12 月 15 日发布 Python 3.16.0 alpha 3，这是计划中七个 alpha 版本的第三个。本版新增 PEP 824 提出的 ?? 运算符：value ?? fallback 只在 value 为 None 时取 fallback。下一个 alpha 定于 2027 年 1 月 12 日，正式版计划 2027 年 10 月 5 日发布。</p>
+      <a class="src detail" href="d/16-python-3-16-0-alpha-3-none-coalescing-operator.html" data-original="https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/">阅读详情</a>
+    </article>
+    <div class="sec"><h2>开源治理与许可证</h2></div>
+    <article class="card">
+      <h3><a href="d/17-ubuntu-studio-edubuntu-lead-eickmeyer-quits-governance-dispute.html">Ubuntu Studio 与 Edubuntu 负责人 Erich Eickmeyer 因治理争议辞职，Ubuntu 社区委员会给出不同说法</a></h3>
+      <p>Linuxiac 报道，长期负责 Ubuntu Studio 并担任 Edubuntu 技术负责人的 Erich Eickmeyer 已辞去两个项目的职务，称原因是多年来对 Ubuntu 内部治理以及 Canonical 与社区关系的不满。Ubuntu 社区委员会则表示，辞职源于围绕行为准则执行的争议，并承诺支持现有版本直到支持期结束。</p>
+      <a class="src detail" href="d/17-ubuntu-studio-edubuntu-lead-eickmeyer-quits-governance-dispute.html" data-original="https://linuxiac.com/ubuntu-studio-and-edubuntu-lead-quits-over-governance-dispute/">阅读详情</a>
+    </article>
+    <div class="sec"><h2>开发者工具</h2></div>
+    <article class="card">
+      <h3><a href="d/18-github-copilot-code-review-ga-pr-artifacts-preview-ghes-3-23.html">GitHub 12 月 15 日集中更新：Copilot 代码审查的 Max、Adaptive 档位和安全扫描正式可用，PR 工件进入公开预览，GHES 3.23 发布</a></h3>
+      <p>GitHub 12 月 15 日在更新日志中宣布，Copilot 代码审查的 Adaptive 和 Max 审查力度，以及密钥、依赖漏洞、许可证合规扫描正式可用，Adaptive 档位的自动审查到 12 月 31 日享 30% 折扣。同日，可在 PR 中附上截图、报告等材料的“拉取请求工件”进入公开预览，GitHub Enterprise Server 3.23 正式发布。</p>
+      <a class="src detail" href="d/18-github-copilot-code-review-ga-pr-artifacts-preview-ghes-3-23.html" data-original="https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/19-vscode-1-151-background-automations-github-environments-ga.html">VS Code 1.151 发布：GitHub 环境正式可用，预览可在客户端断开后继续运行的后台定时智能体任务</a></h3>
+      <p>微软 12 月 15 日发布 Visual Studio Code 1.151。GitHub 环境正式可用，用户可共享一台开发机，从其他设备继续智能体会话；预览中的后台运行选项允许定时自动化在客户端断开后继续执行，但主机需保持在线和唤醒。此版本还停止支持 macOS Ventura、Sonoma 和 32 位 ARM Linux。</p>
+      <a class="src detail" href="d/19-vscode-1-151-background-automations-github-environments-ga.html" data-original="https://visualstudiomagazine.com/blogs/release-radar/2026/12/vs-code-1-151-adds-background-automations-and-expands-remote-agent-work.aspx">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/20-bex-supply-chain-attack-public-github-actions-logs-secrets.html">供应链攻击入侵自托管部署平台 Bex 仓库，借公开的 GitHub Actions 日志外泄云和 Kubernetes 机密</a></h3>
+      <p>Socket 和 StepSecurity 披露，攻击者 12 月 15 日利用 Bex 项目主要维护者的推送权限，向 bex-co/bex 主分支提交恶意代码，在 CI 脚本中植入窃取凭据的钩子，并把环境变量和 Kubernetes 机密以编码形式打印到任何人都能查看的 GitHub Actions 日志中。Bex 未发布到软件包仓库，泄露的是项目自身基础设施的机密。</p>
+      <a class="src detail" href="d/20-bex-supply-chain-attack-public-github-actions-logs-secrets.html" data-original="https://cryptobriefing.com/bex-supply-chain-attack-github-actions-logs/">阅读详情</a>
+    </article>
+    <div class="sec"><h2>漏洞与勒索</h2></div>
+    <article class="card">
+      <h3><a href="d/21-sainsburys-food-to-order-cyberattack-customer-data.html">英国森宝利称圣诞食品预订网站 Food to Order 遭网络攻击，部分顾客的姓名、住址、电话等或被访问</a></h3>
+      <p>英国第二大连锁超市森宝利（Sainsbury&#x27;s）12 月 15 日通知顾客，其用于预订圣诞食品的 Food to Order 网站发生数据安全事件，姓名、电子邮件、家庭住址和电话号码可能被未经授权访问。公司称密码、Nectar 会员信息和银行卡号未被访问，订单未受影响。</p>
+      <a class="src detail" href="d/21-sainsburys-food-to-order-cyberattack-customer-data.html" data-original="https://www.reuters.com/legal/litigation/uks-sainsburys-says-customer-data-exposed-cyberattack-2026-12-15/">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/22-allstate-admits-ai-driven-cyberattack-november-outage.html">好事达在 SEC 文件中承认，11 月以来的大规模系统故障源于其认为由 AI 驱动的网络攻击</a></h3>
+      <p>美国保险公司好事达（Allstate）12 月 15 日向美国证券交易委员会提交文件，称自 11 月 18 日起在技术环境中发现可疑活动，遭遇了其认为由 AI 驱动的网络攻击，为此下线应用并暂停部分系统访问，导致客服、代理人支持和销售业务一度中断。公司称仍在调查事件的全部范围和影响，但认为不会对财务状况造成重大影响。</p>
+      <a class="src detail" href="d/22-allstate-admits-ai-driven-cyberattack-november-outage.html" data-original="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/23-metlife-data-breach-us-group-benefits-portals.html">大都会人寿确认 11 月网络攻击导致美国团体福利门户中的客户信息暴露</a></h3>
+      <p>大都会人寿（MetLife）12 月 15 日在向美国证券交易委员会提交的文件中确认，11 月 18 日的网络攻击导致其美国团体福利门户中的信息暴露。该门户供美国用户管理医疗、牙科等保险福利、个人信息和付款信息；具体泄露了哪些数据、涉及多少人尚不清楚。</p>
+      <a class="src detail" href="d/23-metlife-data-breach-us-group-benefits-portals.html" data-original="https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/24-trend-micro-partner-portal-breach-nemesiis-iis.html">趋势科技披露遭 NemesIIS 攻击，一台 IIS 服务器泄露合作伙伴门户用户的姓名、密码等信息</a></h3>
+      <p>趋势科技 12 月 15 日发布公告，称公司受到利用微软 IIS 漏洞“NemesIIS”（CVE-2026-142748）的攻击，一台受影响的 IIS 服务器泄露了信息。泄露内容为合作伙伴门户相关的姓名、公司名、邮箱、用户名和登录密码，涉及密码已全部重置，公司称产品和合同未受影响。</p>
+      <a class="src detail" href="d/24-trend-micro-partner-portal-breach-nemesiis-iis.html" data-original="https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/25-cisa-kev-onlyoffice-workspace-cve-2026-142119.html">CISA 将 ONLYOFFICE Workspace 的未授权远程代码执行漏洞 CVE-2026-142119 列入已知被利用漏洞目录</a></h3>
+      <p>美国网络安全和基础设施安全局（CISA）12 月 15 日把 ONLYOFFICE Workspace 漏洞 CVE-2026-142119 加入已知被利用漏洞（KEV）目录。该漏洞影响运行在 Mono 上的 12.8 及更早版本，源于认证页面未校验 ViewState 数据完整性，未经认证的远程攻击者可借此执行任意命令。</p>
+      <a class="src detail" href="d/25-cisa-kev-onlyoffice-workspace-cve-2026-142119.html" data-original="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/26-icloud-private-relay-ip-leak-returns-ios-27-3.html">研究人员称 iOS 27.3 的改动让已修复的 iCloud 私人中继 IP 泄露问题再次出现</a></h3>
+      <p>安全研究团队 Mysk 称，iOS 27.3 中 iCloud 私人中继再次通过 WebTransport 泄露设备真实 IP 地址。该问题此前已在 iOS 26.6.1 修复，并一直保持到 iOS 27.2.1；Mysk 推测，修复该问题的代码可能没有合并进处理 WebTransport 代理改动的分支。</p>
+      <a class="src detail" href="d/26-icloud-private-relay-ip-leak-returns-ios-27-3.html" data-original="https://www.privacyguides.org/news/2026/12/15/private-relay-flaw-returns-in-ios-27-3/">阅读详情</a>
+    </article>
+    <div class="sec"><h2>身份与访问</h2></div>
+    <article class="card">
+      <h3><a href="d/27-vcenter-cve-2026-123903-exploited-steal-sso-saml-signing-key.html">VMware vCenter 身份验证绕过漏洞 CVE-2026-123903 遭利用，攻击者劫持 SSO 目录并窃取 SAML 签名私钥，CISA 列入 KEV</a></h3>
+      <p>The Register 援引 Hive Pro 的报告称，一名身份不明、借助 AI 的攻击者利用 vCenter 目录服务的严重身份验证绕过漏洞 CVE-2026-123903，接管一台暴露在互联网上的 vCenter 的单点登录目录，新建管理员账户，并窃取了安全令牌服务的 SAML 签名私钥。CISA 12 月 15 日将该漏洞加入 KEV 目录，要求联邦机构在 12 月 18 日前完成修复。</p>
+      <a class="src detail" href="d/27-vcenter-cve-2026-123903-exploited-steal-sso-saml-signing-key.html" data-original="https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858">阅读详情</a>
+    </article>
+    <div class="sec"><h2>隐私与监管</h2></div>
+    <article class="card">
+      <h3><a href="d/28-anthropic-seven-principles-embedded-independent-evaluators.html">Anthropic 提出“嵌入式评估”七项原则，呼吁各国 2027 年立法强制先进 AI 模型接受独立机构驻场评估</a></h3>
+      <p>Anthropic 公布七项原则，供各国政府立法强制先进 AI 模型接受独立安全评估时参考，并敦促政策制定者在 2027 年通过此类法律。按这一做法，外部独立核查机构进驻 AI 开发商，持续访问内部系统以评估风险；Anthropic 称 AI 安全机构 METR 已有一支团队进驻该公司。</p>
+      <a class="src detail" href="d/28-anthropic-seven-principles-embedded-independent-evaluators.html" data-original="https://www.anthropic.com/news/policy-principles-embedded-evaluators">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/29-florida-ag-subpoena-meta-muse-accessing-text-messages.html">佛罗里达州总检察长向 Meta 发出调查传票，审查 AI 智能体 Muse 涉嫌未经许可访问用户短信</a></h3>
+      <p>据路透社报道，佛罗里达州总检察长詹姆斯·乌特迈尔当地时间 12 月 14 日宣布向 Meta 发出调查传票，调查起因是有报道称 Muse 未经用户明确授权便访问其短信。上个月，蒙大拿州已宣布牵头多州联合调查 Muse。Meta 表示期待向乌特迈尔提供更多信息。</p>
+      <a class="src detail" href="d/29-florida-ag-subpoena-meta-muse-accessing-text-messages.html" data-original="https://www.ithome.com/1/042/002.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>消费电子</h2></div>
+    <article class="card">
+      <h3><a href="d/30-apple-mac-mini-final-assembly-houston-first-shipments.html">苹果宣布 Mac mini 首次在美国休斯顿工厂启动最终组装，首批产品预计下周送达美国消费者</a></h3>
+      <p>苹果 12 月 15 日宣布已在休斯顿工厂启动 Mac mini 最终组装，这也是 Mac mini 首次从该工厂发货，首批产品预计下周送达美国消费者。苹果 CEO 约翰·特努斯称，这一里程碑体现了当地团队的努力；休斯顿 Mac mini 工厂今年 2 月公布，目前已投入运营。</p>
+      <a class="src detail" href="d/30-apple-mac-mini-final-assembly-houston-first-shipments.html" data-original="https://www.ithome.com/1/042/449.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>大厂平台政策</h2></div>
+    <article class="card">
+      <h3><a href="d/31-apple-app-store-group-purchases-subscriptions-up-to-100.html">苹果在 App Store 推出团体购买，开发者可提供最多 100 人共用、统一付费的订阅</a></h3>
+      <p>苹果随 iOS 27.3 在 App Store 推出团体购买（Group Purchases），开发者可以为最多 100 人提供共用一份、统一付费的订阅。TechCrunch 称，此举扩展了 App Store 的商业模式。</p>
+      <a class="src detail" href="d/31-apple-app-store-group-purchases-subscriptions-up-to-100.html" data-original="https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/32-france-competition-authority-fines-meta-275m-ad-verifiers.html">法国竞争管理局以滥用市场支配地位为由，就针对独立广告验证商的做法对 Meta 处以 2.75 亿欧元罚款</a></h3>
+      <p>法国竞争管理局 12 月 15 日宣布，认定 Meta 在法国社交媒体在线展示广告市场滥用支配地位，处以 2.75 亿欧元罚款。管理局称，Meta 为独立广告验证商加入其合作伙伴计划设置了不公平的准入条件，并以歧视性理由拒绝让投诉方 Adloox 加入。</p>
+      <a class="src detail" href="d/32-france-competition-authority-fines-meta-275m-ad-verifiers.html" data-original="https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent">阅读详情</a>
+    </article>
+    <footer>搜打撤 · 每天 08:20 / 14:00 更新 · HTML 在我电脑上</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debian 公布 Debian 14“Forky”冻结时间表：2027 年 3 月 15 日启动初始冻结，稳定版计划 2027 年下半年发布 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面</div>
+    <h1>Debian 公布 Debian 14“Forky”冻结时间表：2027 年 3 月 15 日启动初始冻结，稳定版计划 2027 年下半年发布</h1>
+    <p class="lede">Debian 发布团队公布下一代稳定版的初步冻结安排，希望这次能比上一版更早发布。</p>
+    <div class="meta">
+      <span>2026-12-16</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Debian 项目团队 12 月 15 日公布了下一代 Debian GNU/Linux 14“Forky”的初步冻结时间表。Debian 14 稳定版计划于 2027 年下半年推出。IT之家和 Phoronix 报道了这一安排。</p>
+<p>Debian 发布团队成员 Emilio Pozuelo Monfort 代表团队，在 Debian 开发者公告邮件列表中公布了相关安排。他表示，Debian 14 将在一定程度上沿用 Debian 13“Trixie”的开发时间表，希望这次能够更早发布，并呼吁开发者共同推进相关工作。</p>
+<p>根据公布的时间表，Debian 14 的初始冻结和工具链冻结定于 2027 年 3 月 15 日启动，软冻结定于 2027 年 4 月 15 日启动。</p>
+<p>随后，针对关键软件包以及缺少 autopkgtest 自动化测试覆盖的软件包，硬冻结将于 2027 年 5 月 15 日开始。完整冻结的具体日期，发布团队目前尚未公布。</p>
+<p>冻结是 Debian 稳定版开发过程中的重要阶段，主要用于限制软件包版本和功能变更，把开发重点逐步转向缺陷修复、稳定性改进和发布准备。不同阶段的冻结规则有所区别，进入后期冻结阶段后，软件包更新通常需要满足更严格的条件。</p>
+<p>对下游发行版和服务器用户来说，冻结时间表有助于提前规划升级和软件版本选择。Debian 稳定版也是 Ubuntu 等多个发行版的上游基础，因此这一时间安排会影响后续一系列发行计划。</p>
+<p>按照 Debian 的惯例，稳定版发布后会被广泛用于服务器和作为其他发行版的基础，因此发布时间和冻结节奏受到下游社区和运维团队的关注。提前公布时间表，可以让软件包维护者安排上传和修复工作，也让用户大致了解下一个稳定版的推出时间。</p>
+<p>发布团队表示希望这次能更早发布，但最终日期取决于冻结期间发现和解决的问题数量。完整冻结的日期尚未公布，通常这一阶段会进一步限制变更，只允许修复关键问题。Debian 14 的具体发布日期，需要等到发布团队后续公布。</p>
+<p>Debian 的冻结分为多个阶段，每个阶段的限制逐步加强。初始冻结主要限制新软件包进入，工具链冻结则固定编译器和基础库等关键组件的版本；软冻结和硬冻结进一步限制功能更新，使开发重心转向修复影响发布的问题。了解这些阶段，有助于维护者和下游发行版安排各自的工作。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：初始冻结和工具链冻结为 2027 年 3 月 15 日，软冻结 4 月 15 日，硬冻结 5 月 15 日；稳定版计划 2027 年下半年发布。</li><li>待确认：完整冻结日期和最终发布日期。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/042/407.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://www.phoronix.com/news/Debian-14-Freeze-Dates" target="_blank" rel="noopener">Phoronix</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

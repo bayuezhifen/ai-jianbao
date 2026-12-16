@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大都会人寿确认 11 月网络攻击导致美国团体福利门户中的客户信息暴露 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>大都会人寿确认 11 月网络攻击导致美国团体福利门户中的客户信息暴露</h1>
+    <p class="lede">美国保险和福利巨头大都会人寿在 SEC 文件中确认，11 月的网络攻击导致其美国客户信息被盗。</p>
+    <div class="meta">
+      <span>2026-12-16</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>大都会人寿（MetLife）当地时间 12 月 15 日向美国证券交易委员会提交文件，确认黑客在近期的网络攻击中窃取了其美国客户的信息。TechCrunch 和路透社报道了此事。</p>
+<p>TechCrunch 报道，大都会人寿在文件中表示，11 月 18 日的网络攻击没有影响公司向客户提供福利的能力，但提醒美国团体福利门户中的信息遭到暴露。</p>
+<p>该门户供在美国从大都会人寿获得医疗、牙科和其他保险保障的用户使用，可以管理福利、个人信息和付款信息。目前尚不清楚具体有哪些类型的数据被盗，也不清楚大都会人寿计划通知多少人。</p>
+<p>大都会人寿发言人没有立即回应 TechCrunch 的置评请求。大都会人寿网站显示，公司在全球拥有超过 1 亿名客户。</p>
+<p>TechCrunch 指出，这起事件是过去几个月金融服务业和福利行业遭遇的又一起网络攻击，背景是全球范围内针对企业的入侵和数据泄露明显增多，其中不少被归因于 AI 黑客工具的扩散。这类工具往往以隐蔽性换取速度，让攻击者能够利用简单的漏洞，在防守方作出反应之前迅速窃取数据。</p>
+<p>报道列举了同期的其他事件：保险公司 Athene 12 月 14 日表示，在一起涉及 AI 黑客工具的网络攻击后，大量个人的信息被盗；英国投资公司 AJ Bell 和 Hargreaves Lansdown 近日分别报告数据被盗；美国保险公司 Principal Financial 表示仍在从上周的网络攻击中恢复，部分客户仍无法在线访问退休账户。</p>
+<p>团体福利门户涉及员工的医疗、牙科等保险信息，往往包含个人身份信息和付款信息，一旦泄露，可能被用于身份盗用或针对性诈骗。由于具体泄露的数据类型尚未公布，受影响用户目前只能等待公司的进一步通知。</p>
+<p>值得注意的是，好事达和大都会人寿都提到 11 月 18 日前后出现安全事件，好事达称其遭遇的是由 AI 驱动的攻击。目前没有公开信息表明两起事件之间存在关联。对于金融和保险机构来说，近期连续发生的数据泄露事件，也让监管机构和客户更加关注其网络安全防护和事件披露的及时性。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：大都会人寿 12 月 15 日披露，11 月 18 日的攻击导致美国团体福利门户信息暴露。</li><li>待确认：泄露的数据类型、受影响人数，以及攻击者身份。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/" target="_blank" rel="noopener">TechCrunch</a><span class="role">主来源</span></li>
+        <li><a href="https://www.reuters.com/legal/litigation/metlife-reveals-data-breach-cyber-hacks-surge-2026-12-15/" target="_blank" rel="noopener">Reuters</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grok Bot 推出 code mode：把例行任务转成可重复脚本，例行任务运行速度快一倍，复杂任务少用 30% token · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Grok / xAI</div>
+    <h1>Grok Bot 推出 code mode：把例行任务转成可重复脚本，例行任务运行速度快一倍，复杂任务少用 30% token</h1>
+    <p class="lede">Grok Bot 通过代码模式提升例行任务的执行效率，官方称这样可以让现有用量额度支撑更多工作。</p>
+    <div class="meta">
+      <span>2026-12-16</span>
+      <span class="dot"></span>
+      <span>Grok / xAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Grok Bot 官方账号北京时间 12 月 16 日 5:06 左右在 X 上发帖宣布：“你的 Grok Bot 用量现在能支撑更多工作。通过 code mode，我们把例行任务转化为可重复执行的脚本。例行任务现在运行速度快一倍，在复杂任务上少用 30% token。”马斯克北京时间 12 月 16 日 7:00 左右转发了这条帖子，并写道“Grok @Bot upgrades”。</p>
+<p>Tesla North 随后报道了这次更新。报道称，新的 code mode 在运行复杂例行任务时少用 30% token；对于每天让机器人处理同样工作的用户来说，这次更新可以在不更换套餐的情况下，让现有用量额度留给其他工作的部分更多。</p>
+<p>按官方说法，code mode 的思路是把例行任务转成可重复执行的脚本。例行任务是用户设定按时间表运行、或在关联应用发生某件事时触发的工作。过去每次运行时，机器人都要重新推演各个步骤；改成脚本后，它可以重复使用同一套脚本完成这项工作，从而减少重复推理带来的消耗。</p>
+<p>Grok Bot 团队成员在 X 上也介绍了这次更新。团队成员 Sam Sokolin 称，code mode 是过去几个月里推出的最大一项执行框架效率改进，机器人现在可以通过程序调用工具、处理工具输出，并保存有用的脚本，因此更聪明、更快，也更省 token。</p>
+<p>这次更新针对的是产品的执行效率和用量消耗，官方帖子没有涉及 Grok 模型的训练进展、版本路线或发布时间。</p>
+<p>对于用量较紧的用户，效率提升的实际效果取决于任务类型。官方给出的 30% 是针对复杂任务的数字，例行步骤越固定、重复次数越多的任务，从脚本化中获得的收益可能越明显。</p>
+<p>从实现方式看，code mode 让机器人能够以程序方式调用工具，并保存可重复使用的脚本。对于每天定时生成摘要、检查收件箱、监控价格或关键词这类步骤固定的例行任务，脚本化可以避免每次都从头推理，从而节省时间和 token。团队成员的说法也印证了这一点：机器人可以处理工具输出，并保存有用的脚本。</p>
+<p>用量消耗一直是 AI 智能体产品的敏感问题。此前曾有用户反映 Grok Bot 的每周额度消耗过快。此次官方强调用量“能支撑更多工作”，说明效率改进也是回应用户对额度的关切。不过，官方给出的速度和 token 节省比例属于厂商自己的说法，实际效果会因任务类型和用户使用方式而不同。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：Grok Bot 官方帖子和 Tesla North 的报道都提到例行任务速度快一倍、复杂任务少用 30% token。</li><li>一手来源：官方 @bot 帖子和马斯克的转发为事件本身；X 接口在本次编写时受限，帖子内容依据此前检索记录和媒体转述核对。</li><li>待确认：code mode 的适用范围和上线节奏。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://teslanorth.com/2026/12/15/grok-bot-code-mode-fewer-tokens/" target="_blank" rel="noopener">Tesla North</a><span class="role">主来源</span></li>
+        <li><a href="https://x.com/elonmusk/status/2132974018571681861" target="_blank" rel="noopener">马斯克 X 帖</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

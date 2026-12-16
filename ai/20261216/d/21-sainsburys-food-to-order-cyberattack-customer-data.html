@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英国森宝利称圣诞食品预订网站 Food to Order 遭网络攻击，部分顾客的姓名、住址、电话等或被访问 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>英国森宝利称圣诞食品预订网站 Food to Order 遭网络攻击，部分顾客的姓名、住址、电话等或被访问</h1>
+    <p class="lede">英国连锁超市森宝利披露，其用于预订圣诞食品的专门网站发生数据安全事件，事件发生在圣诞预订最繁忙的时段。</p>
+    <div class="meta">
+      <span>2026-12-16</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>英国第二大连锁超市森宝利（Sainsbury's）当地时间 12 月 15 日通知顾客，其 Food to Order 网站发生数据安全事件，顾客信息可能被未经授权访问。《卫报》、BBC 和路透社等媒体报道了此事。</p>
+<p>Food to Order 是森宝利用于提前预订圣诞食品的网站，顾客可以预订火鸡、奶酪和甜点，然后到店自取。据《卫报》报道，被访问的信息包括姓名、电子邮件地址、家庭住址和电话号码，涉及数千名顾客。《卫报》称，这是近几个月来又一家遭遇网络犯罪事件的英国大型企业。</p>
+<p>森宝利发言人表示：“我们最近发现一起涉及 Food to Order 网站的数据安全事件，可能导致顾客信息被未经授权访问。密码、Nectar 会员信息和银行卡号未被访问，订单也未受影响。顾客无需因此事采取任何直接行动。”发言人还说，公司迅速采取措施控制并解决了事件，网站目前是安全的。</p>
+<p>BBC 报道，森宝利告诉 BBC，顾客在圣诞前下的订单没有受到影响，网站仍在正常运行。此次事件只涉及 Food to Order 服务，不涉及森宝利的超市门店和主网站，也不影响旗下的 Argos。森宝利首席技术、营销和数据官马克·吉文在给顾客的邮件中道歉，表示保护个人信息“对我们极为重要”。</p>
+<p>《卫报》报道，吉文在邮件中提醒顾客，要格外留意任何意外收到的邮件、短信或电话，尤其是要求点击链接或提供个人信息的内容。消费者组织 Which? 的科技编辑莉萨·巴伯建议，怀疑个人信息可能泄露的顾客应保持警惕，定期查看银行账单和信用记录，并当心冒充客服或银行的诈骗。</p>
+<p>这起事件发生在英国企业近期接连遭遇网络事件的背景下。《卫报》提到，上周 B&Q、Wickes 和 Travis Perkins 的网站曾关闭，New Look 也开始调查一起导致网站关闭的入侵；本周投资平台 AJ Bell 表示客户数据遭访问，此前 Hargreaves Lansdown 也发生了类似事件。目前没有证据表明这些事件之间存在关联。</p>
+<p>森宝利表示顾客无需采取直接行动，但泄露的姓名、住址、电话和邮箱组合在一起，容易被用于钓鱼邮件、冒充客服的电话诈骗等。消费者组织的建议是，对突然出现、要求点击链接或提供个人信息的联系保持警惕，并通过官方渠道核实。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：事件限于 Food to Order 网站；姓名、邮箱、住址和电话可能被访问；密码、Nectar 信息和银行卡号未受影响，订单正常。</li><li>规模：《卫报》称涉及数千名顾客，森宝利未公布确切人数。</li><li>待确认：攻击方式和幕后黑手。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.reuters.com/legal/litigation/uks-sainsburys-says-customer-data-exposed-cyberattack-2026-12-15/" target="_blank" rel="noopener">Reuters</a><span class="role">主来源</span></li>
+        <li><a href="https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack" target="_blank" rel="noopener">The Guardian</a><span class="role">次要</span></li>
+        <li><a href="https://www.bbc.co.uk/news/articles/c6wy94d84533o" target="_blank" rel="noopener">BBC News</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

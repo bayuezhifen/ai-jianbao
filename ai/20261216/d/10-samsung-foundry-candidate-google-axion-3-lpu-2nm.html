@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>消息称三星晶圆代工有望包揽谷歌 Axion 3-LPU 服务器芯片的设计与制造，采用二代 2nm GAA 工艺 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">CPU / 服务器</div>
+    <h1>消息称三星晶圆代工有望包揽谷歌 Axion 3-LPU 服务器芯片的设计与制造，采用二代 2nm GAA 工艺</h1>
+    <p class="lede">报道称三星有望参与谷歌下一代 Arm 服务器处理器的设计与制造，但双方尚未确认。</p>
+    <div class="meta">
+      <span>2026-12-16</span>
+      <span class="dot"></span>
+      <span>CPU / 服务器</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>IT之家援引《Economy Tribune》报道，三星电子旗下的三星晶圆代工有望参与设计并制造谷歌下一代基于 Arm 架构的 Axion 系列服务器处理器。如果合作成真，将有助于三星晶圆代工业务走向盈利。</p>
+<p>报道称，三星晶圆代工已成为谷歌芯片路线图上的潜在候选方，有望同时承担芯片的设计与制造环节，并计划采用第二代 2nm GAA 工艺（SF2P），开发并生产预计 2028 年第四季度推出的 Axion 3-LPU。</p>
+<p>这一消息源自一份援引 Counterpoint Research 数据的三星证券报告。报道称，谷歌目前已在使用自研的 Axion CPU 驱动其张量处理单元（TPU），而 Axion 3-LPU 预计将作为专用主机 CPU，为低延迟 AI 推理加速器提供支持。</p>
+<p>目前，谷歌依靠设计服务公司创意电子（GUC）协助开发 Axion 2 和 Axion 3 芯片，而 GUC 在制造环节只与台积电合作。报道认为，与三星合作可以让谷歌的供应链更加多元，也有机会让未来的芯片在同一家公司完成设计与制造。</p>
+<p>三星在与台积电的竞争中处于追赶位置，一直在努力扩大市场份额。报道提到，三星此前赢得一份价值 165 亿美元的合同，将在 2nm 工艺上为特斯拉制造 AI6 芯片；目前还在与包括 Anthropic 和 Meta 在内的多家大型 AI 公司洽谈生产下一代芯片。</p>
+<p>三星目前在 4nm 工艺上为英伟达代工 Groq 3 LPU 芯片。报道称，如果拿下谷歌订单，将显著提升其三星晶圆代工业务的营收。由于消息来自券商报告和媒体转述，三星与谷歌是否达成合作，仍需等待双方确认。</p>
+<p>谷歌的 Axion 系列是基于 Arm 架构的自研服务器处理器，目前主要用于配合其 TPU 工作。报道中提到的 Axion 3-LPU 被定位为专用主机 CPU，服务于低延迟 AI 推理加速器，说明谷歌正在针对 AI 推理场景进一步细分服务器芯片的分工。</p>
+<p>对三星而言，如果能够同时拿下设计和制造环节，不仅能增加晶圆代工收入，也能展示其在先进工艺和设计服务上的综合能力。不过，报道本身使用了“有望”“潜在候选方”等措辞，说明合作仍处于可能性阶段。谷歌目前在 Axion 芯片上依赖与台积电合作的设计服务商，是否会引入三星以分散供应风险，还要看后续进展。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>来源说明：消息来自《Economy Tribune》及三星证券报告，经 IT之家转述；三星和谷歌均未正式确认。</li><li>待确认：合作是否落实、芯片的具体规格和量产时间。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/042/000.htm" target="_blank" rel="noopener">IT之家（转述《Economy Tribune》）</a><span class="role">主来源</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
