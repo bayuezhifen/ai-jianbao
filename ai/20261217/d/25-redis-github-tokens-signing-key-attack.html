@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redis 确认 GitHub 令牌遭盗用，攻击者向九个代码仓库推送窃取机密的工作流，并试图接触 Linux 软件包签名密钥 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">开源治理与许可证</div>
+    <h1>Redis 确认 GitHub 令牌遭盗用，攻击者向九个代码仓库推送窃取机密的工作流，并试图接触 Linux 软件包签名密钥</h1>
+    <p class="lede">Redis 12 月 16 日发布声明称，攻击者另外获取了 26 个客户数据库的备份数据；目前没有发现软件包或容器镜像被篡改，发布审查仍在继续。</p>
+    <div class="meta">
+      <span>2026-12-17</span>
+      <span class="dot"></span>
+      <span>开源治理与许可证</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>据 The Hacker News 报道，两家安全公司披露，攻击者周一利用两名 Redis 工程师的 GitHub 账号，向 Redis 的九个代码仓库推送了窃取机密的工作流。Redis 于 12 月 16 日确认了这起攻击。其中两个工作流试图接触 Redis 构建系统中用于签署 Linux 软件包的密钥。</p>
+<p>Redis 在 12 月 16 日发布的声明中说，恶意工作流暴露了其内部仓库中的凭证，攻击者还另外获取了 26 个客户数据库的备份数据。这些数据共计 8.4MB，来自通过第三方服务购买的入门级 Redis 数据库。Redis 表示已直接联系所有受影响数据库的所有者，泄露范围不涉及其他级别的服务。</p>
+<p>目前没有发现被篡改的软件发布。Redis 称，在已审查的记录中，没有发现软件包或容器镜像被篡改的确凿证据，发布审查仍在继续。公司还表示，截至 12 月 15 日，已在事件清单中的 208 个仓库全面停用 GitHub Actions。</p>
+<p>Redis 将入侵追溯到 12 月 13 日，也就是推送发生的前一天。攻击者当天先进入了公司用于管理软件测试结果的一个服务，随后利用被盗的访问密钥读取存储的凭证。声明没有说明最初是如何进入的，并把仓库推送归因于被盗的 GitHub 令牌。</p>
+<p>安全公司 StepSecurity 根据 GitHub 的公开记录还原了事件，认为最严重的风险出在 Redis 维护的负载测试工具 memtier_benchmark 上。这个工具与 Redis 服务器通过相同的软件包服务器分发。它在 12 月 8 日的发布中运行了一个签名任务，加载了 packages.redis.io APT 索引的私钥，而该环境既没有限制哪些分支可以使用，也没有要求审批，因此临时分支上的任务也可以调用它。</p>
+<p>这把密钥正是 Redis 安装说明要求 Debian 和 Ubuntu 用户信任的密钥。研究人员指出，仅复制密钥还不足以让攻击者分发伪造的软件包，还需要获得软件包仓库背后存储的写入权限；但如果密钥离开了构建系统，Redis 就需要为所有用户更换并重新导入新密钥。</p>
+<p>攻击者在约 15 分钟内向九个仓库推送了 27 次提交，其中包括 26 个窃密工作流。Aikido Security 称，这些工作流可能读取的机密包括 AWS 密钥、两个 GitHub App 私钥，以及 OpenAI 和 Claude Code 的令牌。Redis 表示已在 12 月 14 日吊销被盗的 GitHub 令牌，签名密钥的更换正在进行。两家安全公司建议用户暂时不要自动升级，把 Redis 软件包、容器镜像等固定在 12 月 14 日之前发布的版本，并核对校验值。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：Redis 确认攻击，攻击者获取了 26 个客户数据库的备份数据；目前没有确认软件包被篡改。</li><li>待确认：APT 签名密钥是否被复制，以及部分云访问密钥和 AI 服务凭证是否已被轮换。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html" target="_blank" rel="noopener">The Hacker News</a><span class="role">主来源</span></li>
+        <li><a href="https://redis.io/blog/security-incident-redis-development-systems-122026/" target="_blank" rel="noopener">Redis 声明</a><span class="role">官方</span></li>
+        <li><a href="https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline" target="_blank" rel="noopener">StepSecurity</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

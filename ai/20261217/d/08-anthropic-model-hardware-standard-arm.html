@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic 与 Arm 共同推进 Model Hardware Standard，让 AI 智能体在安全限制下操作传感器、机器人等实体设备 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Claude / Anthropic</div>
+    <h1>Anthropic 与 Arm 共同推进 Model Hardware Standard，让 AI 智能体在安全限制下操作传感器、机器人等实体设备</h1>
+    <p class="lede">Anthropic 12 月 16 日发布公告，介绍与 Arm 合作推进 Model Hardware Standard（MHS）的进展；该标准目前处于研究预览阶段，三方计划将其开源。</p>
+    <div class="meta">
+      <span>2026-12-17</span>
+      <span class="dot"></span>
+      <span>Claude / Anthropic</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Anthropic 当地时间 12 月 16 日发布题为《与 Arm 共同推进 Model Hardware Standard》的公告。公告称，过去一年，Anthropic 和霍华德·休斯医学研究所珍妮莉亚研究园区（HHMI Janelia）一直与 Arm 合作，把 Model Hardware Standard 推广到从传感器到机器人的更多设备上。</p>
+<p>MHS 是一套让 AI 智能体安全操作实体设备的规范，目前处于研究预览阶段。它让智能体通过统一接口控制不同设备，并为每台设备设置安全限制。Anthropic 称，生命科学、先进制造、机器人、航空航天等领域的公司已在使用 MHS，让 AI 智能体连接并操作各自的设备。</p>
+<p>Anthropic 表示，Arm 帮助 MHS 从控制单台设备扩展到管理大规模设备群，获得授权的智能体可以在网络中发现并操作多台设备。例如在工厂车间，智能体可以协调不同厂商的机器人和摄像头。Arm 的工作还延伸到内存和功耗有限的设备，MHS 可以运行在温度传感器的芯片上，智能体无需另配一台计算机转发就能读取数据。</p>
+<p>据 Quartz 报道，Arm 为标准贡献了 Device Connect，提供统一描述设备能力的方式、跨网络发现和协调设备的机制，以及让设备所有者指定智能体可请求哪些操作的安全控制。Arm 物理 AI 执行副总裁德鲁·亨利表示，随着 AI 智能体走出屏幕，标准将成为与物理世界安全、可靠交互的关键。</p>
+<p>过去几个月，Anthropic 和 Arm 与硬件厂商和云服务商合作，把 MHS 集成进它们的产品。英飞凌正在让自家芯片兼容 MHS，恩智浦在探索把标准纳入提供给设备厂商的 AI 软件；协作机器人厂商 Universal Robots 已用 MHS 让 AI 智能体为其机器人编写程序，同时保留每台机器人自身的安全限制；AWS 正在为开源智能体工具包 Strands Agents 增加 MHS 支持，甲骨文则在探索让云平台上的智能体协调数据中心和自动化实验室中的机器人。</p>
+<p>据彭博社报道，Anthropic 称已有 200 家客户在使用这一协议，系统会记录智能体的操作以便审计。MHS 首席科学家阿列克·凯梅尼对彭博社举例说，在机器人场景中，这一标准可以确保机器人不会朝某个方向移动，也不会超出房间里的某个位置。Anthropic 表示，正在与 Arm 和 HHMI Janelia 一起准备把标准开源，让任何硬件厂商都能把设备接入 AI 智能体。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：MHS 处于研究预览阶段，Arm 参与共建，英飞凌、Universal Robots、AWS、甲骨文等在集成或评估。</li><li>计划：Anthropic、Arm 和 HHMI Janelia 准备将标准开源，具体时间未公布。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener">Anthropic</a><span class="role">官方</span></li>
+        <li><a href="https://qz.com/anthropic-arm-model-hardware-standard-ai-agents-physical-devices-121626" target="_blank" rel="noopener">Quartz</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

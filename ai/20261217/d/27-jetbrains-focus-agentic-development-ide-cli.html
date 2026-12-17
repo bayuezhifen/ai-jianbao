@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JetBrains 宣布逐步转向以 AI 智能体为核心的开发模式，推出新开发环境 JetBrains Focus 和面向智能体的 IDE CLI · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">开发者工具</div>
+    <h1>JetBrains 宣布逐步转向以 AI 智能体为核心的开发模式，推出新开发环境 JetBrains Focus 和面向智能体的 IDE CLI</h1>
+    <p class="lede">JetBrains 12 月 15 日发布博客，称将把代码智能能力开放给更多 AI 智能体和其他编辑器；JetBrains Focus 计划明年初开始早期体验，现有 IDE 的核心优势会保留在其中。</p>
+    <div class="meta">
+      <span>2026-12-17</span>
+      <span class="dot"></span>
+      <span>开发者工具</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>JetBrains 当地时间 12 月 15 日发布题为《重新定义 IDE：让代码智能无处不在》的博客，宣布将重新思考传统集成开发环境，逐步转向以 AI 编程智能体为核心的软件开发模式，并推出全新的开发环境 JetBrains Focus。</p>
+<p>JetBrains 指出，随着 AI 承担越来越多过去由 IDE 完成的开发任务，开发者直接使用 IDE 的时间在减少，更多时候是把任务交给 AI 智能体，再检查和修改智能体生成的代码。许多人甚至已经不再打开编辑器。</p>
+<p>JetBrains 认为，智能体现在需要的正是 IDE 最有价值的能力：对代码的准确理解，例如哪个方法会被实际调用、某个类型在哪里被使用、重命名会破坏哪些地方。只靠文本搜索的智能体只能猜测，每一次猜测都会消耗更多 token 和时间。因此，JetBrains 计划把原本集成在自家 IDE 中的代码智能能力带到 IDE 之外，并围绕它重构工具。</p>
+<p>博客介绍，IDE CLI 是为智能体打包的代码引擎。任何编程智能体都可以调用它来查找引用、跨库解析符号、检查诊断信息并安全重构，还可以连接正在运行的应用，使用调试器和性能分析器，让智能体依据实际证据而不是日志猜测来工作。它可以在终端、CI 或用户自己的平台上运行，不需要打开 IDE 窗口。</p>
+<p>JetBrains Focus 被定位为 JetBrains IDE 产品线的延续，适配当前的开发方式，同时完全兼容现有项目、插件和许可证。它分为两个层次，基础层是一个免费的轻量代码编辑器，内置 Air 和版本控制，可以用来驱动智能体、做简单修改并审查结果。用户可以在一个工作区中处理使用不同技术栈的多个项目，并按需启用代码智能。</p>
+<p>JetBrains 表示，从明年开始，将逐步把 IDE 开发力量转向 JetBrains Focus，现有 IDE 的核心优势也会保留在其中。用户可以按自己的节奏迁移，保留所有项目和设置，现有 IDE 许可证可用于对应的代码智能插件。JetBrains Focus 的早期体验计划将在明年初启动。</p>
+<p>博客还提到，Netflix 曾把 IntelliJ IDEA 背后的代码引擎以无界面方式接入 Claude Code 和 Codex，在自家 Java 和 Kotlin 代码的真实工程任务中测试，智能体的效率通常提高 20% 到 30%，使用的 token 和时间都更少。JetBrains 表示，同一份订阅将允许用户和智能体在 JetBrains IDE、未来的 JetBrains Focus、IDE CLI 以及其他编辑器中使用代码智能能力。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：JetBrains 官方博客确认推出 JetBrains Focus 和 IDE CLI，并计划从明年起逐步把开发重心转向 Focus。</li><li>时间：JetBrains Focus 早期体验计划明年初启动，具体日期未公布。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/" target="_blank" rel="noopener">JetBrains 博客</a><span class="role">官方</span></li>
+        <li><a href="https://www.ithome.com/1/043/131.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>微软下一代 Windows 未来将强制要求 UEFI 启动，安全启动数据库须包含 Windows UEFI CA 2023 证书 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面</div>
+    <h1>微软下一代 Windows 未来将强制要求 UEFI 启动，安全启动数据库须包含 Windows UEFI CA 2023 证书</h1>
+    <p class="lede">Windows 爱好者发现，新版安装程序在设备固件缺少最新安全启动证书时，会提示安装介质与硬件不兼容；尚未获得新证书的设备仍可正常运行现有系统。</p>
+    <div class="meta">
+      <span>2026-12-17</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>据 IT之家报道，Windows 爱好者 Xeno 发现，微软正在为下一代 Windows 引入更严格的启动安全要求。当安装程序检测到设备的 UEFI 固件缺少最新的安全启动信任证书时，会提示用户安装介质与当前硬件不兼容。</p>
+<p>这意味着，未来主要版本的 Windows 不仅会取消对传统 Legacy BIOS 启动的支持，还要求设备 UEFI 固件的安全启动信任数据库包含最新的 2023 证书，否则可能无法启动安装介质或完成系统安装。</p>
+<p>根据微软发布的安全启动证书更新说明，未来主要版本的 Windows 要求设备 UEFI 固件的“允许签名数据库”（DB）中包含 Windows UEFI CA 2023 证书，才能启动安装介质并完成安装。</p>
+<p>如果设备固件还没有包含这一证书，即使硬件本身支持 UEFI 和安全启动，也可能无法安装新版 Windows。微软此举是为了确保新系统继续使用受信任的启动组件，保持启动阶段的安全防护能力。</p>
+<p>安全启动是 UEFI 固件提供的一项安全功能，可以在系统启动过程中验证启动程序、驱动程序和操作系统的数字签名，阻止未经授权的底层代码运行，从而降低 Rootkit、Bootkit 等恶意软件在启动阶段入侵的风险。</p>
+<p>微软此前已开始推进安全启动证书更新。原有的 2011 证书从 2026 年起陆续到期，微软正在推动 Windows 设备迁移到 2023 证书。尚未获得新证书的设备仍可正常启动现有系统，并继续接收常规 Windows 更新，但会逐步失去针对启动阶段的新安全防护更新。</p>
+<p>对企业和设备较旧的用户来说，这意味着升级到未来版本的 Windows 前，需要确认主板固件是否已更新到包含 2023 证书的版本。部分老设备可能需要厂商提供固件更新，否则只能继续使用现有系统。</p>
+<p>安全启动证书更新是一项跨越多年的底层调整。2011 年的证书曾长期用于验证 Windows 启动组件和第三方引导程序，到期后如果不更换，系统在启动阶段抵御新型攻击的能力会下降。微软推动新系统强制要求 2023 证书，意在加快这一过渡。</p>
+<p>对普通用户来说，较新的电脑通常可以通过 Windows 更新或厂商提供的固件更新获得新证书。对自行组装电脑或使用较旧主板的用户来说，则需要查看主板厂商是否发布了相应的 BIOS 更新。</p>
+<p>微软尚未公布这一要求具体从哪个 Windows 版本开始全面执行。用户如果计划升级到未来的主要版本，可以提前检查设备的启动模式是否为 UEFI，以及安全启动数据库中是否已经包含 2023 证书。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：未来主要版本的 Windows 将要求 UEFI 启动，并要求安全启动数据库包含 Windows UEFI CA 2023 证书。</li><li>说明：未获得新证书的设备仍可运行现有系统，但启动阶段的安全更新会逐步减少。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/043/979.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://windowsreport.com/windows-11-setup-gets-a-new-secure-boot-warning-that-could-block-installations-on-older-pcs/" target="_blank" rel="noopener">Windows Report</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

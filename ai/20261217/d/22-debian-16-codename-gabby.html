@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debian 16 正式定名“Gabby”，取自《玩具总动员 4》中的复古玩偶角色 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面</div>
+    <h1>Debian 16 正式定名“Gabby”，取自《玩具总动员 4》中的复古玩偶角色</h1>
+    <p class="lede">Debian 开发者在邮件列表公告中确认，继 Debian 14“Forky”和 Debian 15“Duke”之后的下一个版本将命名为 Gabby。</p>
+    <div class="meta">
+      <span>2026-12-17</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>据 IT之家报道，Debian 开发者埃米利奥·波苏埃洛·蒙福特在 12 月 15 日发布的邮件列表公告中，正式确认了后续版本的命名安排：继 Forky 和 Duke 之后的下一个版本将命名为 Gabby。</p>
+<p>这意味着 Debian 16 的代号确定为“Gabby”。这个名字取自皮克斯动画电影《玩具总动员 4》中的同名角色，延续了 Debian 多年来以《玩具总动员》系列角色为发行版命名的传统。</p>
+<p>Gabby Gabby 是《玩具总动员 4》中登场的复古拉线发声玩偶，设定为 20 世纪 50 年代生产的玩具。这个角色生活在一家古董店里，因为发声装置出了故障，一直想找到替换零件，最后找到了愿意接纳自己的孩子。</p>
+<p>Debian 接下来三个主要版本的代号都来自《玩具总动员 4》。Debian 14“Forky”取自电影中的叉子玩具角色，Debian 15“Duke”取自加拿大摩托车特技玩偶 Duke Caboom。</p>
+<p>Gabby 将成为 Debian 第五个以《玩具总动员》女性角色命名的发行版。此前的相关版本包括 1997 年的 Debian 1.3“Bo Peep”、2015 年的 Debian 8“Jessie”、2017 年的 Debian 9“Stretch”和 2025 年的 Debian 13“Trixie”。</p>
+<p>按照 Debian 大约两年一个主要版本的发布周期，Debian 14“Forky”预计在 2027 年夏季发布，Debian 15“Duke”可能在 2029 年推出，Debian 16“Gabby”预计有望在 2031 年发布。</p>
+<p>代号命名本身不会改变 Debian 的开发流程，但它标志着版本规划进入下一个阶段。对依赖 Debian 稳定版的服务器和衍生发行版用户来说，提前了解版本序列有助于安排长期升级计划。</p>
+<p>Debian 的代号通常在上一版本发布前后逐步确定，开发者通过邮件列表讨论候选名称。以《玩具总动员》角色命名的做法始于 1996 年的 Debian 1.1，此后一直延续。</p>
+<p>Debian 稳定版以稳定性著称，是许多服务器、云镜像和衍生发行版的基础，Ubuntu 等发行版也以 Debian 为基础。因此，Debian 的版本规划不仅影响 Debian 用户，也会间接影响下游发行版的开发节奏。</p>
+<p>目前 Debian 13“Trixie”是稳定版，Debian 14“Forky”正在开发中。Debian 16 距离发布还有较长时间，期间的技术方向和默认组件仍会随着开发进展而变化。</p>
+<p>Debian 每个版本从开发到稳定发布，通常会经历测试、冻结和修复多个阶段。名称确定后，相关版本会在开发仓库中以代号区分，软件包和镜像也会逐步使用新的代号。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：Debian 16 代号为 Gabby，来自《玩具总动员 4》。</li><li>时间：按两年周期推算，Debian 16 预计在 2031 年前后发布，具体时间未定。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/043/088.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://linuxiac.com/debian-16-officially-named-gabby-after-toy-story-4-character/" target="_blank" rel="noopener">Linuxiac</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>谷歌将要求第三方 AI 智能体通过其 MCP 服务器访问 Gmail 和云端硬盘，衍生数据最多保留 30 天，2027 年 2 月 1 日生效 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">大厂平台政策</div>
+    <h1>谷歌将要求第三方 AI 智能体通过其 MCP 服务器访问 Gmail 和云端硬盘，衍生数据最多保留 30 天，2027 年 2 月 1 日生效</h1>
+    <p class="lede">新规写入谷歌新版《Workspace AI 工具附加条款》；第三方工具只能为用户授权且正在进行的任务处理数据，不得用用户数据或其衍生信息训练 AI 模型。</p>
+    <div class="meta">
+      <span>2026-12-17</span>
+      <span class="dot"></span>
+      <span>大厂平台政策</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>据 Android Authority 报道，谷歌正在调整第三方 AI 智能体访问 Gmail 和云端硬盘的规则。如果用户把某个第三方智能体连接到 Gmail 或云端硬盘，例如用 Claude 发送邮件和管理文件，这类工具今后将必须通过谷歌自己的模型上下文协议（MCP）服务器访问，而不能直接调用常规 API。</p>
+<p>这些规定写在谷歌新版《Workspace AI 工具附加条款》中，谷歌的推出时间表显示，新规将于 2027 年 2 月 1 日生效。MCP 是一种让 AI 工具接入其他服务的标准化协议。谷歌表示，这一变化有助于让组织掌控自己的数据。</p>
+<p>根据新条款，AI 工具根据用户 Gmail 和云端硬盘访问而生成的信息，保留时间不得超过 30 天。这一限制适用于谷歌所称的“Google Technical Information”，包括向量嵌入、记忆索引、用户画像，以及通过访问 Workspace 得出的结论。</p>
+<p>用户的邮件和文件本身不属于上述定义，但也有各自的限制：用户数据只能为用户已授权且正在进行的任务进行处理，用户数据及其衍生信息都不得用于训练 AI 模型。用户断开工具连接或撤销访问后，相关数据和衍生信息都不得继续保留。</p>
+<p>Android Authority 指出，谷歌没有说明这会如何影响用户正在使用的 AI 功能。例如，依赖长期记忆来了解用户收件箱的智能体，可能需要频繁重建记忆，各家服务会如何应对仍有待观察。</p>
+<p>谷歌还表示，对较大量使用的收费将从 2027 年 4 月 1 日开始。免费的“标准层级”把 MCP 服务器限制为每个项目、每个产品每天 5000 次请求；付费的“扩展层级”则从第一次请求起对 Gmail、日历和云端硬盘的 MCP 使用计费。谷歌称，超过 99% 的活跃开发者都在免费额度之内。</p>
+<p>企业自建的内部智能体不必使用 MCP。不过，附加条款适用于任何使用或授权工具访问 Workspace 数据的人，并没有明确区分个人谷歌账户和企业账户。谷歌的页面也没有点名 Claude 或 ChatGPT 等第三方服务，因此它们现有的连接器是否需要调整尚不清楚。新规出台之际，谷歌正把自家的 Gemini 智能体推进 Workspace，第三方开发者需要关注相关服务在明年 2 月前发出的通知。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：第三方智能体须通过谷歌 MCP 服务器访问 Gmail 和云端硬盘，2027 年 2 月 1 日生效。</li><li>说明：衍生数据最多保留 30 天，禁止用用户数据训练模型。</li><li>待确认：具体第三方服务的连接器是否需要修改。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/" target="_blank" rel="noopener">Android Authority</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ithome.com/1/043/032.htm" target="_blank" rel="noopener">IT之家（转述 Android Authority）</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

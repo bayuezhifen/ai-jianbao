@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>路透社：SpaceX 正与博通合作开发自研 AI 芯片，以降低对英伟达的依赖 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">英伟达 / NVIDIA</div>
+    <h1>路透社：SpaceX 正与博通合作开发自研 AI 芯片，以降低对英伟达的依赖</h1>
+    <p class="lede">知情人士称，SpaceX 计划最早在 2028 年年中投产这款芯片，并外包给台积电代工；该计划仍处于早期阶段，后续可能变化。</p>
+    <div class="meta">
+      <span>2026-12-17</span>
+      <span class="dot"></span>
+      <span>英伟达 / NVIDIA</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>据路透社独家报道，两名知情人士透露，马斯克旗下的 SpaceX 正在与博通合作开发一款 AI 芯片，此举有望降低 SpaceX 对英伟达的依赖。IT之家、彭博社和巴伦周刊等随后转述了这一报道。</p>
+<p>其中一名知情人士称，SpaceX 计划最早于 2028 年年中投产该芯片。但两名知情人士表示，SpaceX 和博通可能要到 2029 年才能准备好用于代工的芯片设计。</p>
+<p>知情人士称，正在开发轨道数据中心的 SpaceX 将在地面数据中心使用这款芯片。其中一人透露，SpaceX 计划把芯片制造外包给台积电；两人都表示，该计划不包括使用特斯拉和 SpaceX 正在得克萨斯州建设的芯片工厂 Terafab 来生产。</p>
+<p>路透社指出，随着博通与谷歌等大型云公司合作设计 AI 处理器，它已成为英伟达最大的竞争对手之一。谷歌把与博通共同设计的定制 AI 芯片用于自身云业务，也提供给包括 Anthropic 在内的其他科技公司。</p>
+<p>上周，博通 CEO 陈福阳表示，公司正与五家前沿 AI 模型开发商合作，开发将于 2029 年及以后部署的芯片，但没有透露这些公司的名称。博通在 2026 财年已向三家客户交付定制芯片，预计 2027 财年将向四家客户交付。</p>
+<p>SpaceX 的 AI 业务涵盖 Grok、社交平台 X 以及快速增长的数据中心业务，AI 是该公司目前最大的投资领域。本月早些时候，马斯克表示，SpaceX 希望租用外部算力来运行 Grok 聊天机器人，以便把更多 Colossus 2 数据中心的资源用于模型训练。知情人士强调，自研芯片计划仍处于早期阶段。</p>
+<p>大型科技公司自研 AI 芯片，主要是为了降低采购成本和对单一供应商的依赖，并针对自身工作负载优化性能。谷歌、亚马逊、微软和 Meta 都已推出或正在开发自研 AI 芯片，其中不少与博通等设计服务商合作。</p>
+<p>对英伟达而言，大客户自研芯片并不意味着立即减少采购。自研芯片从设计到量产通常需要数年时间，而且往往先用于推理等特定场景；在此期间，训练大规模模型仍主要依赖英伟达 GPU。</p>
+<p>如果 SpaceX 的芯片按计划在 2028 年前后投产，它将与马斯克旗下其他业务的算力布局相互配合。不过，由于计划仍在早期，设计方案、产能分配和实际用途都可能调整。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：路透社援引知情人士称 SpaceX 与博通合作开发 AI 芯片，计划由台积电代工。</li><li>待确认：SpaceX 和博通均未公开证实，投产时间也可能调整。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/" target="_blank" rel="noopener">Reuters</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ithome.com/1/043/190.htm" target="_blank" rel="noopener">IT之家（转述路透社）</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

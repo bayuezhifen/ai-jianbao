@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英特尔 Nova Lake 桌面处理器跑分曝光：酷睿 Ultra 7 4850K 多核比 270K Plus 高约 10% · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">CPU / 服务器</div>
+    <h1>英特尔 Nova Lake 桌面处理器跑分曝光：酷睿 Ultra 7 4850K 多核比 270K Plus 高约 10%</h1>
+    <p class="lede">Geekbench 7 数据库中出现了尚未发布的酷睿 Ultra 7 4850K 和酷睿 Ultra 5 4650KF 的测试记录，成绩均为早期泄露，英特尔未作回应。</p>
+    <div class="meta">
+      <span>2026-12-17</span>
+      <span class="dot"></span>
+      <span>CPU / 服务器</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>据 IT之家援引 Tom's Hardware 和 Wccftech 12 月 16 日的报道，英特尔 Nova Lake 桌面处理器的跑分再次曝光。Nova Lake 上市后预计命名为酷睿 Ultra 4000 系列。</p>
+<p>IT之家查询 Geekbench 7 数据发现，尚未发布的酷睿 Ultra 7 4850K 目前有 3 条记录，单核最高 3031 分，多核最高 30234 分。与上一代旗舰之一的酷睿 Ultra 7 270K Plus 相比，单核高约 3%，多核高约 10%。Wccftech 则称，它与酷睿 Ultra 7 265KF 相比，单核快约 8%，多核快约 30%。</p>
+<p>公开资料显示，酷睿 Ultra 7 4850K 采用 24 核配置，包括 8 个性能核、12 个能效核和 4 个低功耗能效核，基础频率 3.5GHz，睿频 5.2GHz，配备 36MB 三级缓存，基础功耗 125W。</p>
+<p>酷睿 Ultra 5 4650KF 同样出现在 Geekbench 7 数据库中，目前也有 3 条记录。它采用 6 个性能核、12 个能效核和 4 个低功耗能效核，共 22 核 22 线程，基础频率 3.6GHz，最高加速频率 5.1GHz，三级缓存 30MB，热设计功耗 125W，型号中的“F”表示不带核显。</p>
+<p>4650KF 三次测试的单核成绩分别为 1827、1852 和 1868 分，多核成绩分别为 22485、20853 和 23237 分。与上一代酷睿 Ultra 5 245KF 相比，多核成绩高出约 23%，单核成绩却低了约 30%。</p>
+<p>此外，12 月 16 日还有报道称，酷睿 Ultra 9 4970K 的测试平台搭载 Xe3 核显，频率比 Arrow Lake 提升 55%。这些数据来自尚未发布产品的早期测试，测试平台、内存和软件版本都可能影响成绩，尤其是 4650KF 单核成绩偏低的原因尚不清楚。英特尔尚未公布 Nova Lake 桌面处理器的正式规格和上市时间。</p>
+<p>Nova Lake 是英特尔下一代桌面平台，外界普遍关注它在核心数量、能效和核显方面的改进。泄露的核心配置显示，这一代处理器继续采用性能核、能效核和低功耗能效核混合的设计，并通过增加能效核数量来提升多线程性能。</p>
+<p>Geekbench 数据库中的早期记录通常来自工程样品或测试平台，频率和功耗设置可能与最终零售产品不同。不同媒体选取的对比对象也不一样，因此同一颗处理器在不同报道中的提升幅度会有差别，读者不宜把这些数字当作最终性能。</p>
+<p>此外，单核成绩还受到测试版本的影响。Geekbench 7 与前代测试在评分规则上可能存在差异，跨版本比较时需要谨慎。英特尔正式发布前，更多测试数据可能会陆续出现，届时可以结合官方规格判断 Nova Lake 的实际提升。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>来源说明：跑分来自 Geekbench 数据库中的泄露记录，英特尔未确认。</li><li>待确认：4650KF 单核成绩低于上一代的原因，以及 Nova Lake 的正式发布安排。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/043/204.htm" target="_blank" rel="noopener">IT之家（转述 Tom&#x27;s Hardware）</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ithome.com/1/043/206.htm" target="_blank" rel="noopener">IT之家（转述 Wccftech）</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/043/086.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

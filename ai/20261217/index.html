@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT 行业简报 · 2026-12-17 08:20</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  header { margin-bottom: 1.25rem; }
+  .when {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: .45rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  h1 {
+    font-size: 1.7rem;
+    letter-spacing: -.02em;
+    line-height: 1.25;
+    margin: 0;
+  }
+  .sec {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .75rem;
+    margin: 1.6rem 0 .7rem;
+  }
+  .sec h2 {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    margin: 0;
+    color: var(--muted);
+  }
+  .badge {
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .5rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .badge.warn { background: #ffedd5; color: var(--accent); }
+  .badge.ok { background: #ecfccb; color: var(--ok); }
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1rem 1.05rem 1.05rem;
+    box-shadow: var(--shadow);
+    margin: 0 0 .7rem;
+  }
+  .card h3 {
+    font-size: 1.05rem;
+    line-height: 1.4;
+    margin: 0 0 .4rem;
+  }
+  .card p {
+    margin: 0;
+    color: #3f3a36;
+    font-size: .95rem;
+  }
+  .src {
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+    margin-top: .7rem;
+    font-size: .8rem;
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .src:hover { text-decoration: underline; }
+  .src::after { content: "↗"; font-size: .75em; opacity: .7; }
+  /* Detail pages: card title + .src.detail → d/NN-slug.html (no external arrow) */
+  .src.detail::after { content: "→"; font-size: .75em; opacity: .7; }
+  .card h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .card h3 a:hover { color: var(--accent); }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="when">
+        <span>2026-12-17</span>
+        <span class="dot"></span>
+        <span>周四 08:20</span>
+        <span class="dot"></span>
+        <span>上海</span>
+      </div>
+      <h1>IT 行业简报</h1>
+    </header>
+    <div class="sec"><h2>行业</h2></div>
+    <article class="card">
+      <h3><a href="d/01-four-states-sue-ai-companies-halt-frontier-training.html">美国四州总检察长起诉 OpenAI、Anthropic、谷歌、Meta、SpaceX 等 AI 公司，要求在证明安全前暂停前沿模型开发</a></h3>
+      <p>罗得岛、新墨西哥、肯塔基、新罕布什尔四州总检察长当地时间 12 月 16 日在罗得岛联邦法院起诉 OpenAI、Anthropic、谷歌、Meta、SpaceX 及多家中国 AI 公司，并申请禁令，要求在这些公司证明系统足够安全前暂停前沿模型的训练和发布。诉状还附有多名 OpenAI、Anthropic 前员工的宣誓陈述，指称两家公司曾为赶进度放宽安全要求；Anthropic 表示不同意诉讼，但支持加强监管。</p>
+      <a class="src detail" href="d/01-four-states-sue-ai-companies-halt-frontier-training.html" data-original="https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/02-google-ftc-1b-settlement-schools-ai-search-opt-out.html">谷歌与美国 FTC 达成 10 亿美元和解，K-12 学校和家长可以选择不带 AI 功能的谷歌搜索</a></h3>
+      <p>谷歌与美国联邦贸易委员会达成和解，同意支付 10 亿美元，创下《儿童在线隐私保护法》执法史上最高纪录。谷歌将允许 K-12 学校管理员选择不含 AI 概览、AI 模式和 Lens 的搜索版本，家长也能为孩子的账户做类似设置；谷歌 11 月曾表示学校关闭 AI 就无法继续使用搜索。</p>
+      <a class="src detail" href="d/02-google-ftc-1b-settlement-schools-ai-search-opt-out.html" data-original="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/03-china-says-trump-xi-agree-chip-cooperation.html">中方称习近平与特朗普在迈阿密晚宴上同意在芯片领域开展合作，特朗普表示美国愿向中国出口更多芯片</a></h3>
+      <p>据央视新闻和新华社报道，习近平当地时间 12 月 15 日晚出席特朗普在迈阿密多拉尔庄园举行的晚宴，特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作、实现互利共赢。Ars Technica 援引《金融时报》指出，美方当时尚未发布相应说明，合作的具体内容仍不清楚。</p>
+      <a class="src detail" href="d/03-china-says-trump-xi-agree-chip-cooperation.html" data-original="https://www.ithome.com/1/043/804.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/04-samsung-texas-investment-133-billion-three-fabs.html">三星把美国得克萨斯州芯片投资提高到最多 1330 亿美元，计划再建三座先进晶圆厂</a></h3>
+      <p>三星当地时间 12 月 16 日宣布，把在美国得克萨斯州的芯片投资提高到最多 1330 亿美元，计划在泰勒市再建三座生产 2 纳米及更先进制程芯片的晶圆厂，并确认将在当地生产高带宽内存所需的基础裸片。三星在泰勒已有两座先进晶圆厂，其中一号厂已投产。</p>
+      <a class="src detail" href="d/04-samsung-texas-investment-133-billion-three-fabs.html" data-original="https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/05-woolworths-online-shopping-not-until-2027.html">后续：澳大利亚伍尔沃思称线上购物服务要到新年后才能恢复，恢复工作将分批进行</a></h3>
+      <p>澳大利亚超市巨头伍尔沃思在向澳交所提交的声明中表示，遭网络攻击后关闭的线上服务要到新年后才会恢复，并将在确认安全后分阶段重启。公司称所有门店仍在营业，但不少门店供应不足，顾客可暂通过 DoorDash 订购部分商品；CEO 巴德韦尔表示全面恢复正常运营还需几个月。</p>
+      <a class="src detail" href="d/05-woolworths-online-shopping-not-until-2027.html" data-original="https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788">阅读详情</a>
+    </article>
+    <div class="sec"><h2>OpenAI</h2></div>
+    <article class="card">
+      <h3><a href="d/06-openai-ipo-filing-late-february-credit-bank-resistance.html">消息称 OpenAI 高管讨论最早明年 2 月底递交 IPO 文件，上市前寻求扩大信贷额度遭部分银行抵制</a></h3>
+      <p>据《The Information》报道，OpenAI 高管曾讨论最早在明年 2 月下旬提交 IPO 文件，为春季上市做准备，但时间表可能随市场环境变化。路透社另报道，OpenAI 近几周接洽多家银行，希望在上市前扩大目前约 52 亿美元的循环信贷额度，部分银行因担心其盈利和现金流而不愿增加风险敞口。</p>
+      <a class="src detail" href="d/06-openai-ipo-filing-late-february-credit-bank-resistance.html" data-original="https://www.ithome.com/1/043/194.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/07-openai-more-websites-allow-chatgpt-agents.html">OpenAI 称更多网站放行 ChatGPT 智能体，11 月几周内全球前 1000 大网站的拦截率下降一半以上</a></h3>
+      <p>据彭博社报道，OpenAI 应用平台负责人格伦·科茨表示，11 月的几周内，全球排名前 1000 的网站中针对其机器人的拦截率下降了一半以上。OpenAI 正研究向网站证明来访智能体经过真实用户授权的办法，并与 Shopify 商谈引入人工确认机制；亚马逊、eBay 等公司仍全面禁止第三方智能体。</p>
+      <a class="src detail" href="d/07-openai-more-websites-allow-chatgpt-agents.html" data-original="https://www.ithome.com/1/043/207.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>Claude / Anthropic</h2></div>
+    <article class="card">
+      <h3><a href="d/08-anthropic-model-hardware-standard-arm.html">Anthropic 与 Arm 共同推进 Model Hardware Standard，让 AI 智能体在安全限制下操作传感器、机器人等实体设备</a></h3>
+      <p>Anthropic 12 月 16 日发布公告，介绍与 Arm 合作推进 Model Hardware Standard 的进展。这套规范让 AI 智能体通过统一接口、在每台设备各自的安全限制下操作传感器、机器人和工厂设备，目前处于研究预览阶段；英飞凌、Universal Robots、AWS 等正在集成或评估，Anthropic 计划与 Arm、HHMI Janelia 一起将其开源。</p>
+      <a class="src detail" href="d/08-anthropic-model-hardware-standard-arm.html" data-original="https://www.anthropic.com/news/model-hardware-standard-arm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/09-anthropic-sign-in-with-claude-beta.html">Anthropic 推出 Sign in with Claude 测试版，用户可用 Claude 账号注册或登录第三方插件、应用和网站</a></h3>
+      <p>Anthropic 推出 Sign in with Claude 测试版，用户可以用 Claude 账号在支持的第三方插件、应用和网站上注册或登录。首批支持 22 个插件，包括 Airtable、WordPress.com、Wix 和 Zapier，面向 Free、Pro、Max、Ultra 和 Team 套餐；该功能只用于确认身份，不包含 Claude 套餐的用量或计费。</p>
+      <a class="src detail" href="d/09-anthropic-sign-in-with-claude-beta.html" data-original="https://9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins/">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/10-anthropic-17-billion-chip-financing-talks.html">彭博社：Anthropic 正与 Apollo、黑石、高盛等洽谈约 170 亿美元融资，用于采购英伟达芯片</a></h3>
+      <p>据彭博社援引知情人士报道，Anthropic 正与贷款方洽谈筹集约 170 亿美元，用于购买英伟达芯片，Apollo、黑石和高盛正在讨论安排这笔交易。融资仍处于早期阶段，规模和结构可能变化；报道称这可能是英伟达与大型资产管理机构 5000 亿美元合作协议中的首笔交易。</p>
+      <a class="src detail" href="d/10-anthropic-17-billion-chip-financing-talks.html" data-original="https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic">阅读详情</a>
+    </article>
+    <div class="sec"><h2>英伟达 / NVIDIA</h2></div>
+    <article class="card">
+      <h3><a href="d/11-california-police-recover-200m-stolen-nvidia-chips.html">美国加州警方追回两辆被盗半挂卡车及其中价值超过 2 亿美元的英伟达芯片，两名嫌疑人拒不认罪</a></h3>
+      <p>美国加州警方追回两辆被盗半挂卡车及车上价值超过 2 亿美元的英伟达芯片，两名男子被捕，并于 12 月 15 日出庭否认指控。方塔纳警方称案件可能涉及组织严密的犯罪团伙，执法人员还阻止了第三批货物被盗；芯片型号和货主尚未公布。</p>
+      <a class="src detail" href="d/11-california-police-recover-200m-stolen-nvidia-chips.html" data-original="https://www.ithome.com/1/043/827.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/12-spacex-broadcom-in-house-ai-chip.html">路透社：SpaceX 正与博通合作开发自研 AI 芯片，以降低对英伟达的依赖</a></h3>
+      <p>据路透社援引两名知情人士报道，SpaceX 正与博通合作开发自研 AI 芯片，有望降低对英伟达的依赖。SpaceX 计划最早在 2028 年年中投产，芯片将用于地面数据中心并由台积电代工，不使用 Terafab；知情人士称计划仍处于早期阶段，可能变化。</p>
+      <a class="src detail" href="d/12-spacex-broadcom-in-house-ai-chip.html" data-original="https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/">阅读详情</a>
+    </article>
+    <div class="sec"><h2>Grok / xAI</h2></div>
+    <article class="card">
+      <h3><a href="d/13-grok-bot-one-click-tickets-canada-uk-calls.html">Grok Bot 支持一键购买电影、演唱会等门票，电话代拨功能扩展到加拿大和英国</a></h3>
+      <p>Grok Bot 官方账号北京时间 12 月 17 日凌晨在 X 上宣布，Grok Bot 现在可以一键购买门票，用户能查找附近的电影、演唱会、比赛和演出。马斯克转发的新功能视频还列出了加拿大和英国通话等更新；拨打电话前，Bot 会显示拨打对象并请用户确认。</p>
+      <a class="src detail" href="d/13-grok-bot-one-click-tickets-canada-uk-calls.html" data-original="https://x.com/bot/status/2133260512884568351">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>Cursor</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>Cursor（现 Grok Build）更新日志最新一条仍为 12 月 7 日的更新，本窗口没有 Cursor 新产品或新进展。</p>
+    </article>
+    <div class="sec"><h2>CPU / 服务器</h2></div>
+    <article class="card">
+      <h3><a href="d/14-amd-radeon-rx-9000-price-increase-2027-q1.html">消息称 GDDR6 显存成本上涨，AMD Radeon RX 9000 系列显卡计划在 2027 年第一季度涨价</a></h3>
+      <p>博板堂爆料称，由于 GDDR6 显存颗粒采购成本上升，AMD 已通知合作伙伴，配备 GDDR6 显存的 Radeon RX 9000 系列显卡将在 2027 年第一季度涨价，时间指向 1 月。爆料称 GDDR6 颗粒官方报价预计从约 50 美元涨到 60 美元左右；AMD 尚未公布各型号的具体涨幅。</p>
+      <a class="src detail" href="d/14-amd-radeon-rx-9000-price-increase-2027-q1.html" data-original="https://www.ithome.com/1/043/915.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/15-intel-nova-lake-core-ultra-4850k-4650kf-benchmarks.html">英特尔 Nova Lake 桌面处理器跑分曝光：酷睿 Ultra 7 4850K 多核比 270K Plus 高约 10%</a></h3>
+      <p>Geekbench 7 数据库曝光了英特尔尚未发布的 Nova Lake 桌面处理器跑分。酷睿 Ultra 7 4850K 单核最高 3031 分、多核最高 30234 分，多核比 270K Plus 高约 10%；酷睿 Ultra 5 4650KF 多核比 245KF 高约 23%，单核却低约 30%。这些都是早期泄露数据，英特尔未作回应。</p>
+      <a class="src detail" href="d/15-intel-nova-lake-core-ultra-4850k-4650kf-benchmarks.html" data-original="https://www.ithome.com/1/043/204.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>手机与端侧 SoC</h2></div>
+    <article class="card">
+      <h3><a href="d/16-samsung-galaxy-s28-global-exynos-2800-rumor.html">消息称三星 Galaxy S28 系列可能全球统一采用自研 Exynos 2800 芯片，每年最多可节省 10 亿美元</a></h3>
+      <p>爆料者 Lanzuk 称，三星正考虑让 Galaxy S28、S28+、S28 Pro 和 S28 Ultra 在全球市场统一采用自研 Exynos 2800，不再按地区混用骁龙。报道称骁龙芯片单颗采购价比 Exynos 高 40 至 70 美元，全面换用自研芯片每年最多可节省约 10 亿美元；三星未作回应。</p>
+      <a class="src detail" href="d/16-samsung-galaxy-s28-global-exynos-2800-rumor.html" data-original="https://www.ithome.com/1/043/687.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>存储与网络硬件</h2></div>
+    <article class="card">
+      <h3><a href="d/17-apple-micron-8-5-billion-us-lpddr5x.html">苹果与美光扩大合作，约 85 亿美元采购美国弗吉尼亚州生产的 LPDDR5X 内存，用于苹果自研 5G 基带</a></h3>
+      <p>苹果与美光宣布扩大合作，涉及约 85 亿美元的直接财务承诺，用于采购美光在弗吉尼亚州马纳萨斯工厂生产的内存，双方将共同开发用于苹果自研 5G 基带的 LPDDR5X 内存。这将是美国本土首次生产 LPDDR5X，美光预计 2028 年开始生产，并计划追加超过 10 亿美元扩建工厂。</p>
+      <a class="src detail" href="d/17-apple-micron-8-5-billion-us-lpddr5x.html" data-original="https://www.ithome.com/1/043/155.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/18-server-ddr5-spot-price-down-37-percent.html">服务器 DDR5 内存现货价格较高点下跌近四成，消费级内存尚未同步降价</a></h3>
+      <p>DRAMeXchange 数据显示，32GB DDR5 服务器内存模组现货均价已从约 2190 美元降至 1365 美元，较高点下跌约 37.7%；同期 16GB DDR5 桌面内存现货均价仅下跌 0.14%，零售市场 32GB DDR5-6000 套装售价中位数仍为 549.99 美元。TrendForce 认为，DRAM 合约价涨幅可能在 2027 年初逐步收窄。</p>
+      <a class="src detail" href="d/18-server-ddr5-spot-price-down-37-percent.html" data-original="https://www.ithome.com/1/043/151.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/19-micron-2-2-2-2-hybrid-bonding-hbm-sample.html">消息称美光已开发出“2-2-2-2”结构的 HBM 内存样品，部分层间采用混合键合</a></h3>
+      <p>韩媒 ZDNET Korea 报道，美光已开发出“2-2-2-2”结构的 HBM 内存样品，正在进行内部质量测试。这种结构在每对 DRAM 裸片之间采用混合键合，小堆栈之间仍用热压键合，属于过渡方案；报道称三星和 SK 海力士更倾向直接采用全混合键合。</p>
+      <a class="src detail" href="d/19-micron-2-2-2-2-hybrid-bonding-hbm-sample.html" data-original="https://www.ithome.com/1/043/142.htm">阅读详情</a>
+    </article>
+    <div class="sec">
+      <h2>群晖 / Synology</h2>
+      <span class="badge">这窗口无新产品/无新进展</span>
+    </div>
+    <article class="card">
+      <h3>这窗口无新产品/无新进展</h3>
+      <p>群晖英文和中文新闻页、安全通告在本窗口均未见新内容，最新安全通告仍为 12 月 3 日的 SA-26:24；威联通安全通告也未见新条目。</p>
+    </article>
+    <div class="sec"><h2>操作系统与桌面</h2></div>
+    <article class="card">
+      <h3><a href="d/20-microsoft-classic-outlook-support-2035.html">微软将 Windows 经典版 Outlook 的支持期限延长至至少 2035 年，并取消 2027 年 3 月自动切换到新版 Outlook 的计划</a></h3>
+      <p>微软宣布把 Windows 经典版 Outlook 的支持期限从原定的 2029 年延长至至少 2035 年，与本地部署版 Exchange Server 的扩展支持时间保持一致。微软同时确认，不再按原计划于 2027 年 3 月自动把用户切换到新版 Outlook，企业管理员将继续决定迁移时间和方式。</p>
+      <a class="src detail" href="d/20-microsoft-classic-outlook-support-2035.html" data-original="https://www.ithome.com/1/043/970.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/21-windows-future-requires-uefi-2023-secure-boot-cert.html">微软下一代 Windows 未来将强制要求 UEFI 启动，安全启动数据库须包含 Windows UEFI CA 2023 证书</a></h3>
+      <p>Windows 爱好者发现，微软下一代 Windows 的安装程序在设备固件缺少最新安全启动证书时，会提示安装介质与硬件不兼容。未来主要版本的 Windows 将取消传统 BIOS 启动支持，并要求 UEFI 固件的安全启动数据库包含 Windows UEFI CA 2023 证书，否则可能无法完成安装。</p>
+      <a class="src detail" href="d/21-windows-future-requires-uefi-2023-secure-boot-cert.html" data-original="https://www.ithome.com/1/043/979.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/22-debian-16-codename-gabby.html">Debian 16 正式定名“Gabby”，取自《玩具总动员 4》中的复古玩偶角色</a></h3>
+      <p>Debian 开发者在邮件列表公告中确认，Debian 16 的代号为“Gabby”，取自皮克斯动画《玩具总动员 4》中的复古拉线发声玩偶。按大约两年一个主要版本的周期推算，Debian 14“Forky”预计 2027 年夏季发布，Debian 16“Gabby”预计有望在 2031 年发布。</p>
+      <a class="src detail" href="d/22-debian-16-codename-gabby.html" data-original="https://www.ithome.com/1/043/088.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>语言 / 运行时 / 框架</h2></div>
+    <article class="card">
+      <h3><a href="d/23-julia-ci-secrets-breach-aws-pypi-tokens.html">Julia 编程语言项目披露 CI 系统再次遭入侵，4 个 AWS 访问密钥和 2 个 PyPI 发布令牌被盗</a></h3>
+      <p>Julia 编程语言项目披露，攻击者从其 CI 系统中窃取了 4 个 AWS 访问密钥、2 个 PyPI 发布令牌等机密，这是该项目今年第二次发生 CI 机密泄露。维护者称问题已处理、用户无需采取措施，未发现被篡改的构建产物；由于签名密钥和证书被吊销，旧版本可能无法通过签名检查，建议升级到 1.13.5 或 1.10.14。</p>
+      <a class="src detail" href="d/23-julia-ci-secrets-breach-aws-pypi-tokens.html" data-original="https://thehackernews.com/2026/12/hackers-breach-julia-programming.html">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/24-qemu-11-2-intel-apx-emulation.html">开源模拟器 QEMU 11.2 发布：支持英特尔 APX 指令模拟，新增安全控制，扩展 ARM 与 RISC-V 支持</a></h3>
+      <p>开源模拟器和虚拟化软件 QEMU 11.2 发布，代码生成器新增对英特尔 APX 指令的模拟，采用 AMD SEV 的虚拟机新增调试交换和安全时间戳计数器支持。新版本还扩展了 ARM、RISC-V 和高通 Hexagon 的模拟能力，并移除了面向 32 位 Arm 和 i386 的 EDK2 固件构建。</p>
+      <a class="src detail" href="d/24-qemu-11-2-intel-apx-emulation.html" data-original="https://www.ithome.com/1/043/069.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>开源治理与许可证</h2></div>
+    <article class="card">
+      <h3><a href="d/25-redis-github-tokens-signing-key-attack.html">Redis 确认 GitHub 令牌遭盗用，攻击者向九个代码仓库推送窃取机密的工作流，并试图接触 Linux 软件包签名密钥</a></h3>
+      <p>Redis 12 月 16 日确认，攻击者利用被盗的 GitHub 令牌向九个代码仓库推送窃取机密的工作流，其中两个试图接触用于签署 Linux 软件包的密钥。Redis 称攻击者另外获取了 26 个入门级客户数据库的备份数据，目前没有发现软件包或容器镜像被篡改；安全公司建议用户暂停自动升级，并固定在 12 月 14 日之前的版本。</p>
+      <a class="src detail" href="d/25-redis-github-tokens-signing-key-attack.html" data-original="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/26-replit-acquires-cline-open-source.html">Replit 收购开源 AI 编程智能体 Cline，称 Cline 将继续以 Apache 2.0 许可证保持开源</a></h3>
+      <p>Replit 宣布收购开源 AI 编程智能体 Cline，这是 Replit 迄今最大的一次收购，Cline 团队将全部加入。Replit 称 Cline 的本地部署能力可与其云平台互补，并明确 Cline 将继续以 Apache 2.0 许可证保持开源；据《The Information》援引知情人士，交易以股票支付，金额接近 Cline 约 1.1 亿美元的估值。</p>
+      <a class="src detail" href="d/26-replit-acquires-cline-open-source.html" data-original="https://www.prnewswire.com/news-releases/replit-acquires-cline-to-accelerate-enterprise-ai-software-development-302968607.html">阅读详情</a>
+    </article>
+    <div class="sec"><h2>开发者工具</h2></div>
+    <article class="card">
+      <h3><a href="d/27-jetbrains-focus-agentic-development-ide-cli.html">JetBrains 宣布逐步转向以 AI 智能体为核心的开发模式，推出新开发环境 JetBrains Focus 和面向智能体的 IDE CLI</a></h3>
+      <p>JetBrains 12 月 15 日发布博客，宣布逐步转向以 AI 智能体为核心的开发模式，推出新开发环境 JetBrains Focus，以及把代码引擎打包给智能体调用的 IDE CLI。JetBrains Focus 的基础层是免费的轻量编辑器，早期体验计划明年初启动；现有项目、插件和许可证将保持兼容，用户可以按自己的节奏迁移。</p>
+      <a class="src detail" href="d/27-jetbrains-focus-agentic-development-ide-cli.html" data-original="https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/">阅读详情</a>
+    </article>
+    <div class="sec"><h2>漏洞与勒索</h2></div>
+    <article class="card">
+      <h3><a href="d/28-linux-dirty-wrap-cve-2026-145930.html">Linux 内核漏洞“Dirty Wrap”（CVE-2026-145930）公开利用代码，普通本地用户可提权至 root</a></h3>
+      <p>Linux 内核漏洞“Dirty Wrap”（CVE-2026-145930）已公开利用代码，未经授权的本地用户可借此获得 root 权限。漏洞位于内核的 kTLS 组件，研究人员称已在 Ubuntu、Debian、RHEL、Fedora 等发行版默认配置上提权成功，并在宿主机已加载 kTLS 模块时从 Docker 容器逃逸；修复已进入稳定版内核，建议尽快升级。</p>
+      <a class="src detail" href="d/28-linux-dirty-wrap-cve-2026-145930.html" data-original="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/29-cisco-asa-ftd-cve-2026-131524-cvss-10.html">思科披露 ASA 和 FTD 防火墙 VPN 漏洞 CVE-2026-131524 遭在野利用，CVSS 评分 10.0，CISA 列入 KEV</a></h3>
+      <p>思科披露，Secure Firewall ASA 和 FTD 软件中的 VPN 漏洞 CVE-2026-131524 已遭在野利用，CVSS 评分 10.0，未经身份验证的远程攻击者可以 root 权限执行代码或使设备崩溃。CISA 已将其列入 KEV 目录，要求美国联邦机构在周六前修复；思科同日还披露了另外四个 VPN 漏洞，9 月打过补丁的设备可能仍需更新。</p>
+      <a class="src detail" href="d/29-cisco-asa-ftd-cve-2026-131524-cvss-10.html" data-original="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/30-us-doj-legacy-emergency-alert-system-breach.html">美国司法部一套正逐步淘汰的旧紧急警报系统遭入侵，属于利用微软 IIS 漏洞的攻击浪潮</a></h3>
+      <p>美国司法部确认，一套用于向工作人员发送紧急警报的旧系统遭黑客入侵，司法部称该系统原本就在逐步淘汰、目前已经下线，暂无重大服务中断。安全公司 Gambit Security 发现黑客获取了电话号码和短信内容；此次入侵属于利用微软 IIS 严重漏洞的攻击浪潮，已波及美国约 80 家政府机构。</p>
+      <a class="src detail" href="d/30-us-doj-legacy-emergency-alert-system-breach.html" data-original="https://www.ithome.com/1/043/203.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/31-oracle24shell-cve-2026-127507.html">甲骨文修复存在约 24 年的数据库漏洞 Oracle24Shell（CVE-2026-127507），无需账号密码即可在服务器上执行命令</a></h3>
+      <p>甲骨文修复了存在约 24 年的数据库严重漏洞 Oracle24Shell（CVE-2026-127507），CVSS 评分 9.8。漏洞位于内置的 XML DB 组件，攻击者无需账号密码，只要能通过网络接触数据库，就可能在服务器上执行系统命令；19c 需升级到 19.33 以上，暂时无法修补的管理员可限制 1521 端口只允许可信客户端访问。</p>
+      <a class="src detail" href="d/31-oracle24shell-cve-2026-127507.html" data-original="https://www.ithome.com/1/043/071.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/32-omega-online-store-data-breach.html">瑞士腕表品牌欧米茄披露网上商城数据泄露，2017 年至 2021 年的部分客户信息受到影响</a></h3>
+      <p>瑞士腕表品牌欧米茄披露，网上商城在 11 月 27 日至 29 日遭入侵，攻击者利用商城与支付服务商之间对接模块的漏洞获取客户数据。可能泄露的信息包括客户姓名、邮箱、电话以及 2017 年至 2021 年的购物记录，支付卡资料、银行账户信息和密码未泄露；受影响人数尚未公布。</p>
+      <a class="src detail" href="d/32-omega-online-store-data-breach.html" data-original="https://www.ithome.com/1/043/209.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>身份与访问</h2></div>
+    <article class="card">
+      <h3><a href="d/33-github-cli-expiring-tokens-default.html">GitHub CLI 2.108 起，通过浏览器设备流程新登录时默认申请短期有效的 OAuth 访问令牌</a></h3>
+      <p>GitHub 宣布，从 GitHub CLI 2.108 开始，通过浏览器 OAuth 设备流程新登录时，默认申请短期有效的 OAuth 访问令牌，CLI 会在需要时自动刷新。已有凭证不会自动改变，GitHub 建议退出后重新登录以完成切换；该功能支持 github.com、ghe.com 和 GHES 3.23 及以上版本。</p>
+      <a class="src detail" href="d/33-github-cli-expiring-tokens-default.html" data-original="https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/">阅读详情</a>
+    </article>
+    <div class="sec"><h2>隐私与监管</h2></div>
+    <article class="card">
+      <h3><a href="d/34-italy-bans-under-13-social-media.html">意大利禁止 13 岁以下儿童拥有社交媒体账号，13 至 14 岁须关联父母账号，15 岁起可独立注册</a></h3>
+      <p>意大利正式禁止 13 岁以下儿童拥有社交媒体账号；13 岁和 14 岁的儿童只有在账号与父母账号关联时才能使用社交媒体，15 岁起才能独立注册。社交媒体公司须按通信监管局在 9 个月内制定的指导方针核实用户年龄，教育类应用不受限制。</p>
+      <a class="src detail" href="d/34-italy-bans-under-13-social-media.html" data-original="https://www.ithome.com/1/043/191.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/35-meta-us-teen-limits-two-hours-from-february.html">Meta 在美国分阶段收紧青少年使用限制，明年 2 月起 13 至 17 岁用户每天刷 Facebook、Instagram 不超过 2 小时</a></h3>
+      <p>Meta 开始在美国分阶段收紧青少年使用限制，青少年连续使用 Facebook 或 Instagram 15 分钟会收到休息提醒。从 2027 年 2 月起，美国 13 至 17 岁用户每天滚动浏览这两个平台的时长将被限制在 2 小时内，夜间默认禁止浏览；该计划是 Meta 与数十个州总检察长达成的和解协议的一部分。</p>
+      <a class="src detail" href="d/35-meta-us-teen-limits-two-hours-from-february.html" data-original="https://www.ithome.com/1/043/152.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>消费电子</h2></div>
+    <article class="card">
+      <h3><a href="d/36-apple-vision-pro-supply-scale-back.html">消息称苹果大幅收缩 Vision Pro 业务：美国 99% 的门店无法提供线上下单后到店自提，重心转向智能眼镜</a></h3>
+      <p>据彭博社报道，苹果正在收缩 Vision Pro 业务：美国 269 家苹果门店中只有 3 家仍支持线上下单后到店自提，且自提时间要等到 2 月。报道称苹果已缩减新款 Vision Pro 硬件开发，把工程师调往智能眼镜和 Siri AI 等项目；苹果仍会为现有用户更新 visionOS，发言人拒绝置评。</p>
+      <a class="src detail" href="d/36-apple-vision-pro-supply-scale-back.html" data-original="https://www.ithome.com/1/043/201.htm">阅读详情</a>
+    </article>
+    <article class="card">
+      <h3><a href="d/37-apple-home-collection-on-sale.html">Apple Home Collection 智能家居系列正式开售，首批产品包括智能门锁、可视门铃和摄像头，售价 39.95 美元起</a></h3>
+      <p>苹果宣布 Apple Home Collection 智能家居系列正式开售，首批产品包括智能门锁、可视门铃、室内外摄像头、泛光灯摄像头、温控器和温度传感器，售价 39.95 美元起，均支持用 iPhone 一碰配对。该系列由苹果联合 LG 和施耐德电气打造，报道称施耐德电气的温控器延期到 2027 年初上市。</p>
+      <a class="src detail" href="d/37-apple-home-collection-on-sale.html" data-original="https://news.mydrivers.com/1/1173/1173950.htm">阅读详情</a>
+    </article>
+    <div class="sec"><h2>大厂平台政策</h2></div>
+    <article class="card">
+      <h3><a href="d/38-google-mcp-requirement-gmail-drive-agents.html">谷歌将要求第三方 AI 智能体通过其 MCP 服务器访问 Gmail 和云端硬盘，衍生数据最多保留 30 天，2027 年 2 月 1 日生效</a></h3>
+      <p>据 Android Authority 报道，谷歌将从 2027 年 2 月 1 日起要求第三方 AI 智能体通过谷歌自有的 MCP 服务器访问 Gmail 和云端硬盘，不能再直接调用常规 API。新条款规定，第三方工具根据这些访问生成的信息最多保留 30 天，并且不得用用户数据或其衍生信息训练 AI 模型。</p>
+      <a class="src detail" href="d/38-google-mcp-requirement-gmail-drive-agents.html" data-original="https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/">阅读详情</a>
+    </article>
+    <footer>搜打撤 · 每天 08:20 / 14:00 更新 · HTML 在我电脑上</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开源模拟器 QEMU 11.2 发布：支持英特尔 APX 指令模拟，新增安全控制，扩展 ARM 与 RISC-V 支持 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">语言 / 运行时 / 框架</div>
+    <h1>开源模拟器 QEMU 11.2 发布：支持英特尔 APX 指令模拟，新增安全控制，扩展 ARM 与 RISC-V 支持</h1>
+    <p class="lede">QEMU 11.2 的代码生成器现在可以模拟英特尔 APX 指令，同时为 AMD SEV 虚拟机加入调试交换和安全时间戳计数器支持，并移除了部分 32 位固件构建。</p>
+    <div class="meta">
+      <span>2026-12-17</span>
+      <span class="dot"></span>
+      <span>语言 / 运行时 / 框架</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>据 IT之家援引 Linuxiac 12 月 16 日的报道，开源计算机模拟器和虚拟化软件 QEMU 11.2 已经发布。新版本新增对英特尔 APX 的支持，引入新的安全控制机制，并扩展了 ARM 和 RISC-V 的模拟能力。</p>
+<p>在 x86 方面，QEMU 的小型代码生成器（TCG）现在可以模拟英特尔 APX 指令，包括 NCI、NDD 和 NF 等特性。APX 是英特尔对 x86-64 指令集的扩展，增加了通用寄存器数量，目标是减少内存访问、提升性能。采用 AMD 安全加密虚拟化（SEV）技术的虚拟机也新增了对调试交换（debug-swap）和安全时间戳计数器（Secure TSC）的支持。</p>
+<p>ARM 模拟在这次更新中有较大改进，新增了 9 项架构特性的支持，引入 Cortex-M85 CPU 模型以及两款新的开发板模型。树莓派 4 Model B 则新增了随机数生成器、温度传感器、PCI 控制器和以太网设备的模拟支持。</p>
+<p>RISC-V 方面，新版本新增对 Milk-V Duo 和服务器平台参考板的支持，引入新的指令集扩展，并对 KVM 状态管理和迁移功能作出多项改进。高通 Hexagon 的模拟能力也得到大幅扩展，新增 5 款 CPU 模型，并支持模拟骁龙 X2 Elite 等多款骁龙平台的 DSP 子系统。</p>
+<p>Linuxiac 还提到，QEMU 11.2 对安全边界的定义方式作出调整，明确标出了用于防范不可信客户机负载的机器类型、加速器和可由用户创建的设备，这一区分会影响漏洞报告和 CVE 编号分配。新增的 insecure-input 选项允许管理员对超出安全边界的配置选择拒绝、警告、接受或直接退出。存储方面，virtio-blk 设备新增对强制单元访问写入请求的支持，有利于数据库等频繁同步写入的负载。新版本还修复了 9p 文件系统中的一个竞态条件、多个 WebSocket 漏洞以及 USB MTP 设备中的释放后使用问题。</p>
+<p>此外，这次更新移除了面向 32 位 Arm 和 i386 架构的 EDK2 固件构建版本。AF_ALG 加密后端已被标记为弃用，将在未来版本中移除。Rust 集成仍处于实验阶段，启用 Rust 的构建现在需要使用 Meson 1.12。</p>
+<p>QEMU 广泛用于跨架构开发、测试和虚拟化部署。对新指令集和开发板的支持，可以帮助开发者在硬件上市前就在模拟环境中测试软件；对旧架构固件的移除，则反映出项目逐步减少对 32 位平台的维护投入。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：QEMU 11.2 已发布，新增英特尔 APX 指令模拟，并扩展 ARM、RISC-V 和 Hexagon 支持。</li><li>变化：移除 32 位 Arm 和 i386 的 EDK2 固件构建，AF_ALG 加密后端被标记为弃用。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/043/069.htm" target="_blank" rel="noopener">IT之家（转述 Linuxiac）</a><span class="role">主来源</span></li>
+        <li><a href="https://linuxiac.com/qemu-11-2-released-with-intel-apx-emulation-new-security-controls/" target="_blank" rel="noopener">Linuxiac</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
