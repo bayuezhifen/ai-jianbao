@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>后续：VirtualBox 前开发者称原团队几乎全部离开，部分前成员正考虑以新名称继续开发 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">开源治理与许可证</div>
+    <h1>后续：VirtualBox 前开发者称原团队几乎全部离开，部分前成员正考虑以新名称继续开发</h1>
+    <p class="lede">VirtualBox 前开发者表示，甲骨文原开发团队几乎已经全部离开，部分前成员正在考虑以新名称继续开发这款开源虚拟机软件。</p>
+    <div class="meta">
+      <span>2026-12-18</span>
+      <span class="dot"></span>
+      <span>开源治理与许可证</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>IT之家 12 月 17 日援引 Phoronix 报道称，甲骨文虚拟机软件 VirtualBox 可能迎来社区分支。VirtualBox 前开发者亚历山大·艾希纳表示，部分前项目成员正在评估以新名称继续开发这款软件，希望延续过去二十多年积累的项目成果。不过，相关计划目前仍处于评估阶段。</p>
+<p>艾希纳在 VirtualBox 的 GitHub 项目页面发表个人声明称，甲骨文原开发团队几乎已经全部离开，项目目前基本处于维护模式。他表示，自己为团队过去二十年打造的产品感到骄傲，不希望看到它就此消亡。</p>
+<p>艾希纳还表示，VirtualBox 的开源基础版本已经包含绝大多数用户需要的功能，目前闭源扩展包主要只剩下 Intel PXE ROM 和 OCI（Oracle Cloud Infrastructure）集成功能。这也为社区在现有开源代码基础上继续维护项目提供了条件。</p>
+<p>It's FOSS 此前梳理了 VirtualBox 代码仓库的变化。文章称，自 10 月以来，仓库中的每一次提交都来自同一名甲骨文开发者，而且大部分是依赖库更新。9 月下旬之前的两周里，有三人至少提交了 35 次；11 月只有 4 次提交；自 10 月 20 日发布 7.2.22 以来，没有新版本推出。</p>
+<p>It's FOSS 还提到，两名长期工程师似乎已在 10 月和 11 月离开甲骨文，其中一人据报道负责保持 VirtualBox 与新 Linux 内核的兼容。不过文章也指出，这些情况并不能确认项目已经终止，VirtualBox 网站仍列出各个版本，并把项目描述为由甲骨文支持的社区项目。</p>
+<p>12 月 15 日下午一期曾报道，Phoronix 称 VirtualBox 或已走到尽头，多名核心开发者已离开甲骨文，官方尚未宣布停止维护。此次前开发者公开考虑接手维护，是这一事件的新进展。</p>
+<p>甲骨文目前没有公开说明 VirtualBox 的后续安排。如果社区分支最终启动，用户需要关注分支项目的维护能力、更新频率和兼容性；在此之前，现有用户仍可继续使用已发布的版本。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：VirtualBox 开发活跃度明显下降，多名核心开发者已离开甲骨文。</li><li>多方一致：前开发者表示部分前成员正在评估以新名称继续开发。</li><li>待确认：甲骨文尚未公开说明 VirtualBox 的后续安排，社区分支也仍在评估阶段。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://m.ithome.com/html/1043740.htm" target="_blank" rel="noopener">IT之家（援引 Phoronix）</a><span class="role">主来源</span></li>
+        <li><a href="https://www.phoronix.com/news/VirtualBox-Fork-Likely" target="_blank" rel="noopener">Phoronix</a><span class="role">次要</span></li>
+        <li><a href="https://itsfoss.com/news/virtualbox-development-slowdown/" target="_blank" rel="noopener">It&#x27;s FOSS</a><span class="role">次要</span></li>
+        <li><a href="https://www.techspot.com/news/115013-virtualbox-looks-all-but-dead-oracle-but-former.html" target="_blank" rel="noopener">TechSpot</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

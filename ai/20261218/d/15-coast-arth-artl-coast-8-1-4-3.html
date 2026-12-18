@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高通官方固件中出现 Coast、Arth、Artl 三款未发布骁龙芯片代号，Coast 采用 8 核 1+4+3 设计 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">手机与端侧 SoC</div>
+    <h1>高通官方固件中出现 Coast、Arth、Artl 三款未发布骁龙芯片代号，Coast 采用 8 核 1+4+3 设计</h1>
+    <p class="lede">爆料者在高通官方固件中发现三款尚未公布的骁龙芯片代号，其中 Coast 采用 8 核设计，核心布局与当前旗舰不同。</p>
+    <div class="meta">
+      <span>2026-12-18</span>
+      <span class="dot"></span>
+      <span>手机与端侧 SoC</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>IT之家报道，消息源 @yabhishekhd 当地时间 12 月 17 日在 X 上发帖，称通过挖掘高通官方固件，发现了 Coast、Arth 和 Artl 三个尚未公布的骁龙芯片代号。固件代码中与这三个代号同时出现的，还有 Art 和 Pebble，分别对应高通第六代骁龙 8 至尊版（超级至尊版）和第六代骁龙 8 至尊版。</p>
+<p>在三款新代号中，最受关注的是 Coast。固件信息显示，这款芯片采用 8 核 CPU 设计，不同于高通当前旗舰处理器的 2+6 集群方案，而是由 3 个小核、4 个大核和 1 个主核组成。</p>
+<p>固件中还出现了 Coast 图形和视频硬件的专用驱动，暗示它可能是一个独立平台。消息源推测，Coast 面向中高端市场，可能是非至尊版（Elite）芯片。</p>
+<p>至于 Arth 和 Artl，从代号看应该是第六代骁龙 8 超级至尊版的衍生芯片。固件信息显示，它们的 CPU 核心布局相同，消息源估计高通会调整内存配置或性能调校。</p>
+<p>Android Authority、Android Headlines 和 PhoneArena 也报道了这三款未发布骁龙芯片出现在固件中的消息。Android Headlines 的标题提到，高通正在测试三款未公布的骁龙芯片，其中包括一款 8 核的 Coast。</p>
+<p>目前，高通没有确认这些芯片的定位、命名和发布时间。固件中出现代号通常意味着相关平台正在开发或测试，但最终是否上市、以什么名称上市，仍需等待官方消息。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：高通固件中出现 Coast、Arth、Artl 三个未公布的骁龙芯片代号。</li><li>多方一致：Coast 为 8 核设计，采用 1 个主核、4 个大核和 3 个小核。</li><li>待确认：三款芯片的市场定位和发布时间均未得到高通确认。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://m.ithome.com/html/1043686.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://www.androidauthority.com/three-unannounced-snapdragon-chips-firmware-leak/" target="_blank" rel="noopener">Android Authority</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

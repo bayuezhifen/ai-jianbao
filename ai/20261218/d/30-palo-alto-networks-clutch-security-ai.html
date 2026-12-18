@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palo Alto Networks 宣布收购 Clutch Security，用于发现企业内的 AI 智能体并管理其非人类身份权限 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">身份与访问</div>
+    <h1>Palo Alto Networks 宣布收购 Clutch Security，用于发现企业内的 AI 智能体并管理其非人类身份权限</h1>
+    <p class="lede">Palo Alto Networks 宣布将收购 Clutch Security，把后者的能力并入其 AI 安全平台，帮助企业管理 AI 智能体及其背后的非人类身份。</p>
+    <div class="meta">
+      <span>2026-12-18</span>
+      <span class="dot"></span>
+      <span>身份与访问</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Palo Alto Networks 当地时间 12 月 17 日在官方博客宣布，将收购 Clutch Security，帮助企业发现 AI 智能体、评估其暴露风险并管控其行为。TechCrunch 今年 11 月曾报道，Palo Alto Networks 正洽谈以 5 亿美元收购 AI 智能体安全初创公司 Clutch。</p>
+<p>博客文章指出，几十年来，企业依靠机器身份、服务账号、API 密钥和访问令牌连接应用、自动化基础设施、部署软件和交换数据。AI 智能体正在接手这套基础设施，但有一个根本区别：服务账号按照代码的指令行事，而智能体会自行决定做什么。</p>
+<p>文章称，智能体的自主行动是通过非人类身份实现的。智能体采取的每一个动作，从读取客户记录到调用另一个智能体，都是通过服务账号、API 密钥或访问令牌完成的。智能体能做什么，取决于它能接触到哪些非人类身份。智能体之间相互委派任务的情况也越来越多，这会在同一个工作流程中引入更多身份、工具和权限。</p>
+<p>文章还指出，企业可以批准一个 AI 智能体、验证其身份并定义其权限，但它的实际权限范围取决于其使用的工具背后的非人类身份，而这些身份中有许多权限过大、长期有效，并且没有明确的负责人。</p>
+<p>Palo Alto Networks 表示，将把 Clutch Security 的能力整合进 Prisma AIRS。收购完成后，企业可以用它发现环境中的 AI 智能体，了解这些智能体能够访问哪些资源，并对其行为进行管控。</p>
+<p>随着企业部署越来越多的 AI 智能体，智能体所使用的身份和权限成为新的安全管理对象。传统的身份管理主要面向人员账号和服务账号，而智能体会根据任务动态调用各种工具，权限关系更复杂。收购完成后的产品整合细节和交易完成时间，目前还没有更多公开信息。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：Palo Alto Networks 宣布收购 Clutch Security，用于 AI 智能体的发现、风险评估和行为管控。</li><li>背景：TechCrunch 11 月报道双方洽谈的交易金额约为 5 亿美元。</li><li>待确认：本次公告未披露交易金额和完成时间。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.paloaltonetworks.com/blog/ai-security/prisma-airs-clutch-security/" target="_blank" rel="noopener">Palo Alto Networks 官方博客</a><span class="role">官方</span></li>
+        <li><a href="https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-clutch-140000129.html" target="_blank" rel="noopener">Yahoo Finance（新闻稿）</a><span class="role">官方</span></li>
+        <li><a href="https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/" target="_blank" rel="noopener">TechCrunch（11 月报道）</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

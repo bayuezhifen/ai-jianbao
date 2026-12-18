@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steam 客户端更新允许 Steam Deck 在断网后手动切换到离线模式，并改善离线浏览游戏库 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面</div>
+    <h1>Steam 客户端更新允许 Steam Deck 在断网后手动切换到离线模式，并改善离线浏览游戏库</h1>
+    <p class="lede">Valve 推送 Steam 客户端更新，Steam Deck 用户在断网后可以手动切换到离线模式，同时改善了离线浏览游戏库的体验。</p>
+    <div class="meta">
+      <span>2026-12-18</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>IT之家 12 月 17 日报道，Valve 近日为 Steam 客户端推送更新。对 Steam Deck 掌机用户来说，这次更新允许设备在断网后手动切换到离线模式。</p>
+<p>这项限制最早可以追溯到 2022 年 8 月。当时 Steam Deck 发售还不到半年，Valve 加入了这一限制，官方解释是在断网状态下尝试切换离线模式，可能导致掌机进入“异常状态”，因此决定禁用相应按钮。</p>
+<p>这次更新还改善了游戏库的离线浏览体验，支持在本地缓存成就图标、好友及家庭成员和群组头像，断网后仍可查看此前浏览过的大部分游戏动态。</p>
+<p>IT之家注意到，Valve 建议用户在断网前最好先更新一下游戏，或者至少启动一次。部分依赖第三方身份验证的游戏仍可能无法离线游玩。</p>
+<p>快科技也报道了这次 Steam 更新，提到更新加入了后量子保护，并改善了离线体验。</p>
+<p>对经常在旅途中或网络不稳定环境下使用 Steam Deck 的用户来说，能够手动切换离线模式，可以减少因无法进入离线模式而无法游玩的情况。不过，部分游戏的离线可用性仍取决于游戏本身的验证机制。</p>
+<p>Notebookcheck 和 Digital Trends 也报道了这一变化。Notebookcheck 指出，这次更新修复了自 2022 年以来一直存在的离线模式限制：过去用户如果在已经断网的情况下才发现需要离线游玩，就无法再切换到离线模式，只能等网络恢复。</p>
+<p>Digital Trends 认为，对经常带着 Steam Deck 出行的玩家来说，这一改动解决了一个长期存在的麻烦。此前，如果用户出发前忘记切换到离线模式，途中断网后再想切换就来不及了，已下载的游戏也可能因此无法启动。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：Steam 客户端更新允许 Steam Deck 在断网后手动切换到离线模式。</li><li>多方一致：更新改善了离线浏览游戏库的体验。</li><li>说明：部分依赖第三方验证的游戏仍可能无法离线游玩。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://m.ithome.com/html/1043781.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://news.mydrivers.com/1/1174/1174238.htm" target="_blank" rel="noopener">快科技</a><span class="role">次要</span></li>
+        <li><a href="https://www.notebookcheck.net/Steam-Deck-update-fixes-a-frustrating-offline-mode-limitation-dating-back-to-2022.1481718.0.html" target="_blank" rel="noopener">Notebookcheck</a><span class="role">次要</span></li>
+        <li><a href="https://www.digitaltrends.com/gaming/steam-deck-offline-mode-no-internet/" target="_blank" rel="noopener">Digital Trends</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

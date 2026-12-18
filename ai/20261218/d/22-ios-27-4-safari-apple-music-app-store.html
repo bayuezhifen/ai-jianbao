@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>苹果推送 iOS 27.4 首个公测版，Safari 新增图片搜索，代码中发现尚未上线的 Apple Music 和 App Store 对话式搜索 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面</div>
+    <h1>苹果推送 iOS 27.4 首个公测版，Safari 新增图片搜索，代码中发现尚未上线的 Apple Music 和 App Store 对话式搜索</h1>
+    <p class="lede">苹果向公众测试用户推送 iOS 27.4 首个公测版，Safari 新增图片搜索功能，系统代码中还发现了尚未上线的对话式搜索功能。</p>
+    <div class="meta">
+      <span>2026-12-18</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>快科技 12 月 18 日报道，苹果正式向公众测试用户推送 iOS 27.4 首个公测版，距离首个开发者测试版发布仅过去两天。</p>
+<p>相比此前带来大量新功能的 iOS 27.3，iOS 27.4 属于一次小规模更新，主要涉及 Safari 浏览器、Siri 语音以及部分系统功能调整。</p>
+<p>其中，Safari 浏览器新增图片搜索功能，用户可以点击地址栏旁的“+”按钮，直接上传照片或文件，通过谷歌或其他选定的搜索引擎进行搜索。用户也可以直接调用相机拍摄照片，实现即拍即搜，不必再单独打开搜索引擎网页上传图片。</p>
+<p>Siri 方面，苹果为爱尔兰英语、南非英语和澳大利亚英语的 AI 语音新增了语速和表现力调节选项。此外，iPhone Duo 的专属壁纸新增动态模式，可跟随系统在浅色和深色外观之间自动切换。</p>
+<p>快科技援引 MacRumors 报道称，MacRumors 在 iOS 27.4 系统代码中发现了尚未上线的“Ask Music”和“Ask the App Store”功能。Apple Music 有望引入对话式 AI 搜索，支持通过自然语言发现音乐、创建和管理播放列表、查找演唱会，并根据用户的听歌历史、喜爱的音乐类型和歌手提供个性化推荐。App Store 则有望借助 AI 帮助用户查找、探索和比较应用及游戏。这两项功能暂未在当前测试版中开放，预计将在后续版本中陆续上线。</p>
+<p>用户可以通过苹果 Beta 版软件计划官网免费注册，然后在 iPhone 的“设置—通用—软件更新—Beta 版更新”中选择 iOS 27 公测版进行升级。测试版可能存在稳定性问题，主力设备升级前建议先备份。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：苹果推送 iOS 27.4 首个公测版，Safari 新增图片搜索。</li><li>待确认：“Ask Music”和“Ask the App Store”仅在系统代码中被发现，尚未上线。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://news.mydrivers.com/1/1174/1174253.htm" target="_blank" rel="noopener">快科技（援引 MacRumors）</a><span class="role">主来源</span></li>
+        <li><a href="https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/" target="_blank" rel="noopener">9to5Mac</a><span class="role">次要</span></li>
+        <li><a href="https://www.cnet.com/tech/services-and-software/ios-27-4-features/" target="_blank" rel="noopener">CNET</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

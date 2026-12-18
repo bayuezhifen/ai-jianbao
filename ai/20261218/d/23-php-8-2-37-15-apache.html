@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHP 同步发布 8.2.37 等五个安全版本，修复 15 个漏洞，其中包括 Apache 模块中存在多年的严重漏洞 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">语言 / 运行时 / 框架</div>
+    <h1>PHP 同步发布 8.2.37 等五个安全版本，修复 15 个漏洞，其中包括 Apache 模块中存在多年的严重漏洞</h1>
+    <p class="lede">PHP 项目发布覆盖所有受支持分支的安全更新，修复多个严重漏洞，其中包括 Apache 模块中存在多年的问题，官方建议用户尽快升级。</p>
+    <div class="meta">
+      <span>2026-12-18</span>
+      <span class="dot"></span>
+      <span>语言 / 运行时 / 框架</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>PHP 开发团队当地时间 12 月 17 日宣布，PHP 8.2.37、8.3.38、8.4.29、8.5.14 和 8.6.1 已可立即下载，这些都是安全版本。官方建议所有 PHP 8.2、8.3、8.4、8.5 和 8.6 用户升级到这些版本。此前一天，PHP 已预告将在当天发布覆盖所有受支持版本的安全更新。</p>
+<p>IT之家报道，根据 PHP 官方公告，这次更新共修复 15 个 CVE 漏洞，其中包含多个被评定为严重级别的问题。严重级别漏洞涉及多个关键组件：Apache 模块修复了内部重定向期间发生的释放后使用漏洞，以及被包含脚本异常终止后可能引发的内存破坏问题；MySQLnd 修复了 MySQL 字符串转义绕过漏洞，攻击者可能利用 GB18030 字符集绕过转义机制，进而实施 SQL 注入；命令执行方面，修复了传统字符集下的 shell 转义绕过问题，可能通过 mail() 或 escapeshellcmd() 相关调用引发命令注入；JIT 编译方面，修复了进程在编译期间终止后可能导致的 JIT 内存破坏问题。</p>
+<p>此外，这次更新还修复了多个高危漏洞。异常中止的请求可能留下临时文件，最终占满服务器磁盘空间；DateTimeZone::getTransitions() 存在无界循环问题，攻击者可能利用它发起拒绝服务攻击。</p>
+<p>The Hacker News 报道称，PHP 修复了 5 个严重漏洞，其中包括 Apache 模块中存在数十年的命令执行问题。BleepingComputer 报道，PHP 修复了 Apache mod_php 中的两个严重远程代码执行漏洞。Aikido Security、Infosecurity Magazine、Phoronix 等也报道了这次安全发布。</p>
+<p>PHP 广泛应用于网站和内容管理系统。以 Apache 模块方式运行 PHP 的服务器，如果没有及时更新，风险相对更高。由于漏洞细节在修复后陆续公开，未更新的服务器可能成为攻击目标。</p>
+<p>网站管理员可以查看所用 PHP 分支的更新日志，确认是否已升级到上述安全版本，并在升级后检查网站功能是否正常。使用 Linux 发行版自带 PHP 软件包的用户，则需要关注发行版维护者是否已提供相应更新。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：PHP 于 12 月 17 日发布五个安全版本，覆盖所有受支持分支。</li><li>多方一致：此次修复包含多个严重漏洞，涉及 Apache 模块、MySQLnd 等组件。</li><li>说明：修复漏洞总数为 15 个，其中严重级别漏洞数量各媒体表述略有不同。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.php.net/archive/2026.php" target="_blank" rel="noopener">PHP 官方</a><span class="role">官方</span></li>
+        <li><a href="https://m.ithome.com/html/1043786.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://www.thehackernews.com/2026/12/php-patches-5-critical-flaws-including.html" target="_blank" rel="noopener">The Hacker News</a><span class="role">次要</span></li>
+        <li><a href="https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/" target="_blank" rel="noopener">SecurityWeek</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

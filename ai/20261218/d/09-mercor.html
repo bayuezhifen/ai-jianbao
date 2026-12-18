@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>后续：Mercor 承认安全事件后少数客户暂停了部分项目，称多数暂停项目最早本周恢复 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Claude / Anthropic</div>
+    <h1>后续：Mercor 承认安全事件后少数客户暂停了部分项目，称多数暂停项目最早本周恢复</h1>
+    <p class="lede">在多家 AI 公司被曝暂停与 Mercor 合作之后，Mercor 首席执行官公开回应，承认安全事件后少数客户暂时停止了部分项目，并否认公司为中国实验室蒸馏模型。</p>
+    <div class="meta">
+      <span>2026-12-18</span>
+      <span class="dot"></span>
+      <span>Claude / Anthropic</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>AI 训练数据公司 Mercor 首席执行官布兰登·富迪当地时间 12 月 17 日在公司博客发布说明，回应本周围绕 Mercor 的两类讨论：与中国的业务往来，以及数据安全。TechCrunch 和路透社对此作了报道。</p>
+<p>关于安全事件，富迪写道，Mercor 经历了一次安全事件，影响了基础设施中有限的部分；公司的安全系统按设计发挥作用，事件在 24 小时内得到控制。他说，发现未经授权的活动后，Mercor 立即与所有客户取得了直接联系。</p>
+<p>富迪表示，Mercor 继续与数百家客户合作，同时与少数客户协商，暂时暂停了一小部分项目，以便完成与事件相关的安全审查，预计多数暂停项目最早本周恢复。他说，公司会直接与客户沟通交付和项目安排，而不是在公开场合讨论。对于是否有数据泄露、是否有客户永久终止合作，Mercor 没有进一步说明。</p>
+<p>此前，《福布斯》报道谷歌暂停了与 Mercor 的合作，随后又把这一决定与 11 月底的一次网络攻击联系起来，并称 OpenAI 可能也受到影响。上周三，《福布斯》又报道 Anthropic 在事件后暂停了与 Mercor 的合作；当时 Anthropic 发言人表示，没有证据显示其模型或客户数据受到影响。上一期简报已报道了 Anthropic 暂停合作的消息。</p>
+<p>关于中国业务，富迪说 Mercor 不为中国实验室蒸馏模型，也从不使用前沿模型为其他公司制作数据。他说，这一传闻最初由一个冒充 Mercor 员工的社交媒体账号散布，后来被竞争对手和一些媒体放大；本周早些时候，该账号承认自己为竞争对手工作，并撤回了相关说法。富迪表示，尽管如此，Mercor 仍将按此前宣布的计划，在本月停止对中国的销售，这部分业务占比很小。</p>
+<p>富迪还说，Mercor 的工作对国家安全越来越重要，他愿意与国会和政府保持沟通。Mercor 表示，预计未来 12 个月针对 AI 公司的网络攻击会成倍增加，公司已加大在安全运营、检测和响应方面的人员投入，并与 Palo Alto Networks、Mandiant 等安全公司合作。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：Mercor 承认发生过安全事件，并与少数客户协商暂时暂停了一小部分项目。</li><li>多方一致：Mercor 否认曾为中国实验室蒸馏模型。</li><li>待确认：事件中是否有客户数据泄露，以及是否有客户永久终止合作，Mercor 未说明。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.mercor.com/blog/update-from-mercor-december-17/" target="_blank" rel="noopener">Mercor 官方博客</a><span class="role">官方</span></li>
+        <li><a href="https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/" target="_blank" rel="noopener">TechCrunch</a><span class="role">主来源</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

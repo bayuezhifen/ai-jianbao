@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英伟达高管表示将维持 Hugging Face 的中立性，回应外界对约 129 亿美元收购的疑虑 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">英伟达 / NVIDIA</div>
+    <h1>英伟达高管表示将维持 Hugging Face 的中立性，回应外界对约 129 亿美元收购的疑虑</h1>
+    <p class="lede">英伟达高管在接受采访时表示，公司在完成对 Hugging Face 的收购后会维持这一开源 AI 平台的中立性，以回应外界对这笔约 129 亿美元交易的疑虑。</p>
+    <div class="meta">
+      <span>2026-12-18</span>
+      <span class="dot"></span>
+      <span>英伟达 / NVIDIA</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>据彭博社报道，英伟达企业 AI 产品副总裁贾斯汀·博伊塔诺表示，英伟达将维持 Hugging Face 的中立性。英伟达 9 月宣布以约 129 亿美元收购 Hugging Face 后，部分业内人士和民间团体提出反对，担心英伟达掌控这一平台后，会进一步巩固其在 AI 芯片市场的主导地位。</p>
+<p>IT之家转述报道称，博伊塔诺在谈及这笔收购时表示，新闻里报道的是一回事，公司的业务照常开展；关键在于让人们信任这项技术，如果得不到信任，技术就很难被广泛使用。他还说，尽管英伟达凭借在全球 AI 芯片市场的主导地位成为美国国会议员关注的焦点，但过去几周政策制定者与公司沟通的意愿没有变化。</p>
+<p>博伊塔诺表示，如果英伟达破坏平台的中立性，恰恰会损害自身看中并希望收购的业务价值。他说，英伟达绝不会辜负这 1800 万用户的信任，一旦失去这些用户的信任，社区的价值就会缩水，而英伟达要收购的正是这个社区。</p>
+<p>Hugging Face 成立于 2016 年，其平台供用户分享 AI 模型，供他人自由使用，是开源 AI 生态中最重要的模型托管平台之一。正因为平台聚集了大量开发者和模型，收购后平台是否继续对各类硬件和模型保持开放，成为外界关注的重点。</p>
+<p>Quartz、36氪等也报道了英伟达就这笔交易作出的中立承诺。英伟达此前在宣布收购时也曾表示，Hugging Face 将继续保持开放。</p>
+<p>目前，这笔收购仍需完成相关审批程序。英伟达的承诺能否落实，要看收购完成后平台在模型托管、硬件支持和访问政策上的具体做法。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：英伟达高管表示将维持 Hugging Face 的中立性。</li><li>背景一致：英伟达 9 月宣布收购 Hugging Face，交易金额约 129 亿美元。</li><li>待确认：收购的审批进展和完成时间。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://m.ithome.com/html/1043806.htm" target="_blank" rel="noopener">IT之家（转述彭博社）</a><span class="role">主来源</span></li>
+        <li><a href="https://apnews.com/article/nvidia-hugging-face-ai-d96d50e037a2ade479dcdf81cdf2a" target="_blank" rel="noopener">美联社</a><span class="role">次要</span></li>
+        <li><a href="https://qz.com/nvidia-hugging-face-neutrality" target="_blank" rel="noopener">Quartz</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《新闻周刊》在纽约联邦法院对 OpenAI 提起版权集体诉讼，指控其抓取新闻网站内容训练模型 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">OpenAI</div>
+    <h1>《新闻周刊》在纽约联邦法院对 OpenAI 提起版权集体诉讼，指控其抓取新闻网站内容训练模型</h1>
+    <p class="lede">美国《新闻周刊》对 OpenAI 提起版权集体诉讼，指控其未经许可抓取新闻网站内容训练模型，新闻出版机构与 AI 公司之间的版权纠纷进一步增加。</p>
+    <div class="meta">
+      <span>2026-12-18</span>
+      <span class="dot"></span>
+      <span>OpenAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>美国《新闻周刊》当地时间 12 月 17 日在曼哈顿联邦法院对 OpenAI 提起集体诉讼，指控 OpenAI 侵犯版权，抓取其网站内容用于训练模型。路透社、半岛电视台、《华盛顿邮报》等媒体报道了这一诉讼。</p>
+<p>据半岛电视台报道，这份近 50 页的诉状称，OpenAI 训练大语言模型时没有考虑《新闻周刊》的知识产权。诉状写道，被告这样做没有获得许可，没有支付费用，也没有理会版权声明、服务条款、付费墙，以及《新闻周刊》和其他新闻出版机构用来保护作品的 robots.txt 等机器可读标识。</p>
+<p>《新闻周刊》选择以集体诉讼的形式起诉，意味着它希望说明 OpenAI 的做法影响的是整个新闻出版行业，而不只是一家媒体。诉状认为，OpenAI 专门挑选新闻内容，是因为这些内容质量较高。诉状称，OpenAI 使用报纸和期刊内容是有意为之，而不是偶然；OpenAI 选择期刊出版商的文章，是因为这些文章在发表前经过了采访、撰写、编辑和事实核查的严格流程。</p>
+<p>半岛电视台指出，随着《新闻周刊》加入起诉行列，OpenAI 面临的法律挑战不断增加，此前已有多家出版机构对 AI 公司提起版权诉讼。此前，美国第二巡回上诉法院曾恢复 Raw Story 等媒体对 OpenAI 的 DMCA 诉讼，《纽约时报》牵头的出版商群体也在与 OpenAI 的版权纠纷中要求法院对 OpenAI 作出制裁。</p>
+<p>OpenAI 方面对此案的回应目前未见公开报道。OpenAI 在以往的版权诉讼中通常主张，使用公开网络内容训练模型属于合理使用，并强调与出版机构开展授权合作。</p>
+<p>这起诉讼的一个看点是集体诉讼资格能否得到法院认可。如果法院同意以集体诉讼方式审理，案件的影响范围会扩大到更多新闻出版机构。AI 训练数据的版权问题仍在多个法院审理中，短期内难以形成统一结论。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：《新闻周刊》在纽约曼哈顿联邦法院对 OpenAI 提起版权集体诉讼，指控其抓取新闻内容训练模型。</li><li>待确认：OpenAI 对此案的回应尚未见公开报道。</li><li>待确认：法院是否会认定集体诉讼资格。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models" target="_blank" rel="noopener">半岛电视台</a><span class="role">主来源</span></li>
+        <li><a href="https://www.reuters.com/legal/government/newsweek-files-class-action-against-openai-over-ai-training-2026-12-17/" target="_blank" rel="noopener">路透社</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

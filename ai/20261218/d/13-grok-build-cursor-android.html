@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grok Build（原 Cursor）推出 Android 应用，可在手机上启动云端编程智能体或接着处理进行中的任务 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Cursor</div>
+    <h1>Grok Build（原 Cursor）推出 Android 应用，可在手机上启动云端编程智能体或接着处理进行中的任务</h1>
+    <p class="lede">Grok Build（原 Cursor）推出 Android 原生应用，开发者可以在手机上启动云端编程智能体，或接着处理已经开始的任务。</p>
+    <div class="meta">
+      <span>2026-12-18</span>
+      <span class="dot"></span>
+      <span>Cursor</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Grok Build 团队当地时间 12 月 17 日宣布推出 Android 应用，并表示应用已在 Google Play 上架。Grok Build 团队在 X 上写道：“推出 Android 版 Grok Build。通过启动常驻云端的 Cloud Agents，随时随地开始构建；也可以接手正在进行的任务，在手机上继续工作。”</p>
+<p>TeslaNorth 报道，有了这款原生应用，Android 用户不必回到电脑前，就能启动一项 AI 编程任务，或接着处理已经开始的任务。编程智能体在云端运行，而不是在手机上运行。例如，用户离开办公桌时可以让智能体修复一个错误，之后再用手机查看进度，而不必让笔记本电脑一直开着。</p>
+<p>对于关联已有项目的任务，Grok Build 的云端智能体会在单独的开发环境中工作，并可以提交拉取请求供审阅。</p>
+<p>此前，Android 用户只能使用基于浏览器的方案。Grok Build 的文档曾引导他们使用 Chrome 中可安装的网页应用，而 iPhone 和 iPad 用户早已有原生应用。Google Play 版本让 Android 用户有了专门的应用，不过发布帖没有说明它是否具备 iOS 版的全部功能。</p>
+<p>Grok 官方更新日志显示，Grok Build for Android 0.4.0 beta 在 12 月 16 日已列为“在 Android 上以测试版提供”。11 月底，Cursor 更名为 Grok Build，桌面编辑器和终端编程工具统一使用这一名称。公司最近还开始测试云端智能体的 Windows 运行环境，那项更新涉及智能体在哪里执行任务，而 Android 应用涉及的是用户从哪里启动和跟进任务。</p>
+<p>Crypto Briefing、TokenPost 等也报道了 Android 应用上线的消息。对移动办公的开发者来说，原生应用比网页版更方便接收通知和管理任务，但实际体验仍取决于云端智能体的稳定性和功能完整度。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：Grok Build 推出 Android 应用，可启动云端编程智能体或继续进行中的任务。</li><li>多方一致：此前 Android 用户只能使用网页应用，iOS 用户已有原生应用。</li><li>待确认：Android 版是否与 iOS 版功能完全一致。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://teslanorth.com/2026/12/17/grok-build-android-app-cloud-agents/" target="_blank" rel="noopener">TeslaNorth</a><span class="role">主来源</span></li>
+        <li><a href="https://grok.com/product/changelog" target="_blank" rel="noopener">Grok 官方更新日志</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

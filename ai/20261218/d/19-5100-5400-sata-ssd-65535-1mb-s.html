@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>戴尔确认美光 5100 至 5400 系列企业级 SATA SSD 固件缺陷：累计通电 65535 小时后速度可能降至约 1MB/s · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">存储与网络硬件</div>
+    <h1>戴尔确认美光 5100 至 5400 系列企业级 SATA SSD 固件缺陷：累计通电 65535 小时后速度可能降至约 1MB/s</h1>
+    <p class="lede">戴尔向 PowerEdge 服务器客户确认，美光 5100 至 5400 系列企业级 SATA SSD 存在固件缺陷，累计通电达到 65535 小时后读写速度可能大幅下降。</p>
+    <div class="meta">
+      <span>2026-12-18</span>
+      <span class="dot"></span>
+      <span>存储与网络硬件</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>快科技 12 月 18 日报道，戴尔在其知识库公告（KB000464492）中向 PowerEdge 服务器客户确认，美光 5100、5200、5300 和 5400 系列企业级 SATA SSD 存在一个固件缺陷。</p>
+<p>当累计通电时间达到 65535 小时后，硬盘读写性能会严重下降，原本超过 500MB/s 的传输速度可能骤降至约 1MB/s，降幅高达 99.8%。问题的根源不是 NAND 闪存磨损，而是固件缺陷。</p>
+<p>戴尔解释，受影响的固件使用一个 16 位计数器记录工作负载日志条目，这个计数器的最大值是 2 的 16 次方减 1，即 65535。一旦超过这个数值，固件会开始持续生成调试日志，大量日志占用主控的处理资源，导致无法及时响应读写请求，性能随之大幅下滑。</p>
+<p>65535 小时约为 7.5 年，对全天候运行的服务器硬盘来说并非遥不可及。按此推算，2018 年初上市的美光 5200 系列中，早期部署的批次最快在 2025 年 7 月前后就可能出现这一问题；部署更广的 5300 系列可能从 2027 年年中起陆续遇到；更早的 5100 系列中，戴尔指出许多在用产品已经接近或超过计数器上限。</p>
+<p>这个问题比较隐蔽：出现问题的硬盘在监控工具中健康度读数一切正常，仍能被正常识别和访问。在服务器集群中，性能下降容易被误判为网络或应用层面的问题，可能很长时间都不会有人怀疑到存储设备。</p>
+<p>美光已经发布了修复固件，戴尔支持页面提供下载。5100 系列（M.2/U.2）的最低修复固件版本为 L013，5200 系列（U.2）为 F006；5300 和 5400 系列的修复固件仍在开发，暂时没有可用版本。受影响型号包括 5100 系列 240GB 至 1.92TB 的多个容量规格，以及 5200 系列 U.2 产品。</p>
+<p>对企业用户来说，如果服务器中使用了这些型号的美光 SSD，并且通电时间较长，可以核对固件版本，按戴尔或美光提供的修复版本升级。5300 和 5400 系列用户则需要等待修复固件发布。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：美光 5100 至 5400 系列企业级 SATA SSD 存在通电 65535 小时后性能大幅下降的固件缺陷，原因是 16 位计数器达到上限。</li><li>多方一致：戴尔知识库公告向 PowerEdge 服务器客户确认了这一问题，5100、5200 系列已有修复固件。</li><li>说明：该缺陷的披露早于本窗口，本次中文报道以戴尔公告为切入点。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://news.mydrivers.com/1/1174/1174266.htm" target="_blank" rel="noopener">快科技（据戴尔知识库公告）</a><span class="role">主来源</span></li>
+        <li><a href="https://www.heise.de/en/news/Faulty-firmware-Older-Micron-SSDs-fail-without-an-update-11560516.html" target="_blank" rel="noopener">heise online</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
