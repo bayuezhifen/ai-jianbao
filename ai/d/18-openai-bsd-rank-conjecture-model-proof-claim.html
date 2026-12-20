@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI 公开四篇数学手稿，声称其内部模型证明了 BSD 猜想中的秩等式，外界尚未完成核验 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">OpenAI</div>
+    <h1>OpenAI 公开四篇数学手稿，声称其内部模型证明了 BSD 猜想中的秩等式，外界尚未完成核验</h1>
+    <p class="lede">OpenAI 在公开数学仓库中发布一组由未公开内部模型生成的手稿，声称证明了千禧年大奖难题之一 BSD 猜想的核心命题。证明是否成立，仍需数学界独立检验。</p>
+    <div class="meta">
+      <span>2026-12-20</span>
+      <span class="dot"></span>
+      <span>OpenAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>OpenAI 当地时间 12 月 19 日在 GitHub 的 openai/math 仓库发布四篇数学手稿，声称证明了伯奇和斯温纳顿-戴尔猜想（Birch and Swinnerton-Dyer 猜想，简称 BSD 猜想）中关于秩的命题，而且结论适用于有理数域上的所有椭圆曲线。BSD 猜想是克雷数学研究所列出的七个“千禧年大奖难题”之一，每题悬赏 100 万美元。截至目前，克雷数学研究所仍把这个问题列为未解决。</p>
+<p>据 HOL 和 Unite.AI 梳理，这组手稿合计约 2570 页。主论文长 896 页，给出秩等式的论证；另外三篇分别讨论有理数域上椭圆曲线及其对称幂的黎曼假设、数域上阿贝尔簇相关的塔特-沙法列维奇群的有限性，以及正特征情形下的塔特猜想和完整 BSD 公式。Unite.AI 记录的提交时间为 UTC 12 月 20 日 00:37，即北京时间 12 月 20 日 08:37，正好落在今天午报的窗口内。HOL 称，奥尔特曼随后在 X 上转发了论文标题和链接。</p>
+<p>秩等式说的是：一条椭圆曲线的秩，也就是曲线上相互独立的有理点的个数，等于它对应的 L 函数在 s=1 处零点的阶数。此前已知的结果只覆盖解析秩为 0 和 1 的曲线。Unite.AI 介绍，论文把这个等式拆成两个方向的不等式分别证明，而且两个方向都不以 BSD 猜想相关问题为前提。不过，完整的 BSD 猜想还给出了 L 函数在 s=1 附近首个非零系数的具体表达式，OpenAI 的论文明确表示没有在一般情形下确定这个系数。</p>
+<p>OpenAI 同时公开了 Lean 形式化文件。Lean 是一种可以由机器检查证明的工具。Startup Fortune 称，这组材料包含约 2.36 万个 Lean 文件，但 OpenAI 没有公布成功运行证明检查器的结果，外界查看的提交记录中也没有看到 Lean 检查。IT之家指出，GitHub 页面上显示通过的检查，是用于锁定合并请求的自动流程，并不是对数学证明本身的验证。</p>
+<p>OpenAI 在仓库说明中把这些手稿称为“原始研究数据，而非经过精心打磨的学术论文”，并表示其中未经形式化的结果可能存在问题。HOL 和 Startup Fortune 都指出，目前还没有外部数学家完成核验，也没有看到克雷数学研究所对此表态。</p>
+<p>即便证明最终通过检验，也不等于可以直接拿到千禧年大奖。按照克雷数学研究所的规则，解答需要在符合要求的学术出版物上发表，发表满两年，并得到数学界的普遍认可。IT之家还提到，一周前的 12 月 12 日，OpenAI 曾一次发布 12 篇数学手稿，其中一篇声称证明了黎曼猜想的推广形式；此前各期简报报道过 MIT 数学家对这些 Lean 证明的部分复核结果。</p>
+<p>这次发布再次把 AI 能否独立完成前沿数学研究推到台前。对数学界来说，接下来更关键的是 Lean 文件能否完整通过机器检查，以及专业数论研究者能否逐步审阅这篇近 900 页的主论文。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：OpenAI 发布四篇手稿，声称证明有理数域上所有椭圆曲线的 BSD 秩等式；克雷数学研究所仍将其列为未解决。</li><li>多方一致：论文没有在一般情形下确定首个非零系数，完整 BSD 猜想的这一部分尚未涉及。</li><li>多方一致：截至报道时，没有公开的外部核验结果。</li><li>数字差异：HOL 称四篇手稿合计约 2570 页，Startup Fortune 称约有 2.36 万个 Lean 文件，两者统计对象不同。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://m.ithome.com/html/1044681.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://hol.org/blog/openai-bsd-rank-claim" target="_blank" rel="noopener">HOL</a><span class="role">次要</span></li>
+        <li><a href="https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/" target="_blank" rel="noopener">Unite.AI</a><span class="role">次要</span></li>
+        <li><a href="https://startupfortune.com/openai-says-its-model-proved-the-bsd-rank-conjecture-and-no-one-has-checked-it-yet/" target="_blank" rel="noopener">Startup Fortune</a><span class="role">次要</span></li>
+        <li><a href="https://github.com/openai/math" target="_blank" rel="noopener">GitHub openai/math</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

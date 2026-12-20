@@ -1,47 +1,46 @@
-# IT 行业简报 · 2026-12-20 08:20（上海）
+# IT 行业简报 · 2026-12-20 14:00（上海）
 
-覆盖窗口：2026-12-19 14:00 至 2026-12-20 08:20（上海），即昨天午报之后的下午、夜间和今晨。已对照 archive/2026-12-19-1400、archive/2026-12-19-0820 及 12 月 18 日两期，不重复此前已报且无实质新进展的内容。今天是新的一天，路径为 /ai/20261220，不保留前一天的卡片，详情页序号从 01 起编。
+覆盖窗口：2026-12-20 08:20 至 14:00（上海）· 路径 /ai/20261220（覆盖早报）· 不重复今早 08:20 简报（archive/2026-12-20-0820）及此前各期已报且无实质新进展的内容。详情页序号从 18 起编（35 起编是昨天的做法，今天早报只占用 01–17），早报文章 JSON 01–17 原样保留。从早报保留的卡片沿用原序号 04、05。
 
 ## 本窗口检索来源
-- 行业热点：Google News 中英文按来源和主题检索（路透社、彭博社、美联社、The Register、TechCrunch、Ars Technica、The Verge、BleepingComputer、安全、芯片、存储、群晖、Grok、Cursor 等）；The Hacker News、TechCrunch、The Verge、9to5Mac、BBC 等 RSS。
-- IT之家按文章编号逐条抓取（约 1044480 至 1044800，最新约 1044656，12 月 20 日 08:21）；快科技首页核对；36氪检索。
-- 官方：OpenAI 新闻 RSS（最新 12 月 18 日）、Anthropic 新闻室、xAI 新闻页、Cursor/Grok Build 更新日志（最新仍为 12 月 7 日）、GitHub 更新日志、Node.js 博客、NVIDIA 新闻室、AMD 投资者关系、Windows 博客、CISA KEV（目录版本仍为 2026.12.18，最新新增为 12 月 18 日的 Mitel、Acronis，此前已报）。
-- 群晖：英文新闻页最新仍为 2026-11-20，中文新闻页（synology.cn）最新仍为 2026-12-10，中英文安全通告最新仍为 Synology-SA-26:24（12 月 3 日）；威联通安全通告 RSS 最新仍为 11 月 13 日。
-- 中文安全：360 安全通报、CNVD。
-- Grok / xAI：X 直接读取失败，通过 FourWeekMBA、Startup Fortune、TeslaNorth 等转述核对马斯克和 Grok Build 的帖子。本窗口没有发现公开发布的新训练损失图或版本路线说法，因此未收录相关内容，也没有重复核对版本号。
+- IT之家 RSS（最新 1044708，12 月 20 日 13:22）及 m.ithome.com 移动页逐条读取正文；之后的文章编号均为 404，确认已到最新。快科技首页核对（最新 13:43）。
+- Google News 中英文按来源和主题检索：路透社、彭博社、美联社、The Register、TechCrunch、Ars Technica、The Verge、BleepingComputer、CISA、安全、漏洞、勒索、数据泄露、芯片、存储、群晖、威联通、Grok、xAI、Cursor、OpenAI、Anthropic、出口管制、身份、隐私、应用商店等。
+- RSS：TechCrunch、The Verge、Ars Technica、The Hacker News、9to5Mac、MacRumors、少数派、TeslaNorth、BBC、Tom's Hardware、快科技、Hacker News、Lobsters、Phoronix、LWN、Solidot、GSMArena、Neowin、ServeTheHome、Unite.AI、Krebs、Dark Reading、NVIDIA、GitHub 更新日志、OpenAI 新闻、Node.js、Rust、Python、.NET、Windows 博客、威联通安全通告、CISA 通告。
+- 官方：OpenAI 新闻 RSS 最新仍为 12 月 18 日；Anthropic 新闻室最新仍为 12 月 17 日；Cursor/Grok Build 更新日志最新仍为 12 月 7 日；AMD 新闻室最新为 12 月 18 日；CISA KEV 目录版本仍为 2026.12.18（最新新增为 12 月 18 日的 Acronis、Mitel，此前已报）；CISA 通告最新为 12 月 18 日。
+- 群晖：英文新闻页最新仍为 2026-11-20，中文新闻页（synology.cn）最新仍为 2026-12-10；中英文安全通告最新仍为 Synology-SA-26:24（12 月 3 日）；威联通安全通告 RSS 最新仍为 11 月 13 日。
+- 中文安全：安全内参（secrss.com）首页；360 新闻页；CNVD。
+- Grok / xAI：Google News 检索马斯克和 Grok 相关报道，本窗口只有对早报已报的 Grok Bot 用量限制帖子的转述，没有新的一手版本路线说法，因此不提版本号。
 
 ## 非空卡片
-01 行业 — 美国众议院定于周一表决五项收紧芯片出口管制的法案（Political Wire 转引 Politico、FourWeekMBA）。Politico 报道时间为北京时间 12 月 19 日 12:47，早于窗口开始，但此前各期未收录，本期补录
-02 行业 — DeepSeek 更新开源分布式文件系统 3FS，默认分支切换到 vnext，并公开系统论文（GitHub、IT之家 1044502、Pandaily）
-03 Claude / Anthropic — 在 Anthropic 总部外绝食近 26 天的青年因病结束抗议（《卫报》、IT之家 1044652）
-04 Grok / xAI — 马斯克谈 Grok Bot 用量限制：要么收入至少做到收支平衡，要么用户允许用其数据训练（FourWeekMBA 引用原帖、Startup Fortune）。帖子时间为北京时间 12 月 20 日 07:28
-05 Cursor — Grok Build（原 Cursor）接入谷歌 Gemini Helium 编程模型（TeslaNorth、Grok Build 更新日志）。接入于 12 月 18 日，此前各期未收录，本期补录
-06 操作系统与桌面 — 微软收紧 Windows 驱动签名，2027 年下半年起零售驱动须通过 HLK 测试并获得 WHCP 认证（IT之家 1044590、WindowsForum）
-07 开源治理与许可证 — 开发者发布“MIT + NO CLAUDE”许可证 MITNC-1.0（GitHub 仓库、Anthropic、TechCrunch）
-08 开发者工具 — Perplexity for Mac 支持导入 Codex 和 Claude Code 的项目、技能和连接器（9to5Mac、Tech Prolonged、Perplexity 官方文档）
-09 漏洞与勒索 — Shelly 称云服务遭入侵，所有 Shelly Cloud 用户须修改密码（HOL、IT之家 1044642、KarloBag.eu）
-10 漏洞与勒索 — 科乐美在线商城“科乐美 Style”遭未授权访问（科乐美公告、ITmedia、IT之家 1044631、BleepingComputer）。官方公告发布于 12 月 17 日，此前各期未收录
-11 漏洞与勒索 — 有人在 Codex、Claude Code 等项目的 GitHub 问题下回复虚假“修复方法”传播恶意软件（ShiftDelete.Net、i10X News、BleepingComputer）
-12 漏洞与勒索 — 谷歌 Project Zero 研究员证明 Linux 内核漏洞 CVE-2026-98432 可通过普通 TCP 连接触发（The Hacker News、CVE 记录）
-13 漏洞与勒索 — 医疗软件公司 WellSky 检测到“可疑活动”，部分平台停用（Business Insider、FlipItMoney）
-14 漏洞与勒索 — 意大利律所 Chiomenti 确认数据泄露（Il Sole 24 ORE、IT之家 1044654、彭博社）
-15 身份与访问 — GitHub Apps 支持工作负载联合身份（GitHub 更新日志、GitHub 文档）。发布于北京时间 12 月 19 日 03:13，此前各期未收录，本期补录
-16 隐私与监管 — 世界人工智能合作组织进入实体化运行阶段（CGTN、IT之家 1044591、中国外交部）
-17 大厂平台政策 — 研究发现苹果 App Store 上曾有五个仿冒 Meta Muse 的应用窃取 Facebook 会话（The Hacker News、i10X News）
+18 OpenAI — OpenAI 公开四篇数学手稿，声称其内部模型证明了 BSD 猜想中的秩等式，适用于有理数域上的所有椭圆曲线，外界尚未完成核验（IT之家 1044681、HOL、Unite.AI、Startup Fortune、GitHub openai/math）。提交时间为北京时间 12 月 20 日 08:37
+04 Grok / xAI — 保留早报：马斯克谈 Grok Bot 用量限制：要么收入至少做到收支平衡，要么用户允许 Grok 用其数据训练。本窗口没有更新的 Grok 消息
+05 Cursor — 保留早报：Grok Build（原 Cursor）接入谷歌 Gemini Helium 编程模型。本窗口没有新进展
+19 漏洞与勒索 — 澳大利亚内政部确认遭网络攻击，部分非核心在线服务受影响（ABC、IT之家 1044662 转述彭博社、路透社）。彭博社北京时间 07:47 已报道，今早简报未收录，本期补录
+20 漏洞与勒索 — 韩国教育企业 Woongjin Thinkbig 数据泄露扩大到 16 个系统和服务，涉及儿童个人信息（Chosunbiz）。公司 12 月 19 日更新通知，此前各期未收录
+21 身份与访问 — 索尼承认客服人员可能泄露了 PSN 登录信息，英国 YouTube 博主开启双重验证和通行密钥后账号仍被接管（Notebookcheck、The Verge、IT之家 1044698）。The Verge 北京时间 12 月 19 日早上已报道，此前各期未收录，本期补录
+
+## 保留项
+- 早报 Grok 栏卡片 04、Cursor 栏卡片 05，沿用原序号和原 JSON，未改动。
 
 ## 空栏（徽章“这窗口无新产品/无新进展”）
-OpenAI；英伟达 / NVIDIA；CPU / 服务器；手机与端侧 SoC；存储与网络硬件；群晖 / Synology；语言 / 运行时 / 框架；消费电子。
+行业；Claude / Anthropic；英伟达 / NVIDIA；CPU / 服务器；手机与端侧 SoC；存储与网络硬件；群晖 / Synology；操作系统与桌面；语言 / 运行时 / 框架；开源治理与许可证；开发者工具；隐私与监管；消费电子；大厂平台政策。
 
 ## 未收录
-- 惠普下一代 EliteBook X G3i、ZBook Ultra：Digital Trends、Wccftech 在北京时间 12 月 20 日凌晨报道，但惠普 12 月 9 日至 11 日已经公布这些机型，属于上市前的再次介绍，没有实质新信息。
-- 尼尔·南达辞职、Gemini Helium 发布、Anthropic 扩大研究限制、OpenAI 安全团队调整、OpenAI 与 Etched 合作、《新闻周刊》起诉 OpenAI、Meta Muse Interests 连接器、Govee 漏洞、Grok Build 虚拟 Mac 测试版：此前各期已报。
-- 微软 IIS 漏洞、美国司法部相关报道、Booking.com、艾伯塔省 35 万条数据事件后续、IKEA/Yotpo 后续：此前已报，本窗口无实质新进展。
-- Coinbase/AU10TIX（12 月 18 日）、JYSK（12 月 15 日）、Google Play 内存政策（12 月 9 日）、AMD Zen 7（12 月 4 日）、Dragos 博客（12 月 3 日）、GPT-6.3 Astra 系统卡（12 月 11 日）、36氪“Claude 自动模式”（10 月 23 日旧文）：日期早于窗口。
-- Linux Mint 27、Robinhood 接入 Grok 交易、高通收购 aiMotive、Siri 招聘信息、Kimi K3.2 Flash 爆料、再生内存整机、西数机械硬盘评论、Retro Gamer 事件：不属于本窗口新进展，或重要程度较低、信息未经证实。
+- 特朗普称不把芯片卖给中国“相当荒唐”：当地时间 12 月 18 日讲话，属于此前表态的再次报道。
+- 特斯拉半导体研发工厂预计投资从 30 亿美元升至 80 亿美元：得州政府 12 月 18 日公告，IT之家 08:30 报道，时间较早且不属于英特尔、AMD 产品进展。
+- OpenAI 关于 Codex 科研设计决策和人类监督的研究：12 月 19 日早报已报。
+- Anthropic 限制 Claude 用于预训练研究引发反对：昨天午报已报，本窗口为后续评论。
+- 微软收紧 Windows 驱动签名：今早简报 06 已报，快科技 13:43 为同一事件的再次报道。
+- 国家安全部提示 Optimizely 供应链攻击波及 178 个机构官网：事件发生在 11 月（TechTarget 11 月 17 日报道），属于安全提示。
+- Meta Hologram 虚拟分身：Meta 博客 12 月 18 日称上周已推出。
+- 谷歌搜索翻过第三页要求登录：12 月 17 日谷歌已确认。
+- 韩国加强黑客处罚：12 月 18 日午报已报。
+- Linux Mint 27 替换 GNOME 应用、Linux 7.5 移除 BIOS 内存检测、SDL 3.6 Beta、宏碁董事长谈存储涨价、Cloudflare CEO 谈 AI 网络安全、马来西亚提高网络安全威胁级别、Sleep Country 数据泄露、索尼 PSN 以外的零散泄露：重要程度较低、时间较早或属于观点评论。
+- Perplexity for Mac、马斯克 Grok Bot 用量限制、Shelly、科乐美、意大利律所 Chiomenti、Booking.com、Retro Gamer：早报已报。
 - 公有云厂商及云 IaaS/PaaS 产品新闻、企业协作 / SaaS 套件新闻：按要求不作为专题。
 
 ## 访问问题
-- X 直接读取失败（fxtwitter 403、syndication 429、xcancel 451、nitter 只有落地页）。
-- Google News 部分检索返回 429；The Register RSS、BleepingComputer 页面返回人机验证或 403；Politico 抓取超时；《卫报》页面抓取为空；CNVD 返回 521；36氪常见验证页；Intel 新闻室 403；Shelly 社区、MLQ.ai 返回 Cloudflare 验证；360 安全通报证书过期且首页内容陈旧。
-- IT之家 www 文章页返回 404/500，改用 m.ithome.com 移动页。
-- 身份与访问 15 的两个来源均为 GitHub 官方（更新日志和文档），未找到独立媒体报道。
+- X 未直接读取，Grok 相关动态通过 Google News 和二手报道核对。
+- 路透社原文返回 401，The Register、BleepingComputer、SecurityWeek、The Record 的 RSS 返回验证页或无条目，CNVD 返回 521，36氪 RSS 无条目；改用 ABC、IT之家、Google News 标题等核对。
+- Woongjin Thinkbig 的详细报道只读取到 Chosunbiz（英文版及同一媒体的日文版），BigGo Finance 和《财经日报》只有标题，未能读取原文，独立来源不足。
+- IT之家移动页可以正常读取，www 列表页只显示部分编号。
