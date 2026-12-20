@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeepSeek 更新开源分布式文件系统 3FS，默认分支切换到 vnext，并首次公开 15 页系统论文，披露其训练和推理集群的存储规模 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">行业</div>
+    <h1>DeepSeek 更新开源分布式文件系统 3FS，默认分支切换到 vnext，并首次公开 15 页系统论文，披露其训练和推理集群的存储规模</h1>
+    <p class="lede">DeepSeek 更新 2025 年开源的 3FS，并用一篇系统论文说明其大模型训练和推理背后的存储基础设施。</p>
+    <div class="meta">
+      <span>2026-12-20</span>
+      <span class="dot"></span>
+      <span>行业</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>IT之家 12 月 19 日报道，深度求索（DeepSeek）于 12 月 18 日更新自研开源分布式文件系统 3FS（Fire-Flyer File System），并把 GitHub 默认分支切换到 vnext。3FS 于 2025 年 2 月首次开源。此次更新面向数据清洗、训练和在线推理等环节，同时发布了一份 15 页的系统论文。</p>
+<p>Pandaily 报道，vnext 分支以 MIT 许可证开源。与最初的开源版本相比，vnext 主要增加了两项设计：一是支持纠删码，用数据切片加少量校验块取代保存多份完整副本的做法，从而减少硬盘占用；二是新增专用的 KV 缓存客户端，不再把缓存条目当作普通文件处理，而是通过数据块接口直接访问存储服务器。</p>
+<p>论文披露了 DeepSeek 基础设施的规模。DeepSeek 的推理和训练集群每天服务超过 100 万亿 Token，多套 3FS 部署合计存储约 1 EiB 数据，约合 115 万 TB。对于长上下文推理缓存，DeepSeek 没有依赖易失性内存，而是用一套由 300 台固态硬盘服务器组成、容量约 100 PiB 的专用 3FS 集群存放 KV 缓存。</p>
+<p>根据论文给出的三天生产环境测量数据，这套 KV 缓存集群的平均聚合读取带宽为 6.3 TiB/s，峰值达到 10.8 TiB/s；写入流量平均为 530 GiB/s，峰值 858 GiB/s。单个请求的读取延迟中位数为 14.7 毫秒。</p>
+<p>缓存命中率方面，DeepSeek-V4-Flash 的平均命中率约为 95.0%，DeepSeek-V4-Pro 约为 97.6%。缓存保留时间的下限，API 调用至少为 2.7 天，聊天会话至少为 7.7 天。论文指出，超过 10% 的抽样对话上下文超过 15 万 Token，这也是把缓存放到大容量存储上的原因之一。</p>
+<p>论文还从成本角度解释了提高命中率的意义。在缓存命中的输入 Token 价格远低于重新计算的定价方式下，DeepSeek 测算，把命中率从 95% 提高到 99%，可以为用户再节省约 57% 的输入成本。生产环境中的 KV 缓存数据块采用 10+2 纠删码方案，在存储效率和可靠性之间取平衡，硬盘利用率保持在 95% 以上。</p>
+<p>IT之家也指出了这套设计的取舍：为了获得高吞吐，3FS 牺牲了单次小规模读写的低延迟，也不适合频繁增删海量小文件。</p>
+<p>对关注大模型推理成本的开发者来说，这篇论文的价值在于公开了一线厂商如何用固态硬盘存储承接长上下文和智能体场景下的缓存需求。3FS 项目代码和论文均可在 GitHub 上获取。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：DeepSeek 12 月 18 日更新 3FS 并把默认分支切换到 vnext，同时公开 15 页系统论文。</li><li>多方一致：vnext 引入纠删码和专用 KV 缓存客户端。</li><li>多方一致：论文披露日均服务超过 100 万亿 Token，KV 缓存集群由 300 台固态硬盘服务器组成。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener">DeepSeek 3FS GitHub 仓库</a><span class="role">官方</span></li>
+        <li><a href="https://m.ithome.com/html/1044502.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper" target="_blank" rel="noopener">Pandaily</a><span class="role">次要</span></li>
+        <li><a href="https://github.com/deepseek-ai/3FS/blob/vnext/docs/3fs_paper.pdf" target="_blank" rel="noopener">3FS 系统论文 PDF</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

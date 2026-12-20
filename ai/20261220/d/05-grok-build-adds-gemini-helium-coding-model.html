@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grok Build（原 Cursor）接入谷歌 Gemini Helium 编程模型，价格为每百万输入 Token 1.50 美元、每百万输出 Token 7.50 美元 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Cursor</div>
+    <h1>Grok Build（原 Cursor）接入谷歌 Gemini Helium 编程模型，价格为每百万输入 Token 1.50 美元、每百万输出 Token 7.50 美元</h1>
+    <p class="lede">Grok Build 为开发者增加了谷歌的轻量模型 Gemini Helium，定价与谷歌标准 API 一致。</p>
+    <div class="meta">
+      <span>2026-12-20</span>
+      <span class="dot"></span>
+      <span>Cursor</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>TeslaNorth 12 月 19 日报道，Grok Build 已接入谷歌的 Gemini Helium 编程模型。Grok Build 团队在 X 上写道：“Gemini Helium is now available in Grok Build.”TeslaNorth 称，接入时间为 12 月 18 日。</p>
+<p>Grok Build 是 Cursor 更名后的名称。此次更新为开发者在编程工具中增加了一个模型选项，适合发起大量请求的编程任务。</p>
+<p>价格方面，Gemini Helium 在 Grok Build 中的定价为每百万输入 Token 1.50 美元、每百万输出 Token 7.50 美元，与谷歌标准 API 列出的价格相同。</p>
+<p>谷歌推出 Gemini Helium 时，把它定位为面向高并发场景、成本更低的轻量模型，此前各期简报已报道这一发布。TeslaNorth 提到，谷歌设计 Helium 是为了处理修复代码、运行测试这类高频任务，通过谷歌 API 一次最多可接收 100 万 Token。不过，Grok Build 没有说明是否向用户开放这一完整的上下文长度。</p>
+<p>谷歌表示，Helium 在默认设置下，在一项智能基准测试中可以达到 Gemini Hydrogen 的最高成绩，同时输出 Token 用量减少 40% 以上。</p>
+<p>TeslaNorth 还特别区分了这次更新与此前的另一项功能：接入 Helium 是增加一个可用模型，与让 Grok Build 智能体在虚拟 Mac 上通过 Xcode 构建和测试 iPhone 应用的云端 Mac 测试版不是一回事。后者已在 12 月 19 日的简报中报道。</p>
+<p>此前各期简报报道了 Gemini Helium 的发布，以及 Grok Build 云端智能体的 macOS 虚拟机测试版，但没有收录 Grok Build 接入 Helium 这件事，因此本期补录。</p>
+<p>从使用场景看，Helium 的定位是高并发、低成本，适合需要频繁调用模型的编程流程。对 Grok Build 用户来说，在按 Token 计费的模式下，单价较低的模型可以用于批量修改、代码检查和测试修复等任务，而把更强的模型留给复杂问题。</p>
+<p>价格方面需要注意，以上是按量计费的 API 价格，实际花费取决于任务长度和调用次数。Grok Build 是否对 Helium 设置了与其他模型不同的用量限制，官方公告没有说明。</p>
+<p>对使用 Grok Build 的开发者来说，多一个按量计费、单价较低的模型选项，意味着在批量修改代码、反复运行测试等场景下可以更灵活地控制成本。Grok Build 官方更新日志页面目前显示的最新条目仍为 12 月 7 日，这次模型接入是通过 X 发布的。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>来源一致：Grok Build 团队在 X 上宣布 Gemini Helium 已可用于 Grok Build。</li><li>来源一致：定价为每百万输入 Token 1.50 美元、每百万输出 Token 7.50 美元，与谷歌标准 API 相同。</li><li>未确认：Grok Build 中是否开放 Helium 最高 100 万 Token 的上下文长度。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://teslanorth.com/2026/12/19/grok-build-gemini-helium-pricing/" target="_blank" rel="noopener">TeslaNorth</a><span class="role">主来源</span></li>
+        <li><a href="https://cursor.com/changelog" target="_blank" rel="noopener">Grok Build 官方更新日志</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
