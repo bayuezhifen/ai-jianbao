@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GLP-NAS 每周简报 · 12月7–13日</title>
+<title>GLP-NAS 每周简报 · 12月7日–12月13日</title>
 <style>
   :root {
     color-scheme: light;
@@ -67,11 +67,6 @@
   .card ul { margin: .35rem 0 0; padding-left: 1.1rem; color: #3f3a36; font-size: .9rem; }
   .card li { margin: .15rem 0; }
   code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .86em; }
-  .barrow { display: grid; grid-template-columns: 7.2rem 1fr 3.6rem; gap: .45rem; align-items: center; margin: .32rem 0; font-size: .82rem; }
-  .barlab { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .bartrack { height: 8px; background: #efe9de; border-radius: 99px; overflow: hidden; }
-  .barfill { display: block; height: 100%; background: #c2410c; border-radius: 99px; }
-  .barn { text-align: right; color: var(--ink); font-variant-numeric: tabular-nums; }
   .note { margin: 0; color: var(--muted); font-size: .92rem; }
   footer { margin-top: 1.75rem; color: var(--quiet); font-size: .78rem; }
 </style>
@@ -80,152 +75,52 @@
   <div class="wrap">
     <header>
       <div class="when">
-        <span>2026-12-14</span>
+        <span>2026-12-21</span>
         <span class="dot"></span>
-        <span>周一 09:13</span>
+        <span>周一 08:21</span>
         <span class="dot"></span>
         <span>上海</span>
       </div>
       <h1>GLP-NAS 每周简报</h1>
-      <p class="sub">统计窗口 2026-12-07 00:00 — 2026-12-13 23:59 · 只读 · 归档 ZIP + live 库 7 天无缺日</p>
+      <p class="sub">统计窗口 2026-12-14 00:00 — 2026-12-20 23:59 · 只读 · <strong>数据缺口</strong></p>
     </header>
 
     <div class="kpis">
-      <div class="kpi"><div class="n">30,517</div><div class="l">新增文件</div><div class="hint">去掉 Office 锁后 24,395</div></div>
-      <div class="kpi"><div class="n">1,764</div><div class="l">文件编辑</div><div class="hint">已有文件 384 + 再次保存 1,380</div></div>
-      <div class="kpi"><div class="n">105</div><div class="l">活跃账户</div><div class="hint">xfer 102 ∪ CON 103</div></div>
-      <div class="kpi"><div class="n">0</div><div class="l">失败登录</div><div class="hint">connection_log 无失败条目</div></div>
+      <div class="kpi"><div class="n">—</div><div class="l">新增文件</div><div class="hint">未拉取</div></div>
+      <div class="kpi"><div class="n">—</div><div class="l">文件编辑</div><div class="hint">未拉取</div></div>
+      <div class="kpi"><div class="n">—</div><div class="l">活跃账户</div><div class="hint">未拉取</div></div>
+      <div class="kpi"><div class="n">—</div><div class="l">失败登录</div><div class="hint">未拉取</div></div>
     </div>
 
-    <div class="sec"><h2>用量</h2><span class="badge">273,389 次文件操作</span></div>
-
+    <div class="sec"><h2>用量</h2><span class="badge warn">无数据</span></div>
     <article class="card">
-      <h3>周三最忙，周日明显回落</h3>
-      <p>最忙是 周三 12-09（60,105），次之是 周五 12-11（50,112）、周一 12-07（49,489）；周六 26,441，周日 1,055。本窗口为周一至周日。</p>
-      <div class="barrow">
-        <span class="barlab">12-07 · 周一</span>
-        <span class="bartrack"><span class="barfill" style="width:82.3%"></span></span>
-        <span class="barn">49,489</span>
-      </div>
-      <div class="barrow">
-        <span class="barlab">12-08 · 周二</span>
-        <span class="bartrack"><span class="barfill" style="width:70.7%"></span></span>
-        <span class="barn">42,465</span>
-      </div>
-      <div class="barrow">
-        <span class="barlab">12-09 · 周三</span>
-        <span class="bartrack"><span class="barfill" style="width:100.0%"></span></span>
-        <span class="barn">60,105</span>
-      </div>
-      <div class="barrow">
-        <span class="barlab">12-10 · 周四</span>
-        <span class="bartrack"><span class="barfill" style="width:72.7%"></span></span>
-        <span class="barn">43,722</span>
-      </div>
-      <div class="barrow">
-        <span class="barlab">12-11 · 周五</span>
-        <span class="bartrack"><span class="barfill" style="width:83.4%"></span></span>
-        <span class="barn">50,112</span>
-      </div>
-      <div class="barrow">
-        <span class="barlab">12-12 · 周六</span>
-        <span class="bartrack"><span class="barfill" style="width:44.0%"></span></span>
-        <span class="barn">26,441</span>
-      </div>
-      <div class="barrow">
-        <span class="barlab">12-13 · 周日</span>
-        <span class="bartrack"><span class="barfill" style="width:1.8%"></span></span>
-        <span class="barn">1,055</span>
-      </div>
+      <h3>Windows / 桌面客户端未连通</h3>
+      <p>已注册的 Windows 机器（当前列表名 ThinkBook-Wu）当前 <code>connected=false</code>。本计算机探测 <code>http://192.168.1.50:8500</code> 超时。File Station / Log Center 只读拉取需经用户 Windows，按约定不编造 create / write / 日直方图数字。</p>
+    </article>
+    <article class="card">
+      <h3>缺什么</h3>
+      <p>新增文件按 <code>transfer_log</code> 的 create 且 <code>isdir=0</code>。编辑按 2026-11-16 起的口径：非本周新建文件的 write，以及本周新建文件在首次 write 之后的后续 write；排除 Office <code>~$</code> 锁文件、Windows <code>Thumbs.db</code>、以及 <code>.tmp</code> / <code>.temp</code> / <code>.crdownload</code>。首次 write 视为初始写入，不计入编辑。原始 write 次数仍留在事件直方图。本周日志未取到，上述数字全部缺失。</p>
     </article>
 
+    <div class="sec"><h2>账户</h2><span class="badge warn">无数据</span></div>
     <article class="card">
-      <h3>编辑按新口径，不含新建时的第一次写入</h3>
-      <p>新增仍是 create 文件 30,517（其中 Office <code>~$</code> 锁 6,122，去掉锁后 24,395）。日志里原始 write 30,578 次，但其中大部分是新建空文件后紧跟着的首写，不计入编辑。编辑改为已有文件写入 384 次，加上新建后再次保存 1,380 次，合计 1,764，涉及 1,186 个文件；已排除锁文件、Thumbs.db 和临时文件。</p>
+      <h3>活跃账户与 Top 操作者未统计</h3>
+      <p><code>transfer_log</code> ∪ <code>connection_log</code> 未取到。无 Synology MCP；无可用的本周 xfer 本地缓存。</p>
     </article>
 
+    <div class="sec"><h2>安全</h2><span class="badge warn">未检查</span></div>
     <article class="card">
-      <h3>最忙共享</h3>
-      <p>质量保证部-QA组 56,999、环境影响部-水生组 56,734、home 36,286。</p>
-      <div class="barrow">
-        <span class="barlab">质量保证部-QA组</span>
-        <span class="bartrack"><span class="barfill" style="width:100.0%"></span></span>
-        <span class="barn">56,999</span>
-      </div>
-      <div class="barrow">
-        <span class="barlab">环境影响部-水生组</span>
-        <span class="bartrack"><span class="barfill" style="width:99.5%"></span></span>
-        <span class="barn">56,734</span>
-      </div>
-      <div class="barrow">
-        <span class="barlab">home</span>
-        <span class="bartrack"><span class="barfill" style="width:63.7%"></span></span>
-        <span class="barn">36,286</span>
-      </div>
-      <div class="barrow">
-        <span class="barlab">OECD</span>
-        <span class="bartrack"><span class="barfill" style="width:49.3%"></span></span>
-        <span class="barn">28,120</span>
-      </div>
-      <div class="barrow">
-        <span class="barlab">环境影响部-陆生组</span>
-        <span class="bartrack"><span class="barfill" style="width:40.0%"></span></span>
-        <span class="barn">22,813</span>
-      </div>
-      <p style="margin-top:.55rem">深层文件夹：环境影响部-水生组/1-分析电子版数据、质量保证部-QA组/环境项目报告、OECD/1.study。</p>
+      <h3>失败登录与现会话未读</h3>
+      <p>未调用 <code>SYNO.Core.CurrentConnection</code>、失败登录日志或 Security Advisor 日报。不沿用上周数字冒充本周。</p>
+    </article>
+    <article class="card">
+      <h3>SMB / 配置口径提醒（未现场复核）</h3>
+      <p>若补跑：只报 <code>SYNO.Core.FileServ.SMB.get</code> 具名键（如 <code>enable_ntlmv1_auth</code>、<code>smb_min_protocol</code>、<code>smb_max_protocol</code>）。用户已确认界面 min SMB2 / max SMB3，<strong>不要把 API.Info 的 min/max 或数字 1 说成 SMB1</strong>。</p>
     </article>
 
-    <div class="sec"><h2>账户</h2><span class="badge">Top weiyan 17,432、dengxuemei 16,418、weijufen 13,974</span></div>
+    <p class="note">缺口原因：Grok Bot 桌面客户端 / ThinkBook-Wu 未连接；NAS 只读拉取需经用户 Windows。补连后可重跑窗口 12/14–12/20。</p>
 
-    <article class="card">
-      <h3>Top 10 文件操作账户</h3>
-      <p>transfer_log 102 人 ∪ connection_log 103 人 = 活跃 105。独立客户端 IP 124。</p>
-      <ul>
-        <li>weiyan · 17,432（create 2,809 / write 2,786）</li>
-        <li>dengxuemei · 16,418（create 2,496 / write 2,415）</li>
-        <li>weijufen · 13,974（create 1,679 / write 1,772）</li>
-        <li>zhoujunyu · 12,589（create 158 / write 162）</li>
-        <li>lingbiao · 8,967（create 2,821 / write 2,822）</li>
-        <li>liyun · 8,654（create 672 / write 672）</li>
-        <li>cailong · 7,891（create 25 / write 27）</li>
-        <li>huangminghui · 7,525（create 693 / write 684）</li>
-        <li>liuhuayan · 6,929（create 787 / write 784）</li>
-        <li>huangyuehua · 5,711（create 988 / write 988）</li>
-      </ul>
-    </article>
-
-    <div class="sec"><h2>安全</h2><span class="badge ok">失败登录 0</span></div>
-
-    <article class="card">
-      <h3>本周无失败登录</h3>
-      <p>connection_log 本周仅有 share access 与成功 DSM/SSH 登录，无 fail/OTP/密码错误。成功登录类 59 条。</p>
-    </article>
-
-    <article class="card">
-      <h3>现会话与协议</h3>
-      <p><code>SYNO.Core.CurrentConnection</code>：guest=0，admin=0。类型 {'SMB3': 53, 'HTTP/HTTPS': 28, 'SMB3, signing': 6, 'SMB2.1': 1}（无 SMB1）。WAN 1 条均为 wuxiangwei（DS finder）。</p>
-      <p style="margin-top:.45rem">SMB 具名键 <code>SYNO.Core.FileServ.SMB.get</code>：<code>enable_ntlmv1_auth=True</code>；<code>smb_min_protocol=1</code>，<code>smb_max_protocol=3</code>。界面 min SMB2 / max SMB3，不把 API 数字 1 说成 SMB1。</p>
-    </article>
-
-    <article class="card">
-      <h3>QuickConnect / OTP / 分享 / 快照</h3>
-      <ul>
-        <li>QuickConnect <code>enabled=False</code>，alias <code>SPRGLP-NAS</code>，domain <code>quickconnect.cn</code>；UPnP <code>enabled=True</code>。</li>
-        <li>OTP 强制策略本次接口返回为空，未重新确认。</li>
-        <li>DSM Web：<code>http_port=8500</code>，<code>enable_https=True</code>，<code>enable_https_redirect=False</code>。</li>
-        <li>分享链接 13 条中 12 条无密码；仍 valid 无密码：<code>/质量保证部/主计划表</code>、<code>/home/Home2024Retail.zip</code>、<code>/home/20241138 28%丙硫菌唑·啶氧菌酯悬浮剂-20251021已发-待委托方反馈.zip</code>、<code>/home/软件/spss25.zip</code>、<code>/home/屏幕录制 2026-06-30 163303.mp4</code>、<code>/home/SW_DVD5_Office_Professional_Plus_2016_64Bit_ChnSimp_MLF_X20-42426.zip</code>、<code>/行政管理部/欢迎词PPT模版</code>、<code>/home/TRAE_CN-Setup-x64.exe</code>、<code>/home/李瑞喆交接资料</code>。</li>
-        <li>快照：27 共享里仅 <code>环境影响部-总目录</code> 178 份，其余 0。</li>
-        <li>勒索痕迹：加密后缀 0、勒索信文件名 0。</li>
-        <li>SA 日报 <code>1797177601-20261213.html</code>；升级检查 <code>update.available=false</code>。</li>
-      </ul>
-    </article>
-
-    <article class="card">
-      <h3>口径</h3>
-      <p class="note">按 <code>transfer_log</code> 行计数。数据来自归档 <code>2026-11-25_2026-12-12_LOCAL.ZIP</code>（12-07 至 12-12 09:39）与 live 库（12-12 09:39 至 12-13），跨段重复 0。编辑口径沿用 11 月 16 日定义：不含新建后的第一次 write，并去掉 Office <code>~$</code>、Thumbs.db、临时文件。本页替换早上的数据缺口页。</p>
-    </article>
-
-    <footer>NAS管家 · 每周一发出 · Asia/Shanghai</footer>
+    <footer>NAS管家 · 每周一发出 · 本周为缺口页</footer>
   </div>
 </body>
 </html>
