@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rust 1.101 发布：支持按函数指定优化策略，Cargo 新增 trim-paths 以减少路径信息泄露 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">语言 / 运行时 / 框架</div>
+    <h1>Rust 1.101 发布：支持按函数指定优化策略，Cargo 新增 trim-paths 以减少路径信息泄露</h1>
+    <p class="lede">Rust 团队在圣诞前夜发布 1.101.0。这一版让开发者可以按函数选择优化方向，并让 Cargo 能够清除构建产物里的绝对路径。</p>
+    <div class="meta">
+      <span>2026-12-25</span>
+      <span class="dot"></span>
+      <span>语言 / 运行时 / 框架</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Rust 发布团队 12 月 24 日宣布推出 Rust 1.101.0。已经通过 rustup 安装 Rust 的用户，可以用 rustup update stable 升级。Phoronix 同日报道了这一版本，重点提到按函数配置优化策略。</p>
+<p>1.101.0 稳定了函数级的优化控制。开发者可以给函数加上 #[optimize(size)]、#[optimize(speed)] 或 #[optimize(none)]。官方说明，这些属性目前只影响开启优化的构建；如果优化被关闭，也就是使用 -C opt-level=0 时，它们不起作用。它们也和大多数优化相关的属性一样，只是给编译器的提示，语言本身不保证某一种结果。例如，标记为追求速度的函数，有时反而可能比标记为缩小体积的同一函数更小。</p>
+<p>按官方举例，#[optimize(size)] 适合在性能敏感的程序里处理很少被调用的函数，即使整个程序按速度优化，这个函数也会尽量缩小代码体积。#[optimize(speed)] 适合在整体受体积限制的情况下，加快非常频繁调用的函数。#[optimize(none)] 则尽量不对单个函数做优化，方便调试这一函数，同时不拖慢程序的其余部分。</p>
+<p>Cargo 方面，1.101 增加了 build.profile，用来选择大多数构建命令的默认配置，以及 install.profile，用于 cargo install。官方表示，团队正在探索让 dev 配置构建得更快，例如默认生成更少的调试信息。如果依赖调试器，可以在 .cargo/config.toml 中把 build.profile 设为 debug，以便在后续调整 dev 配置时保留完整的调试支持。</p>
+<p>另一项变化是 Cargo 的 trim-paths。官方写道，在第一次有人提出这一需求近十年之后，Cargo 现在可以清理构建产物中的绝对路径。这些路径可能泄露用户名或主目录等信息，也会妨碍可复现构建。1.101 稳定了 RFC 3127 中的 trim-paths 配置。例如，可以在 release 配置中写 trim-paths = "object"。官方正在考虑在未来版本中，把 "object" 设为部分内置配置的默认值。</p>
+<p>获取 git 依赖时，如果系统安装了 git 命令行，Cargo 现在会默认使用它；没有安装时，再退回内置的 git 支持。这样拉取依赖时能更多地遵循用户已有的 git 配置，例如 SSH 配置和认证方式。Cargo 计划在未来版本中要求使用 git 来获取 git 依赖。如果新的默认行为带来问题，可以暂时通过 net.git-fetch-with-cli=false 切回原来的方式。</p>
+<p>这一版还加入了 SyncView 包装类型。它用于处理带有内部可变性的类型：在确实拥有独占访问时，才允许访问那些本身不满足 Sync 的字段，从而在某些场景下避免原子操作或互斥锁的运行时开销。整体来看，1.101 的变化集中在编译优化的粒度、构建配置和构建产物的隐私与可复现性上。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：Rust 官方博客与 Phoronix 均确认 12 月 24 日发布 1.101.0，并列出按函数优化属性、Cargo 默认配置和 trim-paths。</li><li>细节补充：官方博客补充了 git 命令行获取依赖的默认变化、SyncView，以及这些优化属性只在开启优化时生效。</li><li>待确认：trim-paths 是否会在后续版本成为部分配置的默认值，官方只说正在考虑。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0" target="_blank" rel="noopener">Rust 官方博客</a><span class="role">主来源</span></li>
+        <li><a href="https://phoronix.com/news/Rust-1.101" target="_blank" rel="noopener">Phoronix</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

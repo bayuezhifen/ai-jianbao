@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深开鸿发布 KaihongOS 桌面版（x86）6.1，支持物理机安装，应用市场第三方原生应用超过 100 款 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面（Windows、macOS、Linux 发行）</div>
+    <h1>深开鸿发布 KaihongOS 桌面版（x86）6.1，支持物理机安装，应用市场第三方原生应用超过 100 款</h1>
+    <p class="lede">深开鸿发布基于 OpenHarmony 6.1 LTS 的桌面版操作系统，可以直接安装到常见的 Intel 和 AMD 电脑上，并扩充了桌面应用。</p>
+    <div class="meta">
+      <span>2026-12-25</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面（Windows、macOS、Linux 发行）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>深开鸿 12 月 24 日发布 KaihongOS 桌面版（x86）6.1，版本号为 V6.1.2.00，基于 OpenHarmony 6.1 LTS。IT之家报道称，这一版本支持在物理机上安装，适配 Intel 酷睿 2 代至 14 代处理器，以及 AMD 锐龙等常见 x86 平台。</p>
+<p>此前不少基于 OpenHarmony 的桌面系统主要面向开发板、虚拟机或特定硬件。这次明确支持物理机安装，意味着用户可以把系统直接装到普通电脑上使用，而不必依赖虚拟机。对希望尝试国产桌面操作系统的个人和机构来说，硬件门槛有所降低。</p>
+<p>应用方面，报道称 KaihongOS 桌面版应用市场已有超过 100 款第三方原生应用，并支持微信、QQ、WPS、Chrome、飞书、钉钉等主流应用。桌面系统能否日常使用，很大程度上取决于办公、通讯和浏览器是否齐全。这些应用的加入，是这一版本面向实际办公场景的重要信号。</p>
+<p>新浪科技转载的 IT之家报道同样写到，深开鸿发布 KaihongOS 桌面版（x86）6.1，基于 OpenHarmony 6.1 LTS，支持物理机安装。两篇报道的发布时间都在 12 月 24 日下午，属于本简报覆盖窗口内的新发布。</p>
+<p>KaihongOS 是深开鸿基于 OpenHarmony 打造的操作系统发行版，此前更多出现在行业和物联网场景。桌面版 6.1 把目标扩展到 x86 个人电脑，与 Windows、macOS 和主流 Linux 发行版形成对照。不过，驱动兼容性、外设支持和长期更新节奏，仍需要实际安装后才能判断。</p>
+<p>目前报道没有详细列出安装镜像的下载方式、最低硬件配置和商业授权条件。后续可以关注深开鸿是否公布兼容硬件清单，以及原生应用数量和办公软件体验的后续更新。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：IT之家与新浪转载稿均报道深开鸿发布 KaihongOS 桌面版（x86）6.1，版本号 V6.1.2.00，基于 OpenHarmony 6.1 LTS，支持物理机安装。</li><li>细节补充：IT之家列出了 Intel 酷睿 2 代至 14 代、AMD 锐龙等适配范围，以及应用市场超过 100 款第三方原生应用和主流办公通讯软件支持。</li><li>待确认：最低配置、下载渠道和授权方式，已读报道未完整说明。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/047/122.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://finance.sina.com.cn/tech/digi/2026-12-24/doc-inkffsms1268533.shtml" target="_blank" rel="noopener">新浪科技（转 IT之家）</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高速链接器 Mold 3.1 发布，新增 macOS 与 Windows 测试版支持，链接 Chromium 比 lld-link 快 4 至 5 倍 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">开发者工具（IDE、CI、包管理，Cursor 以外）</div>
+    <h1>高速链接器 Mold 3.1 发布，新增 macOS 与 Windows 测试版支持，链接 Chromium 比 lld-link 快 4 至 5 倍</h1>
+    <p class="lede">用 Rust 重写的高速链接器 Mold 发布 3.1，第一次提供 macOS 和 Windows 支持。作者给出的对比显示，它在这两个平台上链接大型程序时明显快于现有链接器。</p>
+    <div class="meta">
+      <span>2026-12-25</span>
+      <span class="dot"></span>
+      <span>开发者工具（IDE、CI、包管理，Cursor 以外）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Mold 作者 Rui Ueyama 于 12 月 24 日在 GitHub 发布 Mold 3.1.0。Phoronix 同日报道，这一版的重点是为 macOS 和 Windows 提供测试版支持，补上此前主要面向 Linux 及其他 ELF 系统的空白。Phoronix 称，Mold 3 是用 Rust 重写的高性能链接器。</p>
+<p>发布说明写道，除了 Linux 和其他基于 ELF 的系统，Mold 现在可以为 macOS（ARM64 和 x86-64）以及 Windows（x86-64）链接程序。这两个平台上的链接器已经能够构建 Chromium、Clang 这类大型真实项目，但由于是首次发布，作者仍将其视为测试版。它们不影响原有的 ELF 链接器。</p>
+<p>作者给出的性能对比是：在 macOS 上链接 Chromium 时，Mold 比苹果的 ld 快 1.7 倍；在 Windows 上链接 Chromium 时，比 LLVM 的 lld-link 快 4 至 5 倍；链接 Godot 时，比微软的 link.exe 快 4.5 倍。在 macOS 上使用时，可以向 clang 传入 -fuse-ld=mold。在 Windows 上，则用 mold-link.exe 和 mold-lib.exe 分别替代微软的 link.exe 和 lib.exe。</p>
+<p>3.1 还新增了 --compact-debug 选项。它用额外的链接时间换取更小的调试信息：丢弃最终输出中不存在的函数的调试记录，并把剩下的记录重新编码成更小的形式。发布说明称，未压缩调试信息的体积在 Godot 上减少 33%，Clang 上减少 31%，Firefox 上减少 18%。</p>
+<p>其他变化包括：ARM64 的分支目标识别、指针认证和控制流保护等特性得到支持；链接脚本可以用 PROVIDE 和 PROVIDE_HIDDEN 定义符号；如果输出文件含有既可写又可执行的段，Mold 会像 GNU ld 一样发出警告。链接时优化现在也能处理 Clang 用 -ffat-lto-objects 生成的目标文件。Mold 还上架了 crates.io，可以用 cargo install mold 安装。</p>
+<p>构建方面，mold-wrapper.so 现在嵌入 mold 可执行文件，不必再单独安装。Mold 改用 zlib-rs 替代 zlib。捆绑的 mimalloc 更新到 3.7.2，发布说明称，在链接 Chrome、Clang 和 Firefox 的发布构建时，峰值内存占用降低了 8% 至 14%。此外还修复了链接 Chrome 等大型程序时偶发崩溃、符号版本处理等问题。</p>
+<p>对在 macOS 或 Windows 上开发大型 C/C++ 项目的团队来说，链接时间往往是增量构建的瓶颈。3.1 把 Mold 的速度优势带到这两个平台，但作者明确标注为测试版，正式用于生产构建前仍需验证兼容性。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：GitHub 发布说明与 Phoronix 均确认 Mold 3.1 于 12 月 24 日发布，新增 macOS 与 Windows 测试版支持，并给出相同的速度对比。</li><li>细节补充：发布说明补充了支持的架构、使用方式、--compact-debug 的体积降幅，以及内存占用下降等改动。</li><li>待确认：速度数字来自作者自己的测试，第三方尚未公布独立复测。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://github.com/rui314/mold/releases/tag/v3.1.0" target="_blank" rel="noopener">GitHub：mold 3.1.0 发布页</a><span class="role">主来源</span></li>
+        <li><a href="https://phoronix.com/news/Mold-3.1-Linker" target="_blank" rel="noopener">Phoronix</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

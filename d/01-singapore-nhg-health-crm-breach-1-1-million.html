@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新加坡 NHG Health 客户管理系统遭入侵，约 110 万人个人信息被访问，卫生部长怀疑是借助 AI 工具的机会型攻击 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">行业</div>
+    <h1>新加坡 NHG Health 客户管理系统遭入侵，约 110 万人个人信息被访问，卫生部长怀疑是借助 AI 工具的机会型攻击</h1>
+    <p class="lede">新加坡公共医疗集团 NHG Health 的客户关系管理系统在 8 月至 9 月间三次被未经授权访问，约 110 万人的个人信息可能被看到。事件 12 月 22 日才被发现，圣诞前夕对外公布。</p>
+    <div class="meta">
+      <span>2026-12-25</span>
+      <span class="dot"></span>
+      <span>行业</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>新加坡公共医疗集团 NHG Health 与卫生部全资机构 Synapxe 12 月 24 日发布联合声明，通报一起数据泄露事件。相关部门 12 月 22 日在排查网络安全威胁时发现异常，随后翻查历史日志，确认攻击者曾在 2026 年 8 月至 9 月间三次未经授权访问 NHG Health 的客户关系管理（CRM）系统。约 110 万人的个人信息可能被访问。</p>
+<p>NHG Health 负责新加坡中部和北部的公立医疗，旗下有综合诊疗所、陈笃生医院、邱德拔医院、兀兰医院和义顺社区医院等。被访问的信息用于日常运营和行政事务，包括姓名、联系方式、新加坡身份证号码（NRIC）、年龄，以及慢性疾病的行政管理代码。两家机构强调，患者病历、信用卡和银行资料存放在另外的系统里，没有被访问；出事的系统托管在外部云环境中，与新加坡的关键医疗系统和病历系统在物理上分开。</p>
+<p>新加坡卫生部长王乙康当天在 Facebook 发文说，目前没有证据显示数据被篡改、损坏、下载或外传，也没有收到勒索要求。他认为，这说明这可能又是一次借助 AI 工具利用漏洞的机会型攻击。他还说，初步调查没有发现新加坡保健服务集团（SingHealth）和国立大学医学组织（NUHS）的 CRM 系统遭到类似入侵。</p>
+<p>关于入侵路径，王乙康说，出事的系统带有一个面向互联网的反馈调查应用，NHG Health 用它处理与患者和居民之间的行政往来，入侵正是通过这个应用进入 CRM 系统的。他提到涉及的供应商包括 NTT、Avanade、微软、Sitecore、Vercel 等。联合声明称，攻击者滥用了一个会话密钥，导致其访问行为更难与正常访问区分开，具体原因和入侵方式仍在调查。受影响的账号已被立即停用，客户体验调查也已下线。</p>
+<p>王乙康说，他一直担心的事情还是发生了。他指出，医疗等公共服务有大量相互连接的 IT 系统，而在 AI 驱动、机器速度的攻击面前，攻守双方的力量差距变得十分明显。他还说，搭起一道防线可能需要多方花几个月协作，但如今一名攻击者借助普通人也能用到的强大 AI 工具，就可能突破这道防线。卫生部计划提高安全更新的频率，并已开始用 AI 做渗透测试。</p>
+<p>事件已上报新加坡网络安全局（CSA）、个人资料保护委员会（PDPC）和警方。两家机构提醒公众警惕身份冒用和钓鱼，不要点击可疑链接，也不要透露密码或一次性验证码；如果接到自称来自 NHG Health 或政府机构的意外来电、邮件或消息，应通过官方网站上的联系方式核实对方身份。新加坡网络安全局 12 月 23 日刚因疑似由 AI 推动的攻击激增，上调了全国网络威胁警戒级别。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：《海峡时报》、香港《南华早报》转载的路透社报道和 IT之家均确认，受影响人数约 110 万人，入侵发生在 8 月至 9 月，12 月 22 日被发现，涉及姓名、联系方式、身份证号、年龄和慢性病行政管理代码。</li><li>细节补充：《海峡时报》补充了王乙康关于入侵经由反馈调查应用进入、涉及多家供应商的说法，以及该应用 6 月启用、10 月例行安全更新后未再发现入侵的时间线。</li><li>待确认：会话密钥被滥用的具体方式、攻击者身份，以及“借助 AI 工具”目前仍是卫生部长的推测，官方尚未给出定论。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.straitstimes.com/singapore/personal-info-of-1-1m-people-accessed-in-cyberbreach-of-nhg-healths-customer-management-system" target="_blank" rel="noopener">The Straits Times（联合早报英文版）</a><span class="role">主来源</span></li>
+        <li><a href="https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed" target="_blank" rel="noopener">South China Morning Post（转载 Reuters）</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/047/257.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

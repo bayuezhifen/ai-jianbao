@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PaperCut 预警：联网的 NG/MF 打印管理服务器正遭 AI 生成的多步骤攻击，修复版定于 12 月 29 日发布 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索（CVE、大规模攻击）</div>
+    <h1>PaperCut 预警：联网的 NG/MF 打印管理服务器正遭 AI 生成的多步骤攻击，修复版定于 12 月 29 日发布</h1>
+    <p class="lede">打印管理软件厂商 PaperCut 提前通知客户，可从互联网访问的 NG/MF 服务器正被定向利用。修复版本要到 12 月 29 日才发布，厂商建议在此之前先切断公网访问。</p>
+    <div class="meta">
+      <span>2026-12-25</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索（CVE、大规模攻击）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>PaperCut 发布预先通知，页面最后更新于 2026 年 12 月 24 日。通知说，公司将在 2026 年 12 月 29 日星期二上午 10:00（澳大利亚东部夏令时间，即协调世界时 12 月 28 日星期一 23:00）发布以安全修复为主的 PaperCut NG/MF 26.0.8 和 25.0.15。换算成北京时间，是 12 月 29 日星期二早上 7:00。</p>
+<p>PaperCut 表示，已收到安全情报机构和 Anthropic 安全研究实验室的保密通报，复杂的、由 AI 生成的多步骤攻击正在被开发并用于攻击 PaperCut NG/MF。公司知道，可以从互联网访问的服务器正遭到定向利用。通知称，这是提前告知一次即将到来的漏洞披露。公司已经为 Anthropic 安全研究实验室和外部安全专家发现的复杂利用链准备了修复，并继续与外部安全专家一起，借助 AI 辅助排查攻击路径。</p>
+<p>厂商认为，这次攻击很可能是故意选在年底，利用人手较少的时段。这也是它提前公布发布时间的原因。PaperCut 还说，业界发现攻击者会用先进的 AI 手段逆向分析补丁，自动化程序往往在 24 到 48 小时内就能把修复逆向并武器化，因此客户需要及时更新。公司承认，这是过去几个月里第二次针对 PaperCut 的重大 AI 辅助攻击。</p>
+<p>在修复发布前，PaperCut 建议管理员做三件事：考虑先把面向互联网的服务器从公网撤下；按页面列出的迹象检查是否已被入侵；为 12 月 29 日的升级做好准备。即使已经按 12 月 10 日的公告升级过，也应预留维护窗口，在新版本发布后尽快更新。升级可通过产品内的检查更新功能获取。</p>
+<p>更具体的建议是：先确认服务器能否从互联网访问，包括防火墙规则、端口转发、反向代理、负载均衡和对外发布的服务；如果可以访问，就在防火墙处暂时阻断所有来自互联网的入站连接，包括经过反向代理的连接；再检查入侵迹象，并确认终端防护、安全信息和事件管理、入侵检测等系统处于监控和更新状态。</p>
+<p>页面列出的迹象包括：不认识的 PaperCut 管理员或用户账号；日志中出现账号被创建后又删除，或管理员权限被意外更改；团队没有做过的扫描操作、站点服务器或配置变更；安装目录下 server/lib-ext 中出现未安装过的插件文件；server.log 缺失、被截断或被修改；无法解释的服务重启；应用服务器向陌生地址发起出站连接；以及安全设备针对 PaperCut 应用服务器的告警。</p>
+<p>常见问题中，PaperCut 说目前还不能透露更多攻击细节，也不知道攻击者身份，没有收到关于攻击者是否与 2026 年 8 月那次相同的通报。漏洞细节和 CVE 编号将随修复版本的安全公告一起公布。The Hacker News 12 月 24 日也报道了这一预警。对仍把 NG/MF 暴露在公网的机构来说，假期前后是需要优先处理的窗口。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：PaperCut 官方预先通知与 The Hacker News 均报道，面向互联网的 NG/MF 服务器正遭定向利用，修复版计划于 12 月 29 日发布，并建议此前断开公网访问。</li><li>细节补充：官方页面给出了具体发布时间、版本号 26.0.8 和 25.0.15、入侵迹象清单，以及 Anthropic 安全研究人员借助 Claude 在实验室中复现潜在利用的说明。</li><li>待确认：受影响的具体漏洞和 CVE 编号尚未公布；攻击者身份未知。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/" target="_blank" rel="noopener">PaperCut 官方预先通知</a><span class="role">主来源</span></li>
+        <li><a href="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html" target="_blank" rel="noopener">The Hacker News</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
