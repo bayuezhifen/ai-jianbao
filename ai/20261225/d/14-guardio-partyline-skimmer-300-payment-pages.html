@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guardio 披露“PartyLine”盗刷团伙：同一加载器出现在 8 个国家 300 多个缴费页面，39 天被请求约 170 万次 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索（CVE、大规模攻击）</div>
+    <h1>Guardio 披露“PartyLine”盗刷团伙：同一加载器出现在 8 个国家 300 多个缴费页面，39 天被请求约 170 万次</h1>
+    <p class="lede">安全公司 Guardio 的研究团队发现，11 月出现在美国报纸结账页上的盗刷程序，只是同一团伙更大范围投放中的一次。同一加载器还出现在停车罚款、水电费、房产税等缴费页面。</p>
+    <div class="meta">
+      <span>2026-12-25</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索（CVE、大规模攻击）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Guardio Labs 12 月 24 日发布研究，把这一行动称为 PartyLine。报告说，11 月在约 80 家美国报纸结账页上发现的盗刷程序 PaperCut，只是一次投放。同一加载器出现在 8 个国家的 300 多个支付页面上，包括停车罚款、水电账单、县房产税和社会保障等门户。这里的 PaperCut 是 Guardio 给那次报纸结账活动起的名字，与打印管理软件 PaperCut 无关。</p>
+<p>Guardio 在 11 月 22 日公布过 PaperCut：支付处理商的银行卡表单里被加入一行代码，使盗刷程序出现在约 80 家美国报纸的结账页。那一行代码在 11 月 19 日被移除，但背后的行动没有停止。此后，研究人员通过 Guardio 的遥测、GitHub 历史、jsDelivr 的公开统计、网页存档和互联网扫描数据继续追踪。Reflectiz、Report URI 和 Sansec 在 12 月也分别公布过其中一部分。</p>
+<p>加载器是一个约 12KB 的文件，常伪装成 jquery、vue 或 modernizr 等常见库，内部自称 ChatSDK。它没有聊天窗口，本身也不包含盗刷代码。它利用浏览器视频通话所用的 WebRTC，把攻击者一侧的握手信息写进文件，由浏览器去连接服务器。加载器会等到页面出现银行卡字段后才连接。服务器会先检查页面、IP 地址和浏览器，再决定是否下发内容。在报纸结账页上，研究人员捕获到它下发的是一个约 2.7KB 的盗刷脚本，在购物者把指针移到支付按钮时，窃取卡号、有效期和安全码，表单若要求填写，还会一并拿走姓名、邮箱、电话和地址。</p>
+<p>报告认为，这种设计让它隐藏了数周。内容安全策略管的是网页请求，而银行卡数据并不是通过网页请求送出的；盗刷脚本本身不存放在文件里；文件又来自许多网站都会使用的 cdn.jsdelivr.net；在首页或商品页上，它也不会发起连接。</p>
+<p>与常见的网店盗刷不同，这个团伙更常选择人们没有其他付款渠道的页面，例如加州城市和大学的罚单缴费、亚特兰大停车和弗吉尼亚收费公路缴费、地方政府收取水电费的系统、阿拉巴马州 14 个县的房产税门户，以及危地马拉社会保障机构的服务门户。还有按短信付款的平台，以及一个被 220 多家家具和电器商店共用的平台。许多受害页面属于共享平台，供应商页面上改一处，就会影响到它服务的所有机构或商店。</p>
+<p>jsDelivr 的公开计数显示，11 月 10 日至 12 月 18 日，这些加载器文件被请求了 1,698,885 次。报告称，13 个临时 GitHub 账号和 37 台服务器使用相同的代码和密钥，活动时间集中在协调世界时加 8 小时的上午 10 点到晚上 8 点，周一至周六。GitHub 和 jsDelivr 在 12 月 16 日至 18 日关闭了相关账号，但到 12 月 17 日，运营者已经改从新的主机加载。12 月 23 日，阿拉巴马州那些县的文件再次被启用，涉及 14 个县，并换了新的服务器。攻击者最初如何获得写入权限，报告称对所有受害方都仍不清楚。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：Guardio Labs 原文与 The Hacker News 12 月 24 日的报道均称，同一加载器出现在 8 个国家 300 多个支付页面，报纸结账页只是其中一次投放。</li><li>细节补充：Guardio 给出了 1,698,885 次请求、13 个 GitHub 账号和 37 台服务器，以及 12 月 16 日至 18 日下架后次日恢复、12 月 23 日再次启用的时间线。</li><li>待确认：攻击者如何获得各网站的写入权限仍不清楚；请求次数不等于实际被盗的银行卡数量。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages" target="_blank" rel="noopener">Guardio Labs</a><span class="role">主来源</span></li>
+        <li><a href="https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html" target="_blank" rel="noopener">The Hacker News</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
