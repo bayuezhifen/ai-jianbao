@@ -1,46 +1,60 @@
-# IT 行业简报 · 2026-12-20 14:00（上海）
+# IT 行业简报 · 2026-12-25 14:00（Asia/Shanghai）
 
-覆盖窗口：2026-12-20 08:20 至 14:00（上海）· 路径 /ai/20261220（覆盖早报）· 不重复今早 08:20 简报（archive/2026-12-20-0820）及此前各期已报且无实质新进展的内容。详情页序号从 18 起编（35 起编是昨天的做法，今天早报只占用 01–17），早报文章 JSON 01–17 原样保留。从早报保留的卡片沿用原序号 04、05。
+覆盖窗口：2026-12-25 08:20 – 2026-12-25 14:00（Asia/Shanghai）
 
-## 本窗口检索来源
-- IT之家 RSS（最新 1044708，12 月 20 日 13:22）及 m.ithome.com 移动页逐条读取正文；之后的文章编号均为 404，确认已到最新。快科技首页核对（最新 13:43）。
-- Google News 中英文按来源和主题检索：路透社、彭博社、美联社、The Register、TechCrunch、Ars Technica、The Verge、BleepingComputer、CISA、安全、漏洞、勒索、数据泄露、芯片、存储、群晖、威联通、Grok、xAI、Cursor、OpenAI、Anthropic、出口管制、身份、隐私、应用商店等。
-- RSS：TechCrunch、The Verge、Ars Technica、The Hacker News、9to5Mac、MacRumors、少数派、TeslaNorth、BBC、Tom's Hardware、快科技、Hacker News、Lobsters、Phoronix、LWN、Solidot、GSMArena、Neowin、ServeTheHome、Unite.AI、Krebs、Dark Reading、NVIDIA、GitHub 更新日志、OpenAI 新闻、Node.js、Rust、Python、.NET、Windows 博客、威联通安全通告、CISA 通告。
-- 官方：OpenAI 新闻 RSS 最新仍为 12 月 18 日；Anthropic 新闻室最新仍为 12 月 17 日；Cursor/Grok Build 更新日志最新仍为 12 月 7 日；AMD 新闻室最新为 12 月 18 日；CISA KEV 目录版本仍为 2026.12.18（最新新增为 12 月 18 日的 Acronis、Mitel，此前已报）；CISA 通告最新为 12 月 18 日。
-- 群晖：英文新闻页最新仍为 2026-11-20，中文新闻页（synology.cn）最新仍为 2026-12-10；中英文安全通告最新仍为 Synology-SA-26:24（12 月 3 日）；威联通安全通告 RSS 最新仍为 11 月 13 日。
-- 中文安全：安全内参（secrss.com）首页；360 新闻页；CNVD。
-- Grok / xAI：Google News 检索马斯克和 Grok 相关报道，本窗口只有对早报已报的 Grok Bot 用量限制帖子的转述，没有新的一手版本路线说法，因此不提版本号。
+## 行业
+- **日本数字厅通报 Mynaportal 关联申请系统遭非法访问，约 30 万人个人信息可能泄露，其中约 9000 人涉及个人编号**：日本数字厅 12 月 25 日发布公告，称 12 月 19 日发现经 Mynaportal 使用的电子申请系统和“法人设立等一站式服务”遭外部非法访问，约 30 万人的姓名、住址等可能外泄，其中约 9000 人可能涉及个人编号、约 1.1 万人可能涉及账户号码。相关线上手续仍在暂停，数字厅计划明年 1 月尽早恢复。 ([日本数字厅公告](https://www.digital.go.jp/press/20261225_01))
 
-## 非空卡片
-18 OpenAI — OpenAI 公开四篇数学手稿，声称其内部模型证明了 BSD 猜想中的秩等式，适用于有理数域上的所有椭圆曲线，外界尚未完成核验（IT之家 1044681、HOL、Unite.AI、Startup Fortune、GitHub openai/math）。提交时间为北京时间 12 月 20 日 08:37
-04 Grok / xAI — 保留早报：马斯克谈 Grok Bot 用量限制：要么收入至少做到收支平衡，要么用户允许 Grok 用其数据训练。本窗口没有更新的 Grok 消息
-05 Cursor — 保留早报：Grok Build（原 Cursor）接入谷歌 Gemini Helium 编程模型。本窗口没有新进展
-19 漏洞与勒索 — 澳大利亚内政部确认遭网络攻击，部分非核心在线服务受影响（ABC、IT之家 1044662 转述彭博社、路透社）。彭博社北京时间 07:47 已报道，今早简报未收录，本期补录
-20 漏洞与勒索 — 韩国教育企业 Woongjin Thinkbig 数据泄露扩大到 16 个系统和服务，涉及儿童个人信息（Chosunbiz）。公司 12 月 19 日更新通知，此前各期未收录
-21 身份与访问 — 索尼承认客服人员可能泄露了 PSN 登录信息，英国 YouTube 博主开启双重验证和通行密钥后账号仍被接管（Notebookcheck、The Verge、IT之家 1044698）。The Verge 北京时间 12 月 19 日早上已报道，此前各期未收录，本期补录
+## OpenAI
+- 这窗口无新产品/无新进展（本窗口 OpenAI 官网新闻源最新仍为 12 月 23 日的文章；12 月 25 日海外媒体对 EIM-1 智能体“婚礼”的报道，是对 12 月 24 日已披露内容的跟进，此前已报，不属新进展。）
 
-## 保留项
-- 早报 Grok 栏卡片 04、Cursor 栏卡片 05，沿用原序号和原 JSON，未改动。
+## Claude / Anthropic
+- 这窗口无新产品/无新进展（本窗口 Anthropic 新闻页最新仍为 12 月 21 日发布的 Claude Opus 5.6 与 Sonnet 5.6。中国播客平台 WavPub 屏蔽 Anthropic 爬虫一事，最早由《南华早报》在北京时间 12 月 24 日 15:00 报道，早于本窗口；今日海外转载没有新的事实。）
 
-## 空栏（徽章“这窗口无新产品/无新进展”）
-行业；Claude / Anthropic；英伟达 / NVIDIA；CPU / 服务器；手机与端侧 SoC；存储与网络硬件；群晖 / Synology；操作系统与桌面；语言 / 运行时 / 框架；开源治理与许可证；开发者工具；隐私与监管；消费电子；大厂平台政策。
+## 英伟达 / NVIDIA
+- 这窗口无新产品/无新进展（本窗口英伟达官方与主流媒体没有新的产品或公司公告。特朗普淡化伊朗无人机使用英伟达芯片一事，美国媒体 12 月 25 日清晨已有报道，早于本窗口；“二手英伟达 GPU 积压”为英国媒体此前报道的中文转述；新加坡 Megaspeed 案晨报已报，未见新进展。）
 
-## 未收录
-- 特朗普称不把芯片卖给中国“相当荒唐”：当地时间 12 月 18 日讲话，属于此前表态的再次报道。
-- 特斯拉半导体研发工厂预计投资从 30 亿美元升至 80 亿美元：得州政府 12 月 18 日公告，IT之家 08:30 报道，时间较早且不属于英特尔、AMD 产品进展。
-- OpenAI 关于 Codex 科研设计决策和人类监督的研究：12 月 19 日早报已报。
-- Anthropic 限制 Claude 用于预训练研究引发反对：昨天午报已报，本窗口为后续评论。
-- 微软收紧 Windows 驱动签名：今早简报 06 已报，快科技 13:43 为同一事件的再次报道。
-- 国家安全部提示 Optimizely 供应链攻击波及 178 个机构官网：事件发生在 11 月（TechTarget 11 月 17 日报道），属于安全提示。
-- Meta Hologram 虚拟分身：Meta 博客 12 月 18 日称上周已推出。
-- 谷歌搜索翻过第三页要求登录：12 月 17 日谷歌已确认。
-- 韩国加强黑客处罚：12 月 18 日午报已报。
-- Linux Mint 27 替换 GNOME 应用、Linux 7.5 移除 BIOS 内存检测、SDL 3.6 Beta、宏碁董事长谈存储涨价、Cloudflare CEO 谈 AI 网络安全、马来西亚提高网络安全威胁级别、Sleep Country 数据泄露、索尼 PSN 以外的零散泄露：重要程度较低、时间较早或属于观点评论。
-- Perplexity for Mac、马斯克 Grok Bot 用量限制、Shelly、科乐美、意大利律所 Chiomenti、Booking.com、Retro Gamer：早报已报。
-- 公有云厂商及云 IaaS/PaaS 产品新闻、企业协作 / SaaS 套件新闻：按要求不作为专题。
+## Grok / xAI
+- **马斯克在 X 宣布 Grok 4.8 改用 1.8T 循环模型，称将在圣诞后不久至少发布测试版，3.6T 循环模型已开训、约 20 天完成**：马斯克北京时间 12 月 25 日 06:08 发帖称：“We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.”并表示 3.6T 循环模型“About 20 days to completion”。（保留晨报条目：本窗口马斯克没有新的 Grok 版本或训练说法。） ([马斯克 X 原帖](https://x.com/elonmusk/status/2136222634945790377))
 
-## 访问问题
-- X 未直接读取，Grok 相关动态通过 Google News 和二手报道核对。
-- 路透社原文返回 401，The Register、BleepingComputer、SecurityWeek、The Record 的 RSS 返回验证页或无条目，CNVD 返回 521，36氪 RSS 无条目；改用 ABC、IT之家、Google News 标题等核对。
-- Woongjin Thinkbig 的详细报道只读取到 Chosunbiz（英文版及同一媒体的日文版），BigGo Finance 和《财经日报》只有标题，未能读取原文，独立来源不足。
-- IT之家移动页可以正常读取，www 列表页只显示部分编号。
+## Cursor
+- 这窗口无新产品/无新进展（本窗口 Cursor 官方更新日志最新一条仍为 12 月 7 日，未见新版本或功能发布。）
+
+## CPU / 服务器（Intel、AMD）
+- 这窗口无新产品/无新进展（本窗口 Intel 与 AMD 没有新的服务器或桌面处理器发布。今日出现的 Intel 处理器订购编号属于爆料推测；影驰、Galax 等锐龙 AI Max+ 395 主机是厂商产品消息，不是 AMD 芯片本身的新进展。）
+
+## 手机与端侧 SoC（高通、联发科、苹果硅）
+- **Notebookcheck 独家：高通下一代中端芯片骁龙 7 Gen 6 已在参考机上运行，CPU 核心与骁龙 7 Gen 4 基本相同**：Notebookcheck 12 月 25 日报道，型号 SM7950 的骁龙 7 Gen 6 工程样机采用 5 颗 Cortex-A720 和 3 颗 Cortex-A520，核心布局与上一代骁龙 7 Gen 4 相同，GPU 为 Adreno 723。高通预计 2027 年第一季度发布这颗芯片，最终规格仍可能变化。 ([Notebookcheck](https://www.notebookcheck.net/Exclusive-Qualcomm-s-next-mid-range-Snapdragon-looks-a-lot-like-the-last-one.1488210.0.html))
+
+## 存储与网络硬件（DRAM、SSD、交换机）
+- 这窗口无新产品/无新进展（本窗口 TrendForce、SK 海力士、美光、闪迪等没有新的存储或交换机发布；三星 2027 年 HBM 份额预测和雷克沙 SD/microSD 9.0 晨报已报，未见新进展。）
+
+## 群晖 / Synology（DSM、套件、安全通告、勒索与产品发布）
+- 这窗口无新产品/无新进展（经核查群晖全球站与中文站安全通告，最新仍为 12 月 22 日的 Synology-SA-26:25（PHP）；新闻中心最新仍为 12 月 23 日的 MailPlus Migration Assistant；群晖下载存档中套件文件最近更新为 12 月 18 日的 PHP 8.2/8.3/8.4，DSM 最新构建仍为 11 月 20 日的 7.4.1-90080-2。威联通安全通告最新仍为 11 月 13 日的 QSA-26-21。）
+
+## 操作系统与桌面（Windows、macOS、Linux 发行）
+- 这窗口无新产品/无新进展（本窗口 Windows、macOS 与主流 Linux 发行版没有新的正式版本。安卓 18“双机共号”细节来自 12 月 23 日的分析，Mac 运行安卓应用的 Aether 公测 12 月 23 日已有报道，均不属本窗口新进展；罗技回应 macOS 27.3 权限弹窗，是对 12 月 23 日已报道问题的说明，未单列。）
+
+## 语言 / 运行时 / 框架
+- 这窗口无新产品/无新进展（本窗口 Rust、Python、Node.js 等官方博客没有新版本发布；Node.js 最新为 12 月 23 日的 27.0.0-alpha.0.5.0，Rust 1.101 晨报已报。）
+
+## 开源治理与许可证
+- 这窗口无新产品/无新进展（本窗口未见新的开源许可证变更或治理争议；Debian anacron 后门一事晨报已报，未见新进展。）
+
+## 开发者工具（IDE、CI、包管理，Cursor 以外）
+- **Distrobox 2.0 正式发布：用 Go 重写为单一程序，新增迁移命令承接旧版容器**：Distrobox 2.0.0 于北京时间 12 月 25 日 08:28 在 GitHub 发布，把原先用 POSIX shell 脚本写成的工具改成单个 distrobox 程序。命令行参数、清单和配置文件保持兼容，旧容器可用 distrobox migrate 迁到新布局。 ([Distrobox GitHub 发布页](https://github.com/89luca89/distrobox/releases/tag/2.0.0))
+
+## 漏洞与勒索（CVE、大规模攻击）
+- **国家计算机病毒应急处理中心预警：已捕获利用微软 .NET Framework 远程代码执行漏洞传播的蠕虫**：国家计算机病毒应急处理中心 12 月 25 日上午发布预警，称近日捕获了利用 CVE-2026-142748（NemesIIS，12 月 8 日披露，CVSS 9.8）传播的蠕虫。蠕虫会扫描暴露在互联网上、存在该漏洞的 Windows IIS 服务器，并进一步下载僵尸网络、窃密木马或勒索病毒等程序。 ([IT之家](https://www.ithome.com/1/047/345.htm))
+
+## 身份与访问（SSO、零信任）
+- 这窗口无新产品/无新进展（本窗口检索身份认证、SSO 与零信任相关报道，未见新的重大发布或攻击通报；日本数字厅事件已列入行业栏。）
+
+## 隐私与监管（个保、网安、出口管制）
+- 这窗口无新产品/无新进展（本窗口未见新的隐私或出口管制决定；特朗普称将签署《出口管制现代化法案》、荷兰法院裁定 Meta 停售智能眼镜、纽约州数据中心法案等晨报已报，今日多为转述，未见实质新进展。）
+
+## 消费电子
+- 这窗口无新产品/无新进展（本窗口消费电子以新品预热、外观曝光和开售信息为主，如 vivo Pro Max、荣耀手表等，没有重要的新品发布或系统更新；Rabbit R1 OS3 晨报已报。）
+
+## 大厂平台政策（应用商店、广告、支付）
+- 这窗口无新产品/无新进展（本窗口检索应用商店、广告与支付政策，未见新的规则变动。）
