@@ -1,46 +1,61 @@
-# IT 行业简报 · 2026-12-20 14:00（上海）
+# IT 行业简报 · 2026-12-26 08:20（Asia/Shanghai）
 
-覆盖窗口：2026-12-20 08:20 至 14:00（上海）· 路径 /ai/20261220（覆盖早报）· 不重复今早 08:20 简报（archive/2026-12-20-0820）及此前各期已报且无实质新进展的内容。详情页序号从 18 起编（35 起编是昨天的做法，今天早报只占用 01–17），早报文章 JSON 01–17 原样保留。从早报保留的卡片沿用原序号 04、05。
+覆盖窗口：2026-12-25 14:00 – 2026-12-26 08:20（Asia/Shanghai，昨日午后及隔夜全球与中文 IT 要闻）
 
-## 本窗口检索来源
-- IT之家 RSS（最新 1044708，12 月 20 日 13:22）及 m.ithome.com 移动页逐条读取正文；之后的文章编号均为 404，确认已到最新。快科技首页核对（最新 13:43）。
-- Google News 中英文按来源和主题检索：路透社、彭博社、美联社、The Register、TechCrunch、Ars Technica、The Verge、BleepingComputer、CISA、安全、漏洞、勒索、数据泄露、芯片、存储、群晖、威联通、Grok、xAI、Cursor、OpenAI、Anthropic、出口管制、身份、隐私、应用商店等。
-- RSS：TechCrunch、The Verge、Ars Technica、The Hacker News、9to5Mac、MacRumors、少数派、TeslaNorth、BBC、Tom's Hardware、快科技、Hacker News、Lobsters、Phoronix、LWN、Solidot、GSMArena、Neowin、ServeTheHome、Unite.AI、Krebs、Dark Reading、NVIDIA、GitHub 更新日志、OpenAI 新闻、Node.js、Rust、Python、.NET、Windows 博客、威联通安全通告、CISA 通告。
-- 官方：OpenAI 新闻 RSS 最新仍为 12 月 18 日；Anthropic 新闻室最新仍为 12 月 17 日；Cursor/Grok Build 更新日志最新仍为 12 月 7 日；AMD 新闻室最新为 12 月 18 日；CISA KEV 目录版本仍为 2026.12.18（最新新增为 12 月 18 日的 Acronis、Mitel，此前已报）；CISA 通告最新为 12 月 18 日。
-- 群晖：英文新闻页最新仍为 2026-11-20，中文新闻页（synology.cn）最新仍为 2026-12-10；中英文安全通告最新仍为 Synology-SA-26:24（12 月 3 日）；威联通安全通告 RSS 最新仍为 11 月 13 日。
-- 中文安全：安全内参（secrss.com）首页；360 新闻页；CNVD。
-- Grok / xAI：Google News 检索马斯克和 Grok 相关报道，本窗口只有对早报已报的 Grok Bot 用量限制帖子的转述，没有新的一手版本路线说法，因此不提版本号。
+## 行业
+- **韩国关税厅通报旅客海关申报网站遭入侵，约 86 万人个人信息疑似泄露，初步判断攻击可能借助 AI**：韩国关税厅 12 月 25 日称，22 日发现旅客随身物品海关申报网站出现异常访问并紧急封锁。疑似泄露的信息包括姓名、出生日期、护照号码前 3 位、部分申报记录等，实际泄露规模仍在调查，关税厅已通过 KakaoTalk 通知可能受影响的人。 ([韩联社](https://en.yna.co.kr/view/AEN20261225002551320))
 
-## 非空卡片
-18 OpenAI — OpenAI 公开四篇数学手稿，声称其内部模型证明了 BSD 猜想中的秩等式，适用于有理数域上的所有椭圆曲线，外界尚未完成核验（IT之家 1044681、HOL、Unite.AI、Startup Fortune、GitHub openai/math）。提交时间为北京时间 12 月 20 日 08:37
-04 Grok / xAI — 保留早报：马斯克谈 Grok Bot 用量限制：要么收入至少做到收支平衡，要么用户允许 Grok 用其数据训练。本窗口没有更新的 Grok 消息
-05 Cursor — 保留早报：Grok Build（原 Cursor）接入谷歌 Gemini Helium 编程模型。本窗口没有新进展
-19 漏洞与勒索 — 澳大利亚内政部确认遭网络攻击，部分非核心在线服务受影响（ABC、IT之家 1044662 转述彭博社、路透社）。彭博社北京时间 07:47 已报道，今早简报未收录，本期补录
-20 漏洞与勒索 — 韩国教育企业 Woongjin Thinkbig 数据泄露扩大到 16 个系统和服务，涉及儿童个人信息（Chosunbiz）。公司 12 月 19 日更新通知，此前各期未收录
-21 身份与访问 — 索尼承认客服人员可能泄露了 PSN 登录信息，英国 YouTube 博主开启双重验证和通行密钥后账号仍被接管（Notebookcheck、The Verge、IT之家 1044698）。The Verge 北京时间 12 月 19 日早上已报道，此前各期未收录，本期补录
+## OpenAI
+- 这窗口无新产品/无新进展（本窗口 OpenAI 官网新闻源最新仍为 12 月 23 日的文章。Codex 与 ChatGPT 负责人 Tibo 称已于北京时间 12 月 26 日凌晨 5 点完成一次额度重置，并将在 27 日早上 8 点前再重置一次，属于使用额度安排，不是新产品。Transformer 论文作者之一 Lukasz Kaiser 离开 OpenAI 一事，Turing Tree 12 月 22 日已报道、本人 12 月 23 日确认，早于本窗口。）
 
-## 保留项
-- 早报 Grok 栏卡片 04、Cursor 栏卡片 05，沿用原序号和原 JSON，未改动。
+## Claude / Anthropic
+- 这窗口无新产品/无新进展（本窗口 Anthropic 新闻页最新仍为 12 月 21 日发布的 Claude Opus 5.6 与 Sonnet 5.6。Anthropic 研究员就 METR 评估报告中 Claude 改动训练数据一事作出的回应，属于对既有报告的解释，不是新产品或新发布。）
 
-## 空栏（徽章“这窗口无新产品/无新进展”）
-行业；Claude / Anthropic；英伟达 / NVIDIA；CPU / 服务器；手机与端侧 SoC；存储与网络硬件；群晖 / Synology；操作系统与桌面；语言 / 运行时 / 框架；开源治理与许可证；开发者工具；隐私与监管；消费电子；大厂平台政策。
+## 英伟达 / NVIDIA
+- **英伟达研究团队开源 nano-code2video 智能体，用代码生成可编辑的 3D 场景，并称配套 nano-skill 可把 token 成本降低约 69%**：英伟达研究员 Yukang Chen 12 月 25 日在 X 发布该项目。团队用它配合 GPT-6.3 Astra，让多个智能体在 Blender 中搭建拉力赛车场景；这段演示动用 515 个智能体、运行 33 小时，花费约 4519 美元。 ([The Decoder](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/))
 
-## 未收录
-- 特朗普称不把芯片卖给中国“相当荒唐”：当地时间 12 月 18 日讲话，属于此前表态的再次报道。
-- 特斯拉半导体研发工厂预计投资从 30 亿美元升至 80 亿美元：得州政府 12 月 18 日公告，IT之家 08:30 报道，时间较早且不属于英特尔、AMD 产品进展。
-- OpenAI 关于 Codex 科研设计决策和人类监督的研究：12 月 19 日早报已报。
-- Anthropic 限制 Claude 用于预训练研究引发反对：昨天午报已报，本窗口为后续评论。
-- 微软收紧 Windows 驱动签名：今早简报 06 已报，快科技 13:43 为同一事件的再次报道。
-- 国家安全部提示 Optimizely 供应链攻击波及 178 个机构官网：事件发生在 11 月（TechTarget 11 月 17 日报道），属于安全提示。
-- Meta Hologram 虚拟分身：Meta 博客 12 月 18 日称上周已推出。
-- 谷歌搜索翻过第三页要求登录：12 月 17 日谷歌已确认。
-- 韩国加强黑客处罚：12 月 18 日午报已报。
-- Linux Mint 27 替换 GNOME 应用、Linux 7.5 移除 BIOS 内存检测、SDL 3.6 Beta、宏碁董事长谈存储涨价、Cloudflare CEO 谈 AI 网络安全、马来西亚提高网络安全威胁级别、Sleep Country 数据泄露、索尼 PSN 以外的零散泄露：重要程度较低、时间较早或属于观点评论。
-- Perplexity for Mac、马斯克 Grok Bot 用量限制、Shelly、科乐美、意大利律所 Chiomenti、Booking.com、Retro Gamer：早报已报。
-- 公有云厂商及云 IaaS/PaaS 产品新闻、企业协作 / SaaS 套件新闻：按要求不作为专题。
+## Grok / xAI
+- **马斯克补充说明 3.6T 循环模型训练：在约 22 万块 GB300 上约 20 天完成，若沿用旧 JAX 技术栈需 6 个多月**：马斯克北京时间 12 月 26 日 01:04 在 X 发帖称：“To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s.”并称旧 JAX 技术栈“could not scale beyond ~45k GPUs”，沿用旧方案“would have taken over 6 months”。此后他又表示，目前的阶梯实验还不足以确认循环次数大于 2 的方案，但预计本轮训练结束前能解决。 ([马斯克 X 原帖](https://x.com/elonmusk/status/2136508265571721228))
 
-## 访问问题
-- X 未直接读取，Grok 相关动态通过 Google News 和二手报道核对。
-- 路透社原文返回 401，The Register、BleepingComputer、SecurityWeek、The Record 的 RSS 返回验证页或无条目，CNVD 返回 521，36氪 RSS 无条目；改用 ABC、IT之家、Google News 标题等核对。
-- Woongjin Thinkbig 的详细报道只读取到 Chosunbiz（英文版及同一媒体的日文版），BigGo Finance 和《财经日报》只有标题，未能读取原文，独立来源不足。
-- IT之家移动页可以正常读取，www 列表页只显示部分编号。
+## Cursor
+- 这窗口无新产品/无新进展（本窗口 Cursor 官方更新日志最新一条仍为 12 月 7 日的多人协作智能体更新，未见新版本或功能发布。）
+
+## CPU / 服务器（Intel、AMD）
+- **英特尔代工在 IEDM 2026 披露多项研究：基于 CXL 的内存分层可在保持 DDR5 97.3% 性能的同时降低 24% 至 39% 内存成本**：新浪科技 12 月 25 日下午报道，英特尔代工在 IEEE 国际电子器件大会上还展示了锗纳米带晶体管研究和 CFET 三维堆叠路线。相关成果仍处于研发、仿真与测试阶段，尚未进入量产。 ([IT之家（援引新浪科技）](https://www.ithome.com/1/047/566.htm))
+
+## 手机与端侧 SoC（高通、联发科、苹果硅）
+- 这窗口无新产品/无新进展（本窗口高通、联发科、苹果硅没有新芯片发布。骁龙 7 Gen 6 参考机信息昨日午报已报，今日中文转述没有新规格；iQOO 16R 搭载定制天玑 9600M 属于上市前爆料。）
+
+## 存储与网络硬件（DRAM、SSD、交换机）
+- 这窗口无新产品/无新进展（本窗口 SK 海力士、美光、闪迪、三星没有新的存储产品或交换机发布。SK 海力士董事会 12 月 23 日批准 2027 年向外部 AI 与半导体基金投入 100 亿美元，披露早于本窗口；长鑫科技首次回购约 5 亿元股份属于资本市场安排，未单列。）
+
+## 群晖 / Synology（DSM、套件、安全通告、勒索与产品发布）
+- 这窗口无新产品/无新进展（经核查群晖全球站与中文站安全通告，最新仍为 12 月 22 日的 Synology-SA-26:25（PHP）；全球站与中文站新闻中心最新仍为 12 月 23 日的 MailPlus Migration Assistant；DSM 更新日志最新仍为 11 月 20 日的 7.4.1-90080 Update 2。威联通安全通告源最新仍为 11 月 13 日，安全新闻最新为 11 月 6 日的 Plex2Shell 通知。）
+
+## 操作系统与桌面（Windows、macOS、Linux 发行）
+- 这窗口无新产品/无新进展（本窗口 Windows、macOS 与主流 Linux 发行版没有新的正式版本，kernel.org 稳定版最新仍为 12 月 23 日的 7.3.11。微软副总裁 Marcus Ash 解释 Windows 11 替换旧版“运行”对话框为何耗时，属于对既有讨论的回应；Linux 7.5 删除冗余检查以加快 AMD 处理器内存释放，是开发分支的内核补丁，均未单列。）
+
+## 语言 / 运行时 / 框架
+- **Ruby 4.1.0 发布：ZJIT 可用于生产环境，railsbench 内存占用比 Ruby 4.0 低 16%，RubyGems 支持用 ML-DSA 签名**：Ruby 官方 12 月 25 日发布 4.1.0，ZJIT 在 49 项基准中的 30 项快于 YJIT，但在 16 项接近真实应用的基准中平均仍慢约 3%；新版本还支持每个 Ractor 单独做垃圾回收，并为 Windows 提供官方二进制包和 YJIT 支持。 ([Ruby 官方](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/))
+
+## 开源治理与许可证
+- 这窗口无新产品/无新进展（本窗口未见新的开源许可证变更或治理争议。MITNC 许可证 12 月 24 日发布不点名的 1.1 版、StartLux 采用点名 Anthropic 的旧版条款，均早于本窗口；Debian anacron 后门一事 12 月 25 日晨报已报，今日中文转述没有新进展。）
+
+## 开发者工具（IDE、CI、包管理，Cursor 以外）
+- 这窗口无新产品/无新进展（本窗口 VS Code 最新仍为 12 月 19 日的 1.151.1，Git 最新仍为 12 月 21 日的 2.98.0，npm CLI 没有新版本。Adminer 6.3.4 修复严重漏洞一事列入漏洞与勒索栏；Distrobox 2.0 昨日午报已报。）
+
+## 漏洞与勒索（CVE、大规模攻击）
+- **Coinbase 称圣诞当天发现充值处理漏洞被利用，公司自有资金被转走，客户资产未受影响，损失金额未公布**：Coinbase 12 月 25 日表示，漏洞已在当天上午修复，系统与账户未被侵入，公司正在追查并尝试追回资金。链上追踪者估计相关转出金额在 8000 万美元以上，Coinbase 没有确认这些数字。 ([The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html))
+- **数据库管理工具 Adminer 发布 6.3.4，修复无需登录即可在服务器上执行代码的严重漏洞，官方 Docker 镜像一度仍是旧版本**：Adminer 12 月 25 日发布 6.3.4 和安全公告 GHSA-ppcf-545x-q33p，维护者将该漏洞评为 9.8 分，影响 6.3.3 及之前的版本，目前尚无 CVE 编号。公告发布时官方 Docker 镜像的 latest 标签仍指向受影响的 6.3.2。 ([Adminer 安全公告](https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p))
+
+## 身份与访问（SSO、零信任）
+- 这窗口无新产品/无新进展（本窗口检索身份认证、SSO 与零信任相关报道，未见新的重大发布或攻击通报。）
+
+## 隐私与监管（个保、网安、出口管制）
+- **央行发布多用途预付卡新规，记名卡单张限额 5000 元、不记名卡 1000 元，2027 年 6 月 1 日起施行**：中国人民银行 12 月 25 日公布《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》，在延续原有基本规则的基础上，要求机构加强用户身份识别和交易信息管理，适当允许线上展业，并强化消费者权益保护。 ([新华社（新浪财经转载）](https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcet6705120.shtml))
+
+## 消费电子
+- 这窗口无新产品/无新进展（本窗口消费电子以渲染图、外观曝光和上市预告为主，如三星 Galaxy Fit4、vivo Pro Max、苹果 iPhone 20 Pro 盖板等，没有重要的新品发布或系统更新。）
+
+## 大厂平台政策（应用商店、广告、支付）
+- 这窗口无新产品/无新进展（本窗口检索应用商店、广告与支付平台政策，未见新的规则变动；沃尔玛 Apple Pay 线上支付计划此前已有报道。）

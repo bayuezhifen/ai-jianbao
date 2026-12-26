@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英伟达研究团队开源 nano-code2video 智能体，用代码生成可编辑的 3D 场景，并称配套 nano-skill 可把 token 成本降低约 69% · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">英伟达 / NVIDIA</div>
+    <h1>英伟达研究团队开源 nano-code2video 智能体，用代码生成可编辑的 3D 场景，并称配套 nano-skill 可把 token 成本降低约 69%</h1>
+    <p class="lede">英伟达研究员 Yukang Chen 的团队开源了 nano-code2video 智能体，它不直接生成画面，而是写出代码来搭建可以继续修改的 3D 场景。</p>
+    <div class="meta">
+      <span>2026-12-26</span>
+      <span class="dot"></span>
+      <span>英伟达 / NVIDIA</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>英伟达研究员 Yukang Chen 12 月 25 日在 X 上发布了名为 nano-code2video 的开源 AI 智能体。与常见的视频生成模型不同，它的输出不是一段无法修改的画面，而是生成场景所用的代码。用户可以打开这些代码和场景文件，继续调整其中的物体、动作和镜头。</p>
+<p>团队展示的主要演示是一段拉力赛车视频。多个 AI 智能体在 Blender 中从底盘开始搭建整辆赛车，模拟了轮胎的物理效果，还表现了雨水和泥水被从挡风玻璃上擦掉的细节。The Decoder 报道，这段演示由该团队的智能体框架配合公开可用的 GPT-6.3 Astra 模型完成，效果与 OpenAI 发布尚未公开的 GPT-Ada 时展示的拉力赛场景相当。Crypto Briefing 补充说，成片长 40 秒，分辨率为 4K。</p>
+<p>这种做法的代价是成本很高。团队介绍，制作这段视频共动用 515 个智能体，连续运行 33 小时，累计消耗 62.8 亿个 token，花费 4518.60 美元。</p>
+<p>为了降低开销，团队同时开源了名为 nano-skill 的配套技能。研究员称，在配合 GPT-6.3 Astra 使用时，这一技能在不牺牲视频质量的前提下，可以把 token 费用降低 69.3%，代码量减少 51%。Crypto Briefing 给出的数字略有不同：在 23 组对比中，代码量减少约 51%，会话 token 减少约 69%，实际花费减少约 53%。两者在 token 降幅上基本一致，费用降幅的口径略有差别。</p>
+<p>这一项目源自英伟达此前的 Nanolize 框架。Nanolize 让 AI 智能体重写臃肿的代码来节省 token，属于事后精简；nano-skill 则要求智能体从第一行代码开始就尽量写得精简。Crypto Briefing 还提到，这套工具支持 Blender、Three.js 和 C++ 等多种渲染后端，分别对应桌面 3D 软件、浏览器图形和更底层的原生程序。该媒体称相关代码于 12 月 24 日在 GitHub 发布，并采用 Apache 2.0 许可证，这一点我们未能在仓库页面上直接核实。</p>
+<p>从 GitHub 公开仓库看，Nanolize 团队在 12 月 18 日前后已经建立了 code2video 相关仓库，12 月 24 日又建立了展示拉力赛场景的对比页面。因此，这次发布更像是团队在圣诞节前后集中对外介绍已有成果，而不是当天从零开始的新项目。</p>
+<p>对开发者和内容创作者来说，用代码生成 3D 场景的意义在于结果可以反复修改，也能接入已有的建模和渲染流程。不过，演示本身的成本说明，要得到复杂、精细的场景，仍然需要大量智能体长时间运行，降本效果能否在其他场景中保持，还有待更多实际使用来检验。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：The Decoder、Crypto Briefing、IT之家均称，nano-code2video 由英伟达研究员 Yukang Chen 的团队开源，用代码生成可编辑的 3D 场景，演示为 Blender 中的拉力赛车，动用 515 个智能体、运行 33 小时、消耗 62.8 亿 token、花费 4518.60 美元。</li><li>数字差异：IT之家称 nano-skill 将 token 费用降低 69.3%、代码量减少 51%；Crypto Briefing 称会话 token 减少约 69%、实际花费减少约 53%、代码量减少约 51%。</li><li>未确认：许可证是否为 Apache 2.0，仅见 Crypto Briefing 说法；英伟达官方新闻稿未见相关发布。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/" target="_blank" rel="noopener">The Decoder</a><span class="role">主来源</span></li>
+        <li><a href="https://cryptobriefing.com/nvidia-open-sources-nano-code2video-agent/" target="_blank" rel="noopener">Crypto Briefing</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/047/775.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://github.com/nanolize/nanolize-rally" target="_blank" rel="noopener">GitHub：nanolize/nanolize-rally</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

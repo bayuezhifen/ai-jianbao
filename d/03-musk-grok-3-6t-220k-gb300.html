@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>马斯克补充说明 3.6T 循环模型训练：在约 22 万块 GB300 上约 20 天完成，若沿用旧 JAX 技术栈需 6 个多月 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Grok / xAI</div>
+    <h1>马斯克补充说明 3.6T 循环模型训练：在约 22 万块 GB300 上约 20 天完成，若沿用旧 JAX 技术栈需 6 个多月</h1>
+    <p class="lede">马斯克北京时间 12 月 26 日凌晨在 X 上补充说明，SpaceX 现在用约 22 万块 GB300 训练 3.6T 循环模型只需约 20 天，并称如果沿用旧的 JAX 技术栈，同样的训练要 6 个多月。</p>
+    <div class="meta">
+      <span>2026-12-26</span>
+      <span class="dot"></span>
+      <span>Grok / xAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>马斯克北京时间 12 月 26 日 01:04 在 X 上回复自己此前的帖子，进一步说明 3.6T 循环模型的训练情况。他写道：“To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.”后半段是：“With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!”</p>
+<p>这段话补充了此前没有给出的几个细节：训练使用约 22 万块英伟达 GB300，模型的循环次数为 k=2，训练目标约为 130 万亿 token，并且把效率提升归因于团队自行打造的 C/C++ 技术栈。马斯克还拿旧方案作对比，称旧的 JAX 技术栈无法扩展到约 4.5 万块 GPU 以上，此外还有不少其他问题。</p>
+<p>这里的“循环模型”指循环 Transformer。它让同一组网络层在一次前向计算中重复执行多遍，参数量不变，但有效计算深度增加。k=2 表示这组层重复执行两轮。北京时间 12 月 25 日 06:08，马斯克曾表示 Grok 4.8 改用 1.8T 循环模型，3.6T 循环模型已经开始训练，预计约 20 天完成。这次的新内容是训练所用的硬件规模、token 目标和与旧技术栈的对比，而不是新的版本发布时间。</p>
+<p>之后几个小时里，马斯克又在回复中谈到训练细节。北京时间 12 月 26 日 05:06，有人问为什么选择循环两次而不是其他次数，他回答：“Our ladder experiments do not yet show confidence about our k&gt;2 code yet. K&gt;2 will be solved by the time this run finishes.”并说还有其他改进正在进行，团队也在获取大量新的、独特的训练 token。这说明循环次数大于 2 的实现目前还没有得到充分验证。</p>
+<p>在另一些回复中，马斯克说这次训练的计算量约为 2.5e26，也就是 2.5×10²⁶ 次浮点运算，并指出目前最低精度是 BF16，如果在可能的地方降到 NVFP4，训练会更快，尤其有助于改善 NVLink 和以太网的吞吐，他认为这两项是主要限制因素。他还表示，自己会在电脑上实时查看训练时的功耗波动和损失曲线，GPU 机架的平均功耗利用率远高于 50%，峰值约为英伟达 MaxP 额定功率的 90%。</p>
+<p>北京时间 12 月 26 日 08:27，马斯克又说，训练时间的日历效率自 6 月以来提高了约 50 倍，不过起点较低；团队现在达到的损失值，是以前无论投入多少算力都达不到的。这些说法都来自马斯克本人，xAI 或 SpaceX 没有发布相应的技术报告，外界无法独立核实训练进度和效率数字。</p>
+<p>IT之家 12 月 26 日早上报道了 22 万块 GB300 和约 20 天完成训练的说法，并介绍了循环模型的基本原理。对关注 Grok 进展的读者来说，这组信息说明的是训练基础设施的效率，马斯克在这些帖子中没有给出 3.6T 模型的发布日期。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>原文核对：马斯克原帖全文为“To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s…”，并称旧 JAX 技术栈无法扩展到约 4.5 万块 GPU 以上，沿用旧方案需 6 个多月。</li><li>多方一致：IT之家 12 月 26 日报道与原帖一致，提到约 22 万块 GB300、k=2、约 130 万亿 token 目标和 6 个多月的对比。</li><li>时间：原帖发布于 UTC 12 月 25 日 17:03，即北京时间 12 月 26 日 01:04，在本窗口内；属于对此前“约 20 天完成”说法的补充。</li><li>未确认：训练进度、效率提升倍数和计算量均为马斯克本人说法，未见官方技术报告。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://x.com/elonmusk/status/2136508265571721228" target="_blank" rel="noopener">马斯克 X 原帖</a><span class="role">主来源</span></li>
+        <li><a href="https://x.com/elonmusk/status/2136569344268161506" target="_blank" rel="noopener">马斯克 X 回复（k&gt;2）</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ithome.com/1/047/767.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

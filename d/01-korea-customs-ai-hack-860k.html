@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩国关税厅通报旅客海关申报网站遭入侵，约 86 万人个人信息疑似泄露，初步判断攻击可能借助 AI · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">行业</div>
+    <h1>韩国关税厅通报旅客海关申报网站遭入侵，约 86 万人个人信息疑似泄露，初步判断攻击可能借助 AI</h1>
+    <p class="lede">韩国关税厅 12 月 25 日通报，旅客随身物品海关申报网站遭黑客入侵，约 86 万人的个人信息可能泄露，初步判断攻击者可能借助了 AI。</p>
+    <div class="meta">
+      <span>2026-12-26</span>
+      <span class="dot"></span>
+      <span>行业</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>韩国关税厅 12 月 25 日发布新闻稿，称面向入境旅客的随身物品海关申报网站遭到黑客入侵，估计约 86 万人的个人信息可能已经泄露。韩联社当天报道了这一消息，路透社、IT之家等随后跟进。这是日本数字厅 Mynaportal 关联系统泄露事件之后，东亚地区又一起涉及政府部门网站的大规模个人信息事件。</p>
+<p>按照关税厅的说法，异常访问是在 12 月 22 日发现的。发现后，关税厅立即采取了紧急封锁等安全措施。关税厅初步判断，攻击者可能利用了人工智能实施攻击，但目前没有说明作出这一判断的依据，也没有公布攻击者的身份或具体入侵手法。</p>
+<p>关税厅列出的疑似泄露信息包括：姓名、出生日期、护照号码的前 3 位、部分海关申报记录、同行家属人数，以及当事人是否为机组人员。韩联社报道，这些信息是在大约五年时间里收集的。护照号码只涉及前 3 位，这一点在多家报道中一致。关税厅表示，正在进一步调查实际泄露规模和事件经过，因此 86 万只是目前的估计数字，之后可能调整。</p>
+<p>在通知方面，韩联社援引关税厅的说法称，关税厅当天已经通过 KakaoTalk 向所有个人信息可能泄露的人发送了通知。路透社的报道则称，关税厅计划通知所有疑似信息被泄露的人，并寻求由韩国情报机构和网络安全机构联合开展安全检查。两家媒体在通知是否已经发出这一点上表述不同，以后续官方说明为准。</p>
+<p>同一天，韩国国家安保室表示，将与国家情报院等机构合作，加强政府、军方和民间的网络安全准备，防范年末年初假期期间的网络攻击。有关部门还加强了对撞库攻击和可疑登录的监测。撞库是指攻击者拿此前泄露的用户名和密码，去尝试登录其他网站。</p>
+<p>路透社指出，韩国近几个月接连发生网络攻击，银行等金融机构、国家公用事业机构和法务部都曾被攻击。安全专家认为，能够在很少人工干预的情况下完成多步骤攻击的 AI 智能体，正在让黑客的行动更快、规模更大。不过，在这起事件中，AI 究竟起了什么作用，官方尚未给出具体说明。</p>
+<p>对普通用户来说，这类事件之后最需要防范的是冒充海关或政府部门的钓鱼信息。如果收到要求点击链接、提供护照或银行卡信息的短信和消息，应通过官方网站或官方电话核实，不要直接按对方提供的方式操作。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：韩联社、路透社（半岛电视台刊发）、IT之家均称，韩国关税厅 12 月 25 日通报旅客海关申报网站遭入侵，约 86 万人的个人信息可能泄露，异常访问于 12 月 22 日被发现，关税厅初步判断攻击可能借助了 AI。</li><li>信息范围一致：疑似泄露的信息包括姓名、出生日期、护照号码前 3 位、部分申报记录、同行家属人数及是否为机组人员。</li><li>分歧：韩联社称关税厅当天已通过 KakaoTalk 发出通知，路透社称关税厅“计划”通知受影响者。</li><li>未确认：AI 在攻击中的具体作用、攻击者身份、实际泄露人数。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://en.yna.co.kr/view/AEN20261225002551320" target="_blank" rel="noopener">韩联社</a><span class="role">主来源</span></li>
+        <li><a href="https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea" target="_blank" rel="noopener">路透社（半岛电视台刊发）</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/047/444.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
