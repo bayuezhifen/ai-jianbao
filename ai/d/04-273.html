@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>法国官方罚款缴纳网站疑遭入侵后暂停服务，泄露文件涉及约 273 万条罚单记录，巴黎检察院称法国国家网络安全局已确认系统被攻破 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索（CVE、大规模攻击）</div>
+    <h1>法国官方罚款缴纳网站疑遭入侵后暂停服务，泄露文件涉及约 273 万条罚单记录，巴黎检察院称法国国家网络安全局已确认系统被攻破</h1>
+    <p class="lede">法国官方罚款在线缴纳网站 amendes.gouv.fr 自 12 月 24 日晚暂停服务。有人在网络犯罪论坛上声称窃取了罚单数据，安全网站分析泄露文件后统计出约 273 万条不同的罚单编号。</p>
+    <div class="meta">
+      <span>2026-12-26</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索（CVE、大规模攻击）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>当地时间 12 月 24 日下午，一名使用“Angel_Batista”网名的人在网络犯罪论坛上发帖，声称公开了一批来自法国官方罚款缴纳网站 amendes.gouv.fr 的数据。当晚，法国内政部通报，因疑似遭遇网络攻击，负责处理交通违法等罚款的国家违法行为自动处理署（ANTAI）相关在线支付服务将暂时关闭。此后，缴费网站页面一直显示“网站维护中”。</p>
+<p>法国安全网站 FrenchBreaches 下载并分析了公开的文件。据其统计，解压后的数据约 6.3 GB，去重后有 2,731,067 个不同的罚单编号。文件内容包括罚单编号及对应的查询密钥、违法日期、通知日期、罚款金额、缴费状态、缴费历史、银行交易参考号，以及部分银行卡号、银行卡有效期和卡类型。该网站表示，在检查过的银行信息字段中没有发现完整的银行卡号，涉及的自然人数也还不清楚。文件中的违法日期从 2005 年 3 月一直延续到 2026 年 12 月。</p>
+<p>法国内政部最初表示，调查仍在进行，初步调查尚未发现证据证明公开的信息是通过非法访问 ANTAI 获得的，也没有证据表明该门户网站的信息系统遭到未经授权的访问。内政部同时说明，相关数据存放在为 ANTAI 提供在线支付服务的供应商处，而不是 ANTAI 自己的网站上，并表示将就此报案。</p>
+<p>FrenchBreaches 随后更新报道称，巴黎检察院向《世界报》证实，法国国家网络安全局（ANSSI）已确认系统被攻破。巴黎检察院已于 12 月 24 日立案展开初步调查，交由打击网络犯罪的部门负责。也就是说，官方对“是否被入侵”的说法在事件初期和之后有所变化，但各方都把数据存放位置指向缴费服务的供应商。</p>
+<p>IT之家 12 月 26 日 08:42 援引法新社报道了此事，称此次事件不涉及任何个人数据，这与内政部当时的说法一致。不过，泄露文件中包含罚单编号、缴费记录和部分银行卡信息，FrenchBreaches 提醒，如果这些记录属实，可能被用于冒充官方发送虚假缴费通知的诈骗。</p>
+<p>网站暂停期间，到期的交通罚款和其他罚款需要改用其他方式缴纳。民众仍可通过邮寄支票、拨打自动语音电话、前往烟草零售店或使用法国博彩公司的终端机缴费。法国多家媒体也提醒，近期要警惕以“罚款未缴”为名的短信和邮件诈骗。</p>
+<p>目前，法国方面尚未公布攻击者如何进入系统、供应商的名称、受影响的具体人数，以及网站何时恢复在线缴费。泄露数据的真实性虽然得到 FrenchBreaches 对文件内容的核对，但每一条记录是否都来自官方系统，仍需调查确认。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：IT之家援引法新社的报道与 FrenchBreaches 都提到，罚款在线缴纳网站自 12 月 24 日起暂停，涉事数据存放在缴费服务供应商处，内政部表示将报案。</li><li>说法变化：内政部初期称初步调查未发现 ANTAI 遭非法访问的证据；FrenchBreaches 后续更新称，巴黎检察院向《世界报》证实 ANSSI 已确认系统被攻破，并已于 12 月 24 日立案。</li><li>数据规模：约 273 万条罚单编号、超过 110 万份记录含部分银行卡号，来自 FrenchBreaches 对泄露文件的统计，官方未公布数字。</li><li>未确认：攻击路径、供应商名称、受影响人数和恢复时间。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://frenchbreaches.com/alertes/amendes-gouv-fr-antai-piratage-fuite-donnees-contraventions-my1nmgwwq8p34lcet4" target="_blank" rel="noopener">FrenchBreaches</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ithome.com/1/047/786.htm" target="_blank" rel="noopener">IT之家（援引法新社）</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

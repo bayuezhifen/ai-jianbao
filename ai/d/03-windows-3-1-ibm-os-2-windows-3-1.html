@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows 3.1 相关源代码现身互联网档案馆，内容为 IBM OS/2 所用的 Windows 3.1 子系统，并非零售版完整代码 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面（Windows、macOS、Linux 发行）</div>
+    <h1>Windows 3.1 相关源代码现身互联网档案馆，内容为 IBM OS/2 所用的 Windows 3.1 子系统，并非零售版完整代码</h1>
+    <p class="lede">一份标注为 IBM OS/2 2.x 版 Windows 3.1 源代码的光盘镜像 12 月 25 日出现在互联网档案馆，随后被 Hacker News 和多家科技媒体报道。讨论者认为，它不是微软零售版 Windows 3.1 的全部源代码。</p>
+    <div class="meta">
+      <span>2026-12-26</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面（Windows、macOS、Linux 发行）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>互联网档案馆 12 月 25 日出现一个名为“IBM OS/2 v2.x Windows 3.1 source code”的条目。页面说明称，这是一张光盘的原始镜像，内容是 IBM 在 OS/2 2.x 中实现的 Windows 3.1 源代码，创建者标注为 IBM 和 Microsoft，原始日期标注为 1997 年 7 月 19 日。条目的上传时间为 2026 年 12 月 25 日。</p>
+<p>同一天，Hacker News 上出现题为“Windows 3.1 source code from OS/2 leaked”的帖子，获得一百多个点数。希腊科技网站 iGuRu 12 月 25 日报道了这次上传，并指出页面列出的文件体积约为 647 MB。德国科技博客 BornCity 12 月 26 日撰文回顾此事，称一位读者在 12 月 25 日告诉作者 Windows 3.1 源代码已被泄露。</p>
+<p>IT之家 12 月 26 日 13:15 援引 BornCity 和 Hacker News 讨论报道称，这次流出的并不是微软零售版 Windows 3.1 的代码，而是随 OS/2 发行的 Windows 3.1 子系统代码。零售版 Windows 3.1 是微软在 DOS 之上运行的完整系统；WIN-OS/2 则是 IBM 改造后的版本，作为子系统运行在 OS/2 里。</p>
+<p>Hacker News 的评论中，有人认为这份代码可以作为独立的 Windows 3.1 安装版本构建，并能从 DOS 启动；也有人推测，它是微软提供给 IBM 用于开发 WIN-OS/2 的源码。这些说法来自网友讨论，没有得到微软或 IBM 的确认。BornCity 作者则认为，这套三十多年前的代码如今主要只有怀旧意义。</p>
+<p>Windows 3.1 于 1992 年 4 月 6 日发布，是微软第一个广泛普及的 16 位 Windows 版本，仍需运行在 DOS 之上。它带来了 TrueType 字体、拖放操作和早期多媒体支持，也是第一个随系统标准安装《扫雷》的 Windows 版本，推动图形界面在个人电脑上普及。</p>
+<p>上世纪八九十年代，微软与 IBM 曾合作开发 OS/2，后来分道扬镳，微软转向发展 Windows。OS/2 中保留 Windows 兼容子系统，正是这段合作关系的产物。因此，这份代码既反映了 Windows 3.1 的技术面貌，也与 IBM 的改造有关，不能简单等同于微软当年发布的零售版源代码。</p>
+<p>截至目前，微软没有公开回应这份代码的来源或版权问题。上传者身份、代码是否完整，以及它与零售版 Windows 3.1 源码的具体差异，都还没有权威说明。</p>
+<p>对普通读者来说，这件事的意义主要在计算机史上。Windows 3.1 的界面、字体和《扫雷》影响了一代个人电脑用户，但它的源代码一直没有正式公开。如今有一份相关代码可以公开获取，研究者和爱好者可以据此了解当年图形界面、内存管理和与 DOS 配合的实现方式。不过，由于代码来源和授权状态不明，直接下载、传播或用于商业用途都存在版权风险，微软也从未宣布放弃这部分代码的权利。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：互联网档案馆条目、iGuRu、BornCity 和 IT之家都指出，上传内容是 IBM OS/2 2.x 所用的 Windows 3.1 源代码，上传时间为 12 月 25 日。</li><li>一致：IT之家援引 Hacker News 讨论称，这不是微软零售版 Windows 3.1 的完整代码，而是 WIN-OS/2 子系统相关代码。</li><li>未确认：代码能否独立构建为零售版 Windows 3.1、是否为微软提供给 IBM 的源码树，均来自网友推测；微软未置评。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://borncity.com/blog/2026/12/26/aus-der-gruft-windows-3-1-quellcode-leak/" target="_blank" rel="noopener">BornCity</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ithome.com/1/047/866.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://en.iguru.gr/windows-3-1-source-code-leak-sto-internet-archive/" target="_blank" rel="noopener">iGuRu</a><span class="role">次要</span></li>
+        <li><a href="https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code" target="_blank" rel="noopener">Internet Archive 条目</a><span class="role">主来源</span></li>
+        <li><a href="https://news.ycombinator.com/item?id=51046210" target="_blank" rel="noopener">Hacker News 讨论</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
