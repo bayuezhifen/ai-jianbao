@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>马斯克称 Grok 4.8 在多项基准上领先 Gemini Neon，追上 Neon 2 可能需要 3.6T 模型 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Grok / xAI</div>
+    <h1>马斯克称 Grok 4.8 在多项基准上领先 Gemini Neon，追上 Neon 2 可能需要 3.6T 模型</h1>
+    <p class="lede">马斯克 12 月 27 日在 X 上回复蒂姆·斯威尼，谈到 Grok 4.8 与 Gemini Neon、Neon 2 的基准比较，并随后评价一款约 500B 规模的较小 Grok 模型速度很快。</p>
+    <div class="meta">
+      <span>2026-12-27</span>
+      <span class="dot"></span>
+      <span>Grok / xAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>北京时间 12 月 27 日 11:44，Epic Games 首席执行官蒂姆·斯威尼发帖说，很高兴看到 Gemini Neon 的排名上升，并表示下一款 Grok 模型也应该很快在榜单上往上走。他转发的是一条关于 Gemini 4 Neon 2 泄露基准的帖子。</p>
+<p>北京时间 12:31，马斯克回复斯威尼：“Grok 4.8 is bearing Neon on several benchmarks, but, if Neon 2 numbers are right, we probably need the 3.6T to match Neon 2”。原帖用词是 bearing。PANews 当天的英文快讯把这句话理解为 Grok 4.8 在多项基准上超过 Gemini Neon，并写道，如果与 Neon 2 相关的数据准确，可能需要 3.6T 参数规模的模型才能与之相当。</p>
+<p>北京时间 13:07，马斯克再次回复斯威尼：“These are the last AA benchmarks, but we’ve made many improvements since then”，并附上一张图。意思是，图中展示的是上一轮 Artificial Analysis 基准，此后模型还有多项改进。他没有在这条回复里给出新的具体分数。</p>
+<p>同一讨论里，用户 toklaxen 建议把那款 500B 模型作为 Grok Mini 发布，或推出另一款较小模型，去和 Terra、Sonnet 竞争。北京时间 13:24，马斯克回复：“The lil 500B Baby Grok is actually quite awesome. It’s insanely fast!”他称这款约 500B 的较小 Grok 表现不错，而且速度非常快，但没有说明它是否会单独发布，也没有给出发布时间。</p>
+<p>这些说法都来自马斯克本人的回复，属于对模型表现的口头判断。他没有公布完整基准表，也没有说明 Grok 4.8 的发布安排。此前他曾提到 3.6T 循环模型已经开始训练。本条只记录这次对话里的新表述，不延伸为发布日期或版本更替的结论。</p>
+<p>斯威尼的原帖关注的是榜单变化，马斯克的回复则把比较对象分成两层：一是当前的 Neon，二是数字尚待核实的 Neon 2。对 Neon 2，他用了条件句，前提是相关数字属实。外界目前能核对的，是这些原话本身，以及 PANews 对其中一句的转述。</p><p>这场讨论的起点，是斯威尼转发的 Neon 2 泄露基准帖，以及他对下一款 Grok 模型榜单表现的期待。马斯克没有直接评价那张泄露图是否准确，而是分别谈到 Grok 4.8 与 Neon 的多项基准，以及在 Neon 2 数字属实的前提下，追平它可能需要的模型规模。</p>
+<p>关于 500B 模型，提问者把它和 Terra、Sonnet 这类较小模型放在一起比较，并建议作为 Mini 版本推出。马斯克的回答只评价了速度和表现，没有承诺产品名称或开放时间。因此，这条消息能确认的是他对基准比较和较小模型速度的说法，而不是一次正式发布。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>一手来源：三条说法均来自马斯克在 X 上的回复，时间分别为北京时间 12 月 27 日 12:31、13:07 和 13:24。</li><li>转述：PANews 将 “bearing Neon” 理解为在多项基准上超过 Gemini Neon，并提到若 Neon 2 数据准确，可能需要 3.6T 模型才能相当。</li><li>待确认：马斯克没有公布完整分数，也没有说明 500B 模型或 Grok 4.8 的发布安排。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://x.com/elonmusk/status/2137043760143814680" target="_blank" rel="noopener">马斯克 X 回复：Grok 4.8 与 Neon</a><span class="role">主来源</span></li>
+        <li><a href="https://x.com/elonmusk/status/2137052839180681674" target="_blank" rel="noopener">马斯克 X 回复：上一轮 AA 基准</a><span class="role">主来源</span></li>
+        <li><a href="https://x.com/elonmusk/status/2137056991436538192" target="_blank" rel="noopener">马斯克 X 回复：500B Baby Grok</a><span class="role">主来源</span></li>
+        <li><a href="https://x.com/TimSweeneyEpic/status/2137031870064054607" target="_blank" rel="noopener">蒂姆·斯威尼 X 帖</a><span class="role">次要</span></li>
+        <li><a href="https://www.panews.io/articles/01a2b5d5-7a6b-754b-a9d1-7a7b1c1486e5" target="_blank" rel="noopener">PANews</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

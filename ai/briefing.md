@@ -1,61 +1,61 @@
-# IT 行业简报 · 2026-12-27 08:20（Asia/Shanghai）
+# IT 行业简报 · 2026-12-27 14:00（Asia/Shanghai）
 
-覆盖窗口：2026-12-26 14:00 – 2026-12-27 08:20（Asia/Shanghai，昨日午后及隔夜全球与中文 IT 要闻）
+覆盖窗口：2026-12-27 08:20 – 2026-12-27 14:00（Asia/Shanghai）。晨报未收录、今日中文科技媒体继续报道的条目一并补入。
 
 ## 行业
-- **Blackboard 因安全事件将学习管理系统全球下线，比利时多所大学受影响，公司称受影响客户为“少数”，恢复至少还需 24 小时**：Blackboard 美东时间 12 月 26 日 04:47（北京时间 17:47）在状态页发布通知，称正在调查一起影响 Blackboard LMS 的安全事件，并出于预防将系统下线。美东时间 12 月 26 日 16:24 的更新称，公司正在确认受影响客户，认为只涉及“一部分”LMS 客户，并预计恢复至少还需要 24 小时。 ([Blackboard 状态页](https://status.blackboard.com/incidents/c35ypdd8l8zq))
+- **仓颉输入法发明人朱邦复于 12 月 25 日凌晨逝世，享年 89 岁；他在 1982 年放弃仓颉输入法专利权，供各界免费使用**：朱邦复工作室 12 月 25 日清晨在官网留言板公告，朱邦复已于当日凌晨 3 时 55 分安详辞世。中央社 12 月 26 日报道，他有“中文电脑之父”之称，1976 年发表后来被命名为“仓颉输入法”的形意检字法。IT之家 12 月 27 日 09:47 转发了这一消息。 ([中央社](https://www.cna.com.tw/news/ait/202612260140.aspx))
 
 ## OpenAI
-- 这窗口无新产品/无新进展（本窗口 OpenAI 官网新闻源最新仍为 12 月 23 日的文章。媒体报道 OpenAI 招聘实体零售店岗位，最早见于 12 月 24 日；亚马逊考虑向 OpenAI、Meta 的 AI 购物代理开放平台一事，此前各期已说明早于本窗口；智能体“虚拟婚礼”调查详情 12 月 25 日已有报道。）
+- 这窗口无新产品/无新进展（OpenAI 官网新闻源最新仍为 12 月 23 日的“Animating worlds”，本窗口没有新的产品或公司公告。）
 
 ## Claude / Anthropic
-- 这窗口无新产品/无新进展（本窗口 Anthropic 新闻页最新仍为 12 月 21 日发布的 Claude Opus 5.6 与 Sonnet 5.6。IT之家 17:02 汇总的声湃、蚂蚁 inclusionAI、原点星辉限制 Anthropic 获取或使用相关资源，分别发生在 12 月 22 日、此前数日和 12 月 24 日，属于对既有事件的汇总；METR 对 Anthropic 内部模型的评估报道也是对既有报告的解读。）
+- 这窗口无新产品/无新进展（Anthropic 新闻页最新仍为 12 月 21 日发布的 Claude Opus 5.6 与 Sonnet 5.6，本窗口未见新的模型或产品发布。）
 
 ## 英伟达 / NVIDIA
-- 这窗口无新产品/无新进展（本窗口英伟达官方博客最新仍为 12 月 18 日，没有新的产品或公司公告。Tom's Hardware 报道英伟达工程师拒绝一款面向 Linux 内核的 GeForce 显卡共享驱动，属于内核社区讨论，不是产品发布。）
+- 这窗口无新产品/无新进展（英伟达新闻稿页面最新仍为 12 月 14 日，本窗口没有新的产品或公司公告。黄仁勋致员工信一事发生在 12 月 21 日前后，早于本窗口。）
 
 ## Grok / xAI
-- **马斯克称“下一步是动态循环”，并回应训练集群利用率讨论：GPU 实际利用率高于 MFU 指标所显示的水平，更合理的衡量是集群功耗与最大可持续供电之比**：马斯克北京时间 12 月 26 日 16:40 回复网友关于循环模型的讨论时写道：“Dynamic looping is next”。12 月 27 日 01:03 他又回复称：“We’re running the GPUs much closer to peak utilization than ‘MFU’ would suggest.”并表示更现实的指标是训练集群的平均和峰值功耗除以可提供的最大持续功率，还提到“HBM power draw can be surprisingly significant”。 ([马斯克 X 回复：动态循环](https://x.com/elonmusk/status/2136743953839849542))
+- **马斯克称 Grok 4.8 在多项基准上领先 Gemini Neon，但若 Neon 2 的数字属实，要追上 Neon 2 可能需要 3.6T 模型**：马斯克北京时间 12 月 27 日 12:31 回复蒂姆·斯威尼时写道：“Grok 4.8 is bearing Neon on several benchmarks, but, if Neon 2 numbers are right, we probably need the 3.6T to match Neon 2”。13:07 他补充说，所附图表是上一轮 AA 基准，此后还有多项改进。13:24 他又说：“The lil 500B Baby Grok is actually quite awesome. It’s insanely fast!” ([马斯克 X 回复](https://x.com/elonmusk/status/2137043760143814680))
 
 ## Cursor
-- 这窗口无新产品/无新进展（本窗口 Cursor 官方更新日志最新一条仍为 12 月 7 日的多人协作智能体更新，未见新版本或功能发布。）
+- 这窗口无新产品/无新进展（Cursor 官方更新日志最新一条仍为 12 月 7 日的多人协作智能体更新，本窗口未见新版本或功能发布。）
 
 ## CPU / 服务器（Intel、AMD）
-- **新紫光集团宣布旗下智遨通“天胜一号”GPGPU 于 12 月 23 日在天津点亮：采用四层 DRAM 与两层逻辑芯片垂直堆叠，称不依赖 HBM3/HBM4**：新紫光集团 12 月 26 日宣布，这款 3D 近存计算 GPGPU 点亮后测试科目全部通过。公司称该架构最高支持八层垂直堆叠，单芯存储容量可达 120GB，搭载它的多卡服务器可支持万亿参数级大模型单机推理。本窗口 Intel 与 AMD 没有新的处理器或服务器平台发布。 ([IT之家](https://www.ithome.com/1/047/902.htm))
+- 这窗口无新产品/无新进展（本窗口 Intel 与 AMD 没有新的处理器或服务器平台发布。晨报已报的智遨通“天胜一号”GPGPU 点亮，没有新的进展。）
 
 ## 手机与端侧 SoC（高通、联发科、苹果硅）
-- **华为海思在开发者大会发布面向轻智能终端的 RISC-V 芯片 Hi3322V：双核架构，集成自研 2.5D 图形引擎和 Nano NPU，支持星闪 2.0，价格不到 2 美元**：海思 12 月 26 日在武汉举行的 2026 上海海思开发者大会上发布该芯片，主打智能手表、带屏 AI 音箱、桌面日历屏、家电小屏和两轮车中控等场景。芯片支持 LiteOS 与 OpenHarmony。本窗口高通、联发科、苹果硅没有新芯片发布。 ([IT之家](https://www.ithome.com/1/047/896.htm))
+- 这窗口无新产品/无新进展（本窗口高通、联发科和苹果硅没有新芯片发布。骁龙 7 Gen 6 的后续转述仍是此前已报的参考机消息，没有新的官方发布。）
 
 ## 存储与网络硬件（DRAM、SSD、交换机）
-- **SK 海力士宣布完成 HBM4E 研发并提前进入量产，首批量产的是 8 层堆叠、32GB 容量的产品，单引脚速率超过 16Gbps，能效比 HBM4 提升 20% 以上**：SK 海力士 12 月 27 日发布新闻稿，称客户需求正转向 8 层 32GB 的 HBM4E，因此提前量产，以便向多家全球客户提供量产级样品做验证。产品采用第六代 10nm 级（1c）制程的 32Gb DRAM 裸片、12nm 基础裸片和 MR-MUF 封装。 ([SK 海力士新闻稿](https://news.skhynix.com/en/mass-production-hbm4e/))
+- 这窗口无新产品/无新进展（本窗口存储与网络硬件没有新的量产或产品公告。SK 海力士 HBM4E 量产一事晨报已报，路透社 12 月 27 日的跟进没有新的规格或时间变化。）
 
 ## 群晖 / Synology（DSM、套件、安全通告、勒索与产品发布）
-- 这窗口无新产品/无新进展（经核查群晖全球站与中文站安全通告，最新仍为 12 月 22 日的 Synology-SA-26:25（PHP）；全球站与中文站新闻中心最新仍为 12 月 23 日的 MailPlus Migration Assistant；DSM 更新日志最新仍为 11 月 20 日的 7.4.1-90080 Update 2。威联通安全通告源最新仍为 11 月 13 日的 QSA-26-21，安全新闻最新为 11 月的 Plex2Shell 通知。）
+- 这窗口无新产品/无新进展（群晖全球站与中文站安全通告最新仍为 12 月 22 日的 Synology-SA-26:25（PHP）；中文站新闻最新仍为 12 月 23 日的 MailPlus Migration Assistant。本窗口未见新的 DSM、套件或安全通告。）
 
 ## 操作系统与桌面（Windows、macOS、Linux 发行）
-- 这窗口无新产品/无新进展（本窗口 Windows、macOS 与主流 Linux 发行版没有新的正式版本，kernel.org 稳定版最新仍为 12 月 23 日的 7.3.11。Kali Linux 2026.4 于 12 月 25 日发布，早于本窗口；用户反馈 Windows 11 可选“图形工具”功能导致 KB5143899 安装失败，属于个案反馈；Linux 7.5 的启动优化是开发分支补丁，均未单列。）
+- **Vanilla OS 创始人米尔科·布龙宾开发的 Sinty Desktop 开放候选版测试：基于 Wayland，自带 52 款应用，并提供 9 个发行版的安装说明**：Linuxiac 12 月 26 日报道，这款桌面环境此前名为 Singularity Desktop，现已进入候选版。IT之家 12 月 27 日 09:25 转述称，它支持 Arch Linux、Fedora 等 9 个发行版，界面采用顶部面板、底部 Dock 和类似 Spotlight 的搜索。 ([Linuxiac](https://linuxiac.com/you-can-now-try-sinty-a-new-wayland-desktop-for-linux/))
 
 ## 语言 / 运行时 / 框架
-- 这窗口无新产品/无新进展（本窗口 Rust、Python、Node.js、Go 官方博客和发布源没有新的正式版本。Rust 最新仍为 12 月 24 日的 1.101.0，Node.js 最新为 12 月 24 日的 27.0.0 alpha 版本。）
+- 这窗口无新产品/无新进展（本窗口 Rust、Python、Node.js 和 Go 官方博客没有新的正式版本。Rust 最新仍为 12 月 24 日的 1.101.0，Node.js 最新仍为 12 月 23 日的 27.0.0 alpha。）
 
 ## 开源治理与许可证
-- 这窗口无新产品/无新进展（本窗口未见新的开源许可证变更或治理争议。Freenet 1.0 于北京时间 12 月 25 日 23:58 发布，早于本窗口；围绕 Anthropic 的 MITNC 条款争议，此前各期已说明早于本窗口。）
+- 这窗口无新产品/无新进展（本窗口未见新的开源许可证变更或治理争议。）
 
 ## 开发者工具（IDE、CI、包管理，Cursor 以外）
-- **深度求索发布 DeepSeek Harness 0.4.0 首个候选版本 rc.1：新增会话全文搜索和辅助模型配置，工作区支持配置多个本地目录**：GitHub 发布记录显示，rc.1 于北京时间 12 月 27 日 00:14 发布，汇总了自 v0.3.0-rc.5 以来的主要变更，还包括长会话界面流畅度改进、MCP 服务器导入新增 Kimi Code、ZCode 和 Antigravity 来源，以及多项问题修复。 ([GitHub 发布页](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1))
+- **谷歌 Antigravity 负责人称，所有用户现在都可以直接从托管在 Google Cloud 上的远程智能体部署应用**：瓦伦·莫汉北京时间 12 月 27 日 02:55 在 X 发文：“All Antigravity users can now deploy their apps straight from their remote agents hosted on Google Cloud!”IT之家 11:32 报道，符合条件的谷歌 AI Pro 或 Ultra 个人账号可免绑信用卡，最多免费部署 10 个线上应用。 ([瓦伦·莫汉 X 帖](https://x.com/_mohansolo/status/2136898716070227969))
 
 ## 漏洞与勒索（CVE、大规模攻击）
-- **加拿大 Rogers 通报网络安全事件：第三方未经授权访问员工使用的内部系统，部分安大略、新不伦瑞克和纽芬兰与拉布拉多的互联网、电视客户资料可能被访问**：据加拿大通讯社报道，Rogers 发言人称公司 12 月 20 日通过主动监控发现事件，可能涉及的信息包括姓名、地址、邮箱、电话号码和账户号码，不包括信用卡号、出生日期或密码。公司已报警，并开始通知可能受影响的客户。 ([CBC News（加拿大通讯社）](https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997))
-- **印度班加罗尔电力公司 BESCOM 的屋顶光伏应用服务器遭 LockBit 3.0 勒索软件攻击，网站和应用无法访问，警方已立案**：据《印度教徒报》12 月 26 日报道，攻击发生在 12 月 24 日下午，服务器上的文件包括 MySQL 8.0 数据库被加密，桌面留下勒索信。BESCOM 已向印度计算机应急响应小组报告，警方正在调查影响范围。另有报道称电网供电未受影响。 ([The Hindu](https://www.thehindu.com/news/cities/bangalore/lockbit-30-ransomware-attack-cripples-bescoms-solar-rooftop-application-and-website/article71858826.ece))
+- **财新报道：50 多家第三方支付机构的银企直连结算账户遭黑客借助 AI 工具入侵，个别企业被盗划数百万元**：财新 12 月 26 日 18:56 报道，最近一波攻击发生在 12 月 24 日夜间。支付行业人士称，攻击者进入企业侧 ERP、OA 系统后修改代码，再通过银企直连接口向银行下发划款指令。IT之家 12 月 27 日 10:28 转述了这一报道。 ([财新](https://finance.caixin.com/2026-12-26/102519369.html))
+- **美国 Orlando Health 确认系统中断源于 ARTEX 相关的 AI 辅助网络攻击；机构称攻击已被控制，但恢复仍需外部专家确认系统安全**：Orlando Health 12 月 26 日表示，根据目前调查，事件已被控制，接下来要由顾问出具系统安全确认，才能与 Epic 等第三方应用供应商规划恢复。IT之家 12 月 27 日 11:11 报道，电子系统暂不可用期间，医护人员改用纸笔处理部分工作。 ([WFTV](https://www.wftv.com/news/local/orlando-health-says-cyberattack-is-contained-begins-planning-system-restoration/PQJJ54ZRPBGVLFUNTTWK7VEEXY/))
 
 ## 身份与访问（SSO、零信任）
-- 这窗口无新产品/无新进展（本窗口检索身份认证、SSO 与零信任相关报道，未见新的重大发布或攻击通报。Steam 为开发者引入 Sumsub 身份验证，属于平台流程调整，未单列。）
+- 这窗口无新产品/无新进展（本窗口检索身份认证、SSO 与零信任相关报道，未见新的重大发布或攻击通报。）
 
 ## 隐私与监管（个保、网安、出口管制）
-- 这窗口无新产品/无新进展（本窗口未见新的隐私或出口管制决定。中国商务部表示将对美国芯片出口管制法案坚决反制，此前各期已报；全国数据工作会议提出 2027 年支持合法获取的数据用于 AI 训练，央视新闻报道于 12 月 26 日 10:17 发布，早于本窗口。）
+- **索尼通知用户：PlayStation 隐私政策写明可能使用玩家个人信息训练 AI，且没有提供专门的退出选项**：新版为第 10 版，2026 年 9 月 29 日生效，但不少玩家到 12 月下旬才收到“全球隐私政策更新”邮件。IT之家 12 月 27 日 09:07 报道，隐私设置可以限制个性化广告等项目，却没有针对 AI 训练的退出选项。索尼尚未说明是否已经开始用玩家数据训练模型。 ([Notebookcheck](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html))
 
 ## 消费电子
-- 这窗口无新产品/无新进展（本窗口消费电子以配色曝光、上市预测和翻新机开售为主，如三星 Galaxy S27 Ultra 配色、苹果 MacBook 触屏时间预测、华为 Mate 80 系列翻新机，没有重要的新品发布或系统更新。）
+- 这窗口无新产品/无新进展（本窗口消费电子以定档、官网现身和配件上市为主，如荣耀 X90 Pro Max 定档 1 月 4 日、华为 nova 17 View 现身官网，没有重要的新品发布或系统更新。）
 
 ## 大厂平台政策（应用商店、广告、支付）
-- **抖音集团发布同质化 AI 剧治理公告：严重同质化内容集中的账号将被限制当月 AI 短剧上传数量，首批通知 12 月 28 日发送**：公告称，治理范围内账号当月可上传的新剧数量按“上月上架剧数减去其中严重同质化剧数”计算，达到额度后原则上不再支持当月继续上传；平台还明确不得通过更换主体、新开或借用账号规避治理。 ([新浪科技](https://finance.sina.com.cn/tech/roll/2026-12-26/doc-inkfmpue6675545.shtml))
+- 这窗口无新产品/无新进展（本窗口没有新的应用商店、广告或支付政策公告。苹果为 iOS 27.4 的 App Store 准备实时活动一事来自代码线索，尚未正式发布；抖音同质化 AI 剧治理公告晨报已报。）
