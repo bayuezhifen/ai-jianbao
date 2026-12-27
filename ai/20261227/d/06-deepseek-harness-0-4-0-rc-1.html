@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深度求索发布 DeepSeek Harness 0.4.0 首个候选版本 rc.1：新增会话全文搜索和辅助模型配置，工作区支持配置多个本地目录 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">开发者工具（IDE、CI、包管理，Cursor 以外）</div>
+    <h1>深度求索发布 DeepSeek Harness 0.4.0 首个候选版本 rc.1：新增会话全文搜索和辅助模型配置，工作区支持配置多个本地目录</h1>
+    <p class="lede">深度求索在 GitHub 发布 DeepSeek Harness 0.4.0 的首个候选版本 rc.1，新增会话全文搜索、按任务选择辅助模型等功能，并修复了一批问题。</p>
+    <div class="meta">
+      <span>2026-12-27</span>
+      <span class="dot"></span>
+      <span>开发者工具（IDE、CI、包管理，Cursor 以外）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>深度求索在 GitHub 上发布了 DeepSeek Harness 0.4.0 的首个候选版本 rc.1。发布记录显示，rc.1 的发布时间是世界标准时间 12 月 26 日 16:14，即北京时间 12 月 27 日 00:14，落在本期覆盖窗口内。同一时间前后还发布了 0.4.0 的 alpha.3，更早的 alpha.2 发布于北京时间 12 月 26 日 15:14。</p>
+<p>发布说明称，作为 0.4.0 系列的首个候选版本，rc.1 汇总了自 v0.3.0-rc.5 以来的主要用户和开发者相关变更。候选版本意味着功能已基本确定，但仍可能在正式版前继续修正问题。</p>
+<p>新增功能有三项。第一是会话全文搜索：侧边栏可以搜索会话标题、正文、思考过程和工具调用内容，并接入了模型可用的搜索工具。第二是辅助模型配置：用户可以在标题生成、翻译、时间线和自动审查等功能中，按任务分别选择模型，迁移方式见升级指南。第三是工作区支持配置多个本地目录，方便在一个工作区里同时处理分散在不同目录的代码。</p>
+<p>体验优化方面，发布说明提到改善了长会话界面在加载、滚动、输入、输出和切换时的流畅度；停止生成后，可以通过输入框主按钮恢复发送队列中的消息；会话面板的后台任务列表会隐藏尚未转入后台的前台命令，并优先显示任务描述。插件管理改为双栏导航并固定搜索框，MCP 服务器导入新增 Kimi Code、ZCode 和 Antigravity 来源。电脑操作相关的 CUA 功能新增鼠标相对位移，并改善了系统键鼠授权和目标应用激活机制。</p>
+<p>问题修复覆盖多个平台。例如修复了 Windows 上 CUA 在多显示器缩放比例不同时点击和拖拽位置偏移的问题，修复了 macOS 系统窗口截屏选中 CUA 提示面板导致失败的问题，修复了修改系统提示词相关配置时触发服务重启的问题，以及 QQ 与飞书即时通讯渠道的图片显示、文件上传等问题。</p>
+<p>IT之家 12 月 27 日 07:00 报道了这次发布，概述与 GitHub 发布说明一致。对于使用 DeepSeek Harness 的开发者，这次更新的重点是会话检索、按任务分配模型和多目录工作区，属于功能迭代，不是新模型发布。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：GitHub 发布记录与 IT之家报道均显示，rc.1 新增会话全文搜索、辅助模型配置，并支持工作区配置多个本地目录。</li><li>时间核对：GitHub 记录的发布时间为 2026-12-26T16:14:27Z，即北京时间 12 月 27 日 00:14。</li><li>说明：rc.1 是候选版本，正式版 0.4.0 尚未发布。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1" target="_blank" rel="noopener">GitHub 发布页</a><span class="role">官方</span></li>
+        <li><a href="https://www.ithome.com/1/047/995.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

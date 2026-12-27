@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>印度班加罗尔电力公司 BESCOM 的屋顶光伏应用服务器遭 LockBit 3.0 勒索软件攻击，网站和应用无法访问，警方已立案 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索（CVE、大规模攻击）</div>
+    <h1>印度班加罗尔电力公司 BESCOM 的屋顶光伏应用服务器遭 LockBit 3.0 勒索软件攻击，网站和应用无法访问，警方已立案</h1>
+    <p class="lede">印度班加罗尔电力供应公司 BESCOM 报告，其分布式屋顶光伏应用服务器遭 LockBit 3.0 勒索软件攻击，相关网站和应用无法访问，警方已立案调查。</p>
+    <div class="meta">
+      <span>2026-12-27</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索（CVE、大规模攻击）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>《印度教徒报》12 月 26 日报道，班加罗尔电力供应有限公司（BESCOM）报告，其分布式太阳能光伏（DSPV）应用服务器遭到勒索软件攻击，攻击者据称使用 LockBit 3.0 加密文件，导致相关网站和应用无法访问。</p>
+<p>根据 BESCOM 代表 Uma H.M. 提交的报案材料，攻击发生在 12 月 24 日下午 3 点至 3 点 30 分之间。报道称，攻击者加密了服务器上的全部文件，包括关键的 MySQL 8.0 数据库，并把文件扩展名改为“LockBit”，还在服务器桌面留下了勒索信。</p>
+<p>班加罗尔中央网络经济与麻醉品犯罪警察部门根据 BESCOM 的投诉，依据《2000 年信息技术法》第 66 条和第 66C 条立案。事件也已在国家网络犯罪举报门户登记，BESCOM 同时向印度计算机应急响应小组（CERT-In）报告了此事。</p>
+<p>警方表示，LockBit 3.0 是一种常与双重勒索手法相关的勒索软件，攻击者在加密系统之前先窃取数据，并威胁在暗网泄露网站上公开这些信息。报道没有说明此次是否有数据被窃取，也没有提到攻击者提出的赎金金额。</p>
+<p>Texial 的报道称，受影响的是面向用户的屋顶光伏服务，包括并网申请和发电相关记录的办理，电网配电和变电站供电保持正常，没有受到影响。这一说法来自该媒体的报道，《印度教徒报》的报道没有专门讨论供电是否受影响。</p>
+<p>警方已接手进一步调查，以确定事件影响范围、查明作案者并厘清攻击经过。BESCOM 的投诉人请求警方依据信息技术法相关条款立案，追查幕后人员。截至报道时，网站和应用何时恢复、是否有用户数据外泄，都还没有公开结论。</p><p>屋顶光伏申请平台虽然不直接控制电网运行，但承担着用户申请、审批和结算相关记录的管理。服务器和数据库被加密后，新的并网申请和已有记录查询都会受到影响。对公用事业机构而言，这类面向公众的业务系统往往与内部网络相连，及时隔离受影响服务器、核查备份是否可用，是恢复服务的关键。目前没有公开信息表明攻击者已经公布窃取的数据。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：《印度教徒报》与 Texial 均报道，BESCOM 的分布式屋顶光伏应用服务器于 12 月 24 日遭 LockBit 3.0 攻击，文件被加密，警方已立案，事件已报告 CERT-In。</li><li>补充：Texial 称电网供电未受影响，《印度教徒报》未提及这一点。</li><li>待确认：是否有数据被窃取、赎金要求以及服务恢复时间。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.thehindu.com/news/cities/bangalore/lockbit-30-ransomware-attack-cripples-bescoms-solar-rooftop-application-and-website/article71858826.ece" target="_blank" rel="noopener">The Hindu</a><span class="role">主来源</span></li>
+        <li><a href="https://texial.net/news/bescom-lockbit-ransomware-attack/" target="_blank" rel="noopener">Texial</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

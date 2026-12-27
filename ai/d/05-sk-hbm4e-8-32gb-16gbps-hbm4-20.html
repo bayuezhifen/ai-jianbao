@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SK 海力士宣布完成 HBM4E 研发并提前进入量产，首批量产的是 8 层堆叠、32GB 容量的产品，单引脚速率超过 16Gbps，能效比 HBM4 提升 20% 以上 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">存储与网络硬件（DRAM、SSD、交换机）</div>
+    <h1>SK 海力士宣布完成 HBM4E 研发并提前进入量产，首批量产的是 8 层堆叠、32GB 容量的产品，单引脚速率超过 16Gbps，能效比 HBM4 提升 20% 以上</h1>
+    <p class="lede">SK 海力士 12 月 27 日宣布完成新一代 AI 内存 HBM4E 的研发并开始量产，首批量产产品为 8 层堆叠的 32GB HBM4E，量产时间早于原计划。</p>
+    <div class="meta">
+      <span>2026-12-27</span>
+      <span class="dot"></span>
+      <span>存储与网络硬件（DRAM、SSD、交换机）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>SK 海力士 12 月 27 日发布新闻稿，宣布公司已完成新一代面向 AI 的超高性能 DRAM 产品 HBM4E 的研发，并开始量产。韩国时报报道称，公司原计划在明年年初量产，此次属于提前启动，目的是应对客户需求的变化。</p>
+<p>此次进入量产的是 8 层堆叠的 HBM4E，由 8 颗容量为 32Gb 的 DRAM 裸片垂直堆叠而成，总容量 32GB。SK 海力士表示，随着 AI 基础设施演进，客户对 HBM 容量和堆叠层数的需求正转向 8 层 32GB 产品。韩国时报分析称，AI 加速器厂商近来更看重内存容量、带宽、能效和成本之间的平衡，而不是单纯追求最大容量；HBM4E 使用 32Gb 裸片后，可以用较少的层数获得足够容量，同时避开更高堆叠带来的部分技术难题。</p>
+<p>SK 海力士称，今年 6 月已开始向客户提供 12 层、48GB 的 HBM4E 样品，同时准备了 8 层版本，因此能够较快响应市场变化并提前量产。公司还表示，8 层 HBM4E 在样品阶段的验证中获得多家大型科技客户认可，性能和稳定性超出预期。</p>
+<p>性能方面，公司称 HBM4E 相比上一代 HBM4 在性能和能效上都有明显提升，单引脚数据传输速率超过 16Gbps，能效提升超过 20%。工艺方面，产品采用 SK 海力士第六代 10nm 级（1c）制程的 32Gb DRAM 裸片，搭配 12nm 基础裸片和先进 MR-MUF 封装技术。MR-MUF 是在堆叠裸片之间的间隙注入液态保护材料，以保护电路。</p>
+<p>SK 海力士 AI 基础设施负责人、首席营销官金主善表示，提前量产可以向多家全球客户提供量产级产品用于验证，并加快针对客户系统的优化；公司将与客户密切合作，配合各自的产品上市节奏，在客户需要时开始大规模供货。</p>
+<p>SK 海力士没有在新闻稿中公布具体产能、客户名称或价格。对公司而言，提前量产的意义在于尽早把产品交到客户手中验证，为后续大规模出货做准备；实际出货规模要看客户的验证进度和产品上市安排。</p><p>HBM 是 AI 加速器的关键配套存储，堆叠层数和单颗容量直接影响加速器的内存带宽与容量。SK 海力士此次优先量产 8 层产品，反映出客户在容量和成本之间的取舍正在变化。三星、美光等竞争对手在 HBM4E 上的进度，将影响明年 AI 内存市场的竞争格局。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：SK 海力士新闻稿、韩国时报和 IT之家均报道，公司已完成 HBM4E 研发并开始量产，首批量产产品为 8 层 32GB HBM4E。</li><li>多方一致：单引脚速率超过 16Gbps，能效比 HBM4 提升超过 20%，采用 1c 制程 32Gb 裸片、12nm 基础裸片和 MR-MUF 封装。</li><li>分歧说明：新闻稿称开始量产，韩国时报称量产时间早于原计划的明年年初；两者并不矛盾。</li><li>待确认：产能、客户名单和价格未公布。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://news.skhynix.com/en/mass-production-hbm4e/" target="_blank" rel="noopener">SK 海力士新闻稿</a><span class="role">官方</span></li>
+        <li><a href="https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e" target="_blank" rel="noopener">The Korea Times</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/048/009.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

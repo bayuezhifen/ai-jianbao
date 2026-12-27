@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>华为海思在开发者大会发布面向轻智能终端的 RISC-V 芯片 Hi3322V：双核架构，集成自研 2.5D 图形引擎和 Nano NPU，支持星闪 2.0，价格不到 2 美元 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">手机与端侧 SoC（高通、联发科、苹果硅）</div>
+    <h1>华为海思在开发者大会发布面向轻智能终端的 RISC-V 芯片 Hi3322V：双核架构，集成自研 2.5D 图形引擎和 Nano NPU，支持星闪 2.0，价格不到 2 美元</h1>
+    <p class="lede">华为海思 12 月 26 日在武汉举行的 2026 上海海思开发者大会上，发布面向轻智能终端的 RISC-V 芯片 Hi3322V，主打智能手表等带屏小设备。</p>
+    <div class="meta">
+      <span>2026-12-27</span>
+      <span class="dot"></span>
+      <span>手机与端侧 SoC（高通、联发科、苹果硅）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>12 月 26 日，2026 上海海思开发者大会在武汉光谷希尔顿酒店举行。华为旗下上海海思在会上发布了面向轻智能终端的 RISC-V 芯片 Hi3322V。海思称这颗芯片“一颗顶五颗”，把处理器、图形、AI、音频和无线通信集成在一起，目标是降低智能穿戴等设备的硬件成本。</p>
+<p>处理器方面，Hi3322V 采用 RISC-V LINX 双核架构，主核 MCPU 频率 266MHz，连接核 BCPU 频率 64MHz。主核可以进入深度睡眠，连接核继续维持无线连接，从而降低设备功耗。AI 方面，芯片内置基于达芬奇架构的 Nano NPU，主频 200MHz，INT8 算力 50 GOPS，支持端侧语音处理、多路拾音、降噪和智能唤醒。海思称其关键词检测耗时 1.1 毫秒。</p>
+<p>图形方面，芯片搭载海思自研的仿 3D GPU，实际是 2.5D 图形引擎，支持矢量绘制 8 倍抗锯齿、多图层合成、高斯模糊以及 JPEG 和 H.264 解码，可支持 60fps 动效和圆形屏幕。音频部分采用 HiFi3 DSP，支持降噪、回声消除、音频编码、四轨混音和低功耗硬件唤醒。</p>
+<p>无线通信方面，Hi3322V 支持星闪 2.0 和蓝牙 6.0 双模。系统方面，芯片支持 LiteOS 与 OpenHarmony，配套的 HiDiTing 平台适配 OpenHarmony 5.1，可对接鸿蒙应用生态。快科技报道称，相关开源鸿蒙应用已超过 100 款。芯片还内置 TEE 安全环境，封装为 TFBGA，尺寸 5.9mm×7.4mm，工作温度范围为 -30℃ 至 85℃。</p>
+<p>海思给出的应用场景包括智能手表、带屏 AI 音箱、桌面日历屏、家电小屏和两轮车中控。配套的 HiDiTing 模组平台由 Hi3322 SoC、Hi2131 Cat1 通信芯片和 Hi2871W GNSS 定位芯片组成，便于厂商在需要蜂窝通信和定位时扩展。</p>
+<p>价格方面，海思称 Hi3322V 价格不到 2 美元，约合人民币 13 元多，对标市场上 3 至 4 美元的方案。以上规格和价格均来自海思的介绍及媒体援引的官网信息，目前没有第三方实测。对于手表、音箱这类对成本和功耗敏感的设备，集成度和单价是这颗芯片的主要卖点。</p><p>海思此次选择在开发者大会上发布这颗芯片，也与开源鸿蒙生态的扩展有关。IT之家同日报道，基于开源鸿蒙的智能硬件已突破 13.5 亿台，星闪芯片累计出货超过 3.8 亿颗。Hi3322V 同时支持 OpenHarmony 和星闪 2.0，面向的正是这类轻量智能设备。不过，开发者大会上的发布并不意味着终端产品已经上市，搭载该芯片的具体产品型号和上市时间尚未公布。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：IT之家与快科技均报道，海思 12 月 26 日在武汉的 2026 上海海思开发者大会上发布 Hi3322V，采用 RISC-V LINX 双核架构，支持星闪 2.0 和蓝牙 6.0。</li><li>多方一致：Nano NPU 的 INT8 算力为 50 GOPS，芯片支持 LiteOS 与 OpenHarmony，价格不到 2 美元。</li><li>待确认：功耗、实际性能和供货时间没有第三方测试数据。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/047/896.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://news.mydrivers.com/1/1176/1176285.htm" target="_blank" rel="noopener">快科技</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
