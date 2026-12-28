@@ -47,7 +47,7 @@
 ## 漏洞与勒索（CVE、大规模攻击）
 - **法国 Mistral AI 通知客户：11 月发生安全事件，不明第三方未经授权访问了部分 Vibe 沙盒环境，可能涉及源代码和凭据**：彭博社 12 月 27 日报道，Mistral 称事件发生在 11 月，数小时内得到控制，被盗凭据已撤销，受影响的沙盒环境已全部停用。据报道，客户通知邮件于 12 月 24 日发出，涉及 2026 年 11 月 3 日和 4 日创建的沙盒。Mistral 表示无法确认这些环境里具体存有哪些数据。 ([来源](https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says))
 - **英国运营商沃达丰确认数据泄露：不足 2.5 万名客户受影响，部分人的银行账号和部分支付卡信息可能被访问**：BleepingComputer 12 月 27 日报道，沃达丰称 12 月 22 日发现系统遭未经授权访问，随即下线受影响系统。泄露通知显示，被访问的信息可能包括邮箱和联系方式、部分支付卡信息、银行账号和银行代码，以及近期购机记录，但不包括 PIN 码、网银登录信息或密码。沃达丰称通信服务未受影响。 ([来源](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/))
-- **知名 BT 网站 EZTV 遭入侵，大量电视剧下载链接被换成含 Windows 恶意程序的 ZIP 压缩包**：TorrentFreak 抽查 EZTV 公开 API 的 500 个资源条目，其中 498 个指向 ZIP 压缩包。IT之家 12 月 27 日 17:43 转述称，问题在 12 月 25 日圣诞节当天被用户发现。截至 12 月 26 日晚间，恶意链接仍然存在，网站运营方尚未公开回应。 ([来源](https://www.ithome.com/1/048/209.htm))
+- **知名 BT 网站 EZTV 遭入侵，大量电视剧下载链接被换成含 Windows 恶意程序的 ZIP 压缩包**：TorrentFreak 抽查 EZTV 公开 API 的 500 个资源条目，其中 498 个指向 ZIP 压缩包。IT之家 12 月 27 日 17:43 转述称，问题在 12 月 25 日圣诞节当天被用户发现。截至 12 月 26 日晚间，恶意链接仍然存在，网站运营方尚未公开回应。 ([TorrentFreak](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/))
 
 ## 身份与访问（SSO、零信任）
 - 这窗口无新产品/无新进展（本窗口检索身份认证、SSO 与零信任相关报道，未见新的重大发布或攻击通报。）
