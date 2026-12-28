@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Asahi Linux 发布进展报告：M5 系列 Mac 已能启动 Linux，M3 全系支持 KVM 硬件加速虚拟机 · IT 行业简报</title>
+<title>国家计算机病毒应急处理中心通报：境内发现针对 Windows 人工智能开发环境的木马，会挖矿并窃取编程助手和浏览器登录凭据 · IT 行业简报</title>
 <style>
   :root {
     color-scheme: light;
@@ -171,34 +171,33 @@
 <body>
   <div class="wrap">
     <a class="back" href="../">← 返回本期简报</a>
-    <div class="sec-label">操作系统与桌面</div>
-    <h1>Asahi Linux 发布进展报告：M5 系列 Mac 已能启动 Linux，M3 全系支持 KVM 硬件加速虚拟机</h1>
-    <p class="lede">Asahi Linux 在 Linux 7.4 发布后公布新一期进展报告，M5 支持仍处于早期启动阶段，M3 的虚拟化和触控板体验则有了更实际的改进。</p>
+    <div class="sec-label">漏洞与勒索（CVE、大规模攻击）</div>
+    <h1>国家计算机病毒应急处理中心通报：境内发现针对 Windows 人工智能开发环境的木马，会挖矿并窃取编程助手和浏览器登录凭据</h1>
+    <p class="lede">国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室称，近日在我国境内发现针对 Windows 平台人工智能开发环境的木马病毒。</p>
     <div class="meta">
       <span>2026-12-28</span>
       <span class="dot"></span>
-      <span>操作系统与桌面</span>
+      <span>漏洞与勒索（CVE、大规模攻击）</span>
       
     </div>
     <div class="paper">
-      <div class="body"><p>致力于把 Linux 带到苹果芯片 Mac 上的 Asahi Linux 项目，在 Linux 内核 7.4 发布后公布了新一期进展报告。Linuxiac 12 月 27 日报道，报告显示项目已经开始支持苹果 M5 系列芯片，同时也在 M3 虚拟化、触控板和视频处理等方面取得进展。</p>
-<p>在 M5 方面，开发者 Yureka 已向 Linux 内核邮件列表提交了 M5 系列设备的初始设备树补丁。这些补丁足以让 Linux 启动，并在帧缓冲上显示企鹅图案。Linuxiac 指出，距离 M5 Mac 能够运行可用的 Linux 桌面还有很长的路。现阶段的意义主要在于证明启动流程已经打通，日常使用所需的图形、音频、网络等支持仍待后续开发。</p>
-<p>M3 用户的进展更实际一些。Asahi Linux 现在通过 KVM，也就是 Linux 内核自带的虚拟机管理程序，为整个 M3 系列提供硬件加速虚拟机。报告解释，苹果芯片没有采用 Arm 常见的中断控制器等设计，因此需要专门处理。这次实现扩展了此前针对 M1、M2 的一些变通方案，用来应对苹果中断控制器和 CPU 性能监控硬件的特殊之处。相关补丁已提交上游，并已包含在 Asahi 自己的内核中。</p>
-<p>触控板方面，报告称 MacBook 触控板的防误触此前效果不佳，一些用户甚至通过修改配置，让 libinput 以为触控板比实际更小。开发者发现，苹果触控板固件本身就能区分指尖、拇指和手掌。更新后的 hid-magicmouse 驱动会把这些信息传给 libinput，并过滤掉非主动点击状态下的点击事件，默认防误触效果明显改善，这一改进已经推送给用户。</p>
-<p>开发者 Yicong Hui 还编写了苹果 Taptic Engine 的 HID 驱动。Taptic Engine 负责模拟 MacBook 触控板的物理点击手感。报告称，等 libinput 支持到位后，用户将能调节点击压力和反馈，并设置深按动作，相当于在 Linux 下实现苹果的 Force Touch 功能。</p>
-<p>视频方面，Asahi 开发者为苹果专用的 MSR 硬件编写了驱动，这块硬件负责视频缩放、旋转和色彩转换。通过 VA-API 集成，应用可以把这些任务从 GPU 上分担出去，有助于保留硬件解码带来的省电效果。报告还提到，Michael Reeves 提交了 M3 系列芯片的 CPU 工作频率信息，这对能耗感知调度和 CPU 频率控制很重要。</p>
-<p>Phoronix 也在 12 月 27 日报道了这份报告，提到触控板改进和 M3 上的 KVM 支持。总体来看，Asahi Linux 的支持范围正在向新一代苹果芯片延伸，但 M5 目前仍只是早期启动支持。</p></div>
+      <div class="body"><p>澎湃新闻 12 月 28 日 12:53 刊发央视新闻报道，IT之家同日 11:41 也作了报道。国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台，近日在我国境内发现针对 Windows 平台人工智能开发环境的木马病毒。</p>
+<p>通报称，该木马伪装成 Windows 系统服务，隐藏在操作系统后台长期驻留。它会利用本机 CPU 和 GPU 算力恶意挖矿，并意图窃取用户人工智能编程助手以及浏览器中存储的登录凭据，可能造成个人和所在单位敏感信息泄露及经济损失。</p>
+<p>在对抗检测方面，通报称木马采用 ConfuserEx 代码保护，并对敏感数据再次加密。运行后，它通过延时休眠、反调试、伪造签名证书、进程镂空加载和多级持久化等手段规避检测。</p>
+<p>在隐蔽通信方面，木马依托加密 WebSocket 控制通道和多节点容灾架构维持联系，会主动避开进程监测工具，并可根据 GPU 温度、系统资源空闲状态等条件调节挖矿强度。通报称，它可在后台执行 7 款主流挖矿程序，支持用主机 CPU 或 GPU 挖掘 30 余个币种，并窃取流行人工智能编程助手、即时通信软件的登录凭据，以及 18 款主流浏览器中保存的登录凭据。</p>
+<p>央视新闻列出的风险包括三类。一是敏感信息泄露：木马可窃取 Chrome、Edge 等浏览器中保存的 Cookie，进而获取相关服务的登录凭据，攻击者可能仿冒用户身份继续窃取信息。二是知识产权：窃取人工智能编程助手的登录凭据后，用户的私有代码库可能面临泄露。三是经济损失：挖矿会增加电费、加快设备老化，凭据被盗也可能导致用户购买的 Token 被盗用。</p>
+<p>通报建议，网络用户特别是单位网络安全管理员，针对内网和人工智能开发应用终端开展排查。一旦发现感染，应立即隔离主机，更改可能泄露的登录凭据，再做数据备份和系统恢复。同时建议不要在浏览器中保存重要登录凭据，规范管理 AI 智能体工具的凭证和访问权限，并从官方正规渠道获取软件。来源不明的安装包、插件和文件，可用国家计算机病毒协同分析平台检测。</p>
+<p>通报没有公布感染数量、首次发现的具体日期，也没有给出样本哈希。对开发团队来说，更直接的提醒是：人工智能开发机往往同时具备较强 GPU 和多类编程工具登录状态，一旦被植入此类木马，损失可能同时落在算力、账号和代码访问权限上。</p></div>
     </div>
     <div class="cross-check">
       <h2>交叉核对</h2>
-      <ul><li>多方一致：Asahi Linux 官方进展报告与 Linuxiac 都确认，M5 系列设备的初始设备树补丁已提交上游，目前可启动 Linux 并显示帧缓冲画面。</li><li>多方一致：M3 全系已支持通过 KVM 运行硬件加速虚拟机，补丁已提交上游并包含在 Asahi 内核中。</li><li>一致：触控板防误触改进已经推送；Force Touch 相关功能需等待 libinput 支持。</li><li>未确认：M5 Mac 获得可用桌面支持的时间表。</li></ul>
+      <ul><li>一致：澎湃新闻转载的央视新闻，与 IT之家报道，均称国家计算机病毒应急处理中心等机构在境内发现针对 Windows 人工智能开发环境的木马，具备挖矿和窃取凭据能力。</li><li>一致：两处都提到伪装成系统服务、ConfuserEx、加密 WebSocket 控制通道，以及 7 款挖矿程序、30 余个币种、18 款浏览器。</li><li>未公布：感染规模、样本哈希和具体传播渠道。</li></ul>
     </div>
     <div class="sources">
       <h2>参考来源</h2>
       <ul>
-        <li><a href="https://asahilinux.org/2026/12/progress-report-7-4/" target="_blank" rel="noopener">Asahi Linux 官方博客</a><span class="role">官方</span></li>
-        <li><a href="https://linuxiac.com/asahi-linux-gets-linux-booting-on-apple-m5-macs/" target="_blank" rel="noopener">Linuxiac</a><span class="role">次要</span></li>
-        <li><a href="https://www.phoronix.com/news/Asahi-Linux-EOY2026" target="_blank" rel="noopener">Phoronix</a><span class="role">次要</span></li>
+        <li><a href="https://www.thepaper.cn/newsDetail_forward_34801079" target="_blank" rel="noopener">澎湃新闻（央视新闻）</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ithome.com/1/048/361.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
       </ul>
     </div>
     <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
