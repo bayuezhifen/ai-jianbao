@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>谷歌开始为最新一代 Gemini 模型部署密码分析防护，并更新生成式 AI 禁用政策 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">行业</div>
+    <h1>谷歌开始为最新一代 Gemini 模型部署密码分析防护，并更新生成式 AI 禁用政策</h1>
+    <p class="lede">谷歌表示，新防护旨在阻止 Gemini 被用于破解广泛使用的加密体系，同时尽量不影响防御安全、教学和科研用途。</p>
+    <div class="meta">
+      <span>2026-12-28</span>
+      <span class="dot"></span>
+      <span>行业</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>谷歌 DeepMind 近日发布说明，宣布开始为最新一代 Gemini 模型部署专门针对密码分析的防护措施。目前纳入范围的是 10 月发布的旗舰模型 Gemini 4 Carbon，以及 11 月发布的中端模型 Gemini 4 Neon。谷歌称，这些防护要阻止的是三类用法：用 Gemini 破解广泛使用的加密方案，削弱密码学所依赖的困难性假设，以及以影响密码学安全的方式缩小不同计算复杂度类别之间的差距。</p>
+<p>谷歌把这一决定放在近期密码分析进展的背景下解释。它指出，一些广泛部署的加密方案，在借助 AI 或量子计算机的攻击者面前，已经不如过去认为的那样安全，而 AI 正在加快破解常用加密体系的风险。12 月 2 日，美国国家安全局、网络安全和基础设施安全局以及国家网络总监办公室发布联合公告，呼吁加快向后量子加密迁移。谷歌与另外 7 家 AI 实验室和互联网企业共同承诺支持这一转型。</p>
+<p>与技术防护同步，谷歌将更新《生成式 AI 禁用政策》，更明确地写明禁止使用其模型降低广泛使用的加密体系的安全性。谷歌表示，这一决定是在与安全防御方充分讨论、并与美国政府沟通之后作出的，延续了此前对网络攻击和化学、生物、放射、核滥用风险的限制思路。</p>
+<p>外界关注的一个问题是，这类限制会不会误伤正常的安全研究和开发工作。谷歌称，防护经过了仔细调校，预计只会拦截数量有限的特定请求。从事防御工作的安全人员仍可用 Gemini 把代码迁移到后量子加密、用加密库加固软件，也可以照常做安全评审、重写系统模块和执行防御性安全运维。</p>
+<p>在学术场景中，谷歌表示 Gemini 会继续支持密码学和密码分析算法的教学用途，也会继续协助生成和检查数学证明，并提到此前借助 AlphaProof Code 对 Signal 协议做形式化验证的工作。谷歌同时承认，针对密码分析这类兼具攻防用途的操作，AI 防护偶尔会出现不必要的拒绝，团队正在持续调整以减少误判。</p>
+<p>TechCrunch 和 SiliconANGLE 在美国西部时间 12 月 27 日报道了这一消息，对应北京时间 12 月 28 日凌晨。TechCrunch 回顾，本月早些时候美国政府机构的相关声明曾引发外界对加密安全的猜测，并带动加密货币价格大幅下跌；当时 Anthropic 和 OpenAI 表示，它们发现的部分加密弱点“不会对公众构成直接威胁”。TechCrunch 还提到，Anthropic 此前宣布限制 Claude 用于 AI 研究的做法曾受到批评，已有网民认为谷歌正在走类似的路。</p>
+<p>目前谷歌没有公布防护的具体判定方式，也没有给出误拦截率。防护是否会扩展到其他 Gemini 模型，以及开发者在实际使用中会遇到多少误拒，还有待后续观察。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：谷歌 DeepMind 官方说明、TechCrunch、SiliconANGLE 和 IT之家都确认，谷歌已开始在 Gemini 4 Carbon 和 Gemini 4 Neon 上部署密码分析防护，并更新生成式 AI 禁用政策。</li><li>多方一致：谷歌称防护预计只影响少量特定请求，防御性安全、教学和数学证明等用途基本不受影响。</li><li>背景一致：各方都把此事与 12 月 2 日美国国家安全局等机构呼吁加快后量子迁移的公告联系起来。</li><li>未确认：防护的具体判定机制、误拦截比例，以及是否会扩展到其他模型。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener">Google DeepMind</a><span class="role">官方</span></li>
+        <li><a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" target="_blank" rel="noopener">TechCrunch</a><span class="role">次要</span></li>
+        <li><a href="https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/" target="_blank" rel="noopener">SiliconANGLE</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/048/262.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英国运营商沃达丰确认数据泄露，不足 2.5 万名客户受影响 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">漏洞与勒索</div>
+    <h1>英国运营商沃达丰确认数据泄露，不足 2.5 万名客户受影响</h1>
+    <p class="lede">沃达丰称 12 月 22 日发现系统遭未经授权访问，部分客户的联系方式、银行账号和部分支付卡信息可能被访问，通信服务未受影响。</p>
+    <div class="meta">
+      <span>2026-12-28</span>
+      <span class="dot"></span>
+      <span>漏洞与勒索</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>英国移动通信运营商沃达丰确认发生数据泄露，受影响客户不足 2.5 万人。BleepingComputer 12 月 27 日报道，沃达丰在给该媒体的声明中表示，公司于 2026 年 12 月 22 日发现系统遭到未经授权的访问，并立即下线了受影响的系统。</p>
+<p>沃达丰在声明中说：“我们的调查确认，未经授权的第三方访问了部分客户的少量信息。”公司表示已直接通知受影响客户，告知事件情况、可能被访问的信息、公司的应对措施，以及客户可以采取的保护步骤。</p>
+<p>BleepingComputer 援引一份在 Reddit 上流传的数据泄露通知称，可能被访问的客户数据包括：电子邮箱和联系方式、部分支付卡信息、银行账号和银行代码，以及沃达丰账户信息，例如近期购买的设备。通知同时说明，被访问的数据不包括 PIN 码、网上银行登录信息或密码。沃达丰表示，具体涉及哪些信息因客户而异。</p>
+<p>沃达丰称，自事件发生以来没有发现进一步的可疑活动，并已按惯例通知英国有关部门和监管机构，其中包括英国信息专员办公室。公司还表示，此次事件没有影响通信服务。</p>
+<p>目前沃达丰没有说明攻击者是如何进入系统的，也没有说明客户数据是否被导出。TechCrunch 和《卫报》12 月 27 日也报道了此事，标题都引用了沃达丰“部分客户的少量信息”这一说法。IT之家 12 月 28 日 07:44 转述了 TechCrunch 的报道。</p>
+<p>BleepingComputer 提到，英国沃达丰业务在 2025 年与 Three 合并后，服务约 2800 万客户，因此受影响人数在其英国用户中占比很小。不过，银行账号和部分支付卡信息一旦外泄，仍可能被用于诈骗或社会工程攻击，受影响客户需要留意冒充运营商或银行的来电和短信。</p>
+<p>这起事件发生在年底假期前后。近期多家机构披露了网络攻击或数据泄露事件，英国媒体也报道假期期间 AI 辅助攻击增多、部分应急响应团队负担加重。沃达丰没有把此次事件与这些攻击联系起来，外界目前也没有证据表明两者有关。</p>
+<p>后续值得关注的是，沃达丰是否会进一步说明入侵途径和数据是否被窃取，以及英国监管机构的调查结果。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>多方一致：BleepingComputer、TechCrunch、《卫报》和 IT之家都确认，沃达丰承认部分客户的少量信息被未经授权访问，受影响客户不足 2.5 万人。</li><li>一致：事件于 12 月 22 日被发现；沃达丰已通知受影响客户和英国监管机构，通信服务未受影响。</li><li>细节来源：被访问数据的具体类型来自流传的客户通知，沃达丰表示具体信息因客户而异。</li><li>未确认：攻击者的入侵方式，以及数据是否被导出。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/" target="_blank" rel="noopener">BleepingComputer</a><span class="role">主来源</span></li>
+        <li><a href="https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/" target="_blank" rel="noopener">TechCrunch</a><span class="role">次要</span></li>
+        <li><a href="https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack" target="_blank" rel="noopener">The Guardian</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/048/277.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
