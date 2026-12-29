@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SK 海力士将自家 3D 堆叠 DRAM 命名为 sHBM，计划明年推出样品，把 DRAM 直接堆叠在 GPU 上 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">存储与网络硬件（DRAM、SSD、交换机）</div>
+    <h1>SK 海力士将自家 3D 堆叠 DRAM 命名为 sHBM，计划明年推出样品，把 DRAM 直接堆叠在 GPU 上</h1>
+    <p class="lede">存储竞争的下一个焦点正从 HBM 转向 3D 堆叠 DRAM。SK 海力士给自己的方案起名 sHBM，并开始为性能验证准备封装设备。</p>
+    <div class="meta">
+      <span>2026-12-29</span>
+      <span class="dot"></span>
+      <span>存储与网络硬件（DRAM、SSD、交换机）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>韩国经济新闻 12 月 28 日报道，在存储半导体的领先地位之争中，业界关注点正从高带宽内存 HBM 转向 3D 堆叠 DRAM。继三星电子和美光科技之后，SK 海力士也加入这项技术的研发。IT之家当晚 21:49 转述了报道。</p>
+<p>这项技术的核心，是把 DRAM 直接堆叠在 GPU 等计算芯片之上。目前大多数 AI 加速器采用 GPU 与内存并排放置的布局。把内存叠到计算芯片上，可以缩短两者之间的距离，在提高带宽的同时降低功耗。</p>
+<p>业内人士 12 月 28 日透露，SK 海力士将自家的 3D 堆叠 DRAM 命名为“sHBM”。公司正在忠清北道清州市的尖端封装工厂 P&T6 安装相关设备，用来验证 sHBM 的性能。IT之家的转述称，SK 海力士计划明年推出原型产品；另有英文摘要称其计划明年推出样品、2027 年推出原型。两处对“样品”和“原型”的时间表述不完全一致，应以韩媒原文为准，目前能确认的是产品仍处于验证和早期开发阶段。</p>
+<p>命名上，三家厂商各有叫法。三星电子将自己的版本称为“zHBM”，美光科技称为“垂直 HBM”，英文缩写 vHBM。SK 海力士则使用 sHBM。名称不同，指向的都是把 DRAM 立体堆叠到计算芯片上的下一代方案。</p>
+<p>报道称，半导体制造商希望通过 3D 堆叠 DRAM 实现超过 7 万个数据输入输出通道，这一数量是第六代 HBM，也就是 HBM4 的 34 倍以上。通道数量增加，意味着计算芯片和内存之间可以同时传输更多数据，这对大模型训练和推理的内存带宽需求尤其重要。</p>
+<p>商业化时间仍然较远。报道预计，这项技术有望在 2030 年前后实现商业化。也就是说，明年的样品或原型并不等于可以交付客户的产品，距离大规模出货还有数年。</p>
+<p>KED Global 同日报道，SK 海力士和三星正在竞相开发可能接替 HBM 的 3D 堆叠 DRAM。报道认为，这类技术可能减弱英伟达对内存供应链的影响，因为芯片厂商和 AI 初创公司正在寻找定制方案，以降低计算成本和功耗。</p>
+<p>SK 海力士此前已开始量产 HBM4E，那是当前 HBM 路线上的下一代产品。sHBM 则是更往后的架构方向。公司尚未发布官方新闻稿说明 sHBM 的具体规格、客户或量产时间，现阶段信息主要来自业内人士和韩国媒体。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>一致：IT之家转述韩国经济新闻，SK 海力士将 3D 堆叠 DRAM 命名为 sHBM，正在清州 P&T6 安装验证设备。</li><li>分歧：英文摘要提到明年样品、2027 年原型；IT之家写的是明年推出原型。时间节点表述不完全一致。</li><li>待确认：SK 海力士官方规格、样品时间，以及 2030 年前后商用的具体节奏。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/048/777.htm" target="_blank" rel="noopener">IT之家（转述韩国经济新闻）</a><span class="role">主来源</span></li>
+        <li><a href="https://www.kedglobal.com/korean-chipmakers/newsView/ked202612280013" target="_blank" rel="noopener">KED Global</a><span class="role">次要</span></li>
+        <li><a href="https://longbridge.com/en/events/10000532" target="_blank" rel="noopener">Longbridge</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

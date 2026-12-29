@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>后续：Blackboard 确认学习管理系统全球下线源于安全入侵，起因是单点登录（SSO）配置问题，少数院校数据被访问 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">身份与访问（SSO、零信任）</div>
+    <h1>后续：Blackboard 确认学习管理系统全球下线源于安全入侵，起因是单点登录（SSO）配置问题，少数院校数据被访问</h1>
+    <p class="lede">12 月 27 日晨报报道 Blackboard 因安全事件将学习管理系统全球下线。公司随后说明，入侵来自单点登录配置问题，并已开始恢复服务。</p>
+    <div class="meta">
+      <span>2026-12-29</span>
+      <span class="dot"></span>
+      <span>身份与访问（SSO、零信任）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Blackboard 确认，其学习管理系统全球下线是因为一起安全入侵，入侵影响了部分客户环境。BleepingComputer 12 月 28 日报道，公司表示，未经授权的访问源于单点登录配置问题。12 月 27 日晨报曾报道 Blackboard 因安全事件将系统下线，当时尚未说明入侵原因，本期作为后续。</p>
+<p>Blackboard 在官方停机更新页面写道，公司已完成主要调查阶段。调查涉及通过单点登录配置问题，对少数客户学习管理系统环境进行的未经授权访问。系统于美东时间 12 月 26 日凌晨 2:30 下线，目的是限制攻击者继续活动、实施安全改进并调查事件。</p>
+<p>首席执行官 Matthew Pittinsky 在致社区的信中说，下线限制了未经授权一方的进一步访问，让内部工程团队能够连续处置，并加固系统，防范同一方或新的攻击者再次尝试。公司也称，下线为调查对方在少数客户环境中的活动争取了时间。</p>
+<p>Blackboard 表示，已联系所有其认为直接受影响的院校。除这些直接受影响的院校外，没有发生未经授权的数据访问。所有客户都因停机受到间接影响。公司已轮换被确认泄露的凭据。公告没有披露受影响院校的数量，也没有说明被访问的数据类型。</p>
+<p>恢复方面，Blackboard 从美东时间 12 月 27 日 18:30 开始恢复服务，预计在随后 24 到 36 小时内恢复可用。部分客户需要先修改身份验证配置，才能恢复访问。公司正在与这些客户，以及直接受影响的少数客户沟通。</p>
+<p>Blackboard 建议用户警惕钓鱼，启用多因素认证，并确保身份提供方同时签署 SAML 响应和断言。这一建议针对的是使用 SAML 单点登录的院校。部分客户如果配置不符合要求，恢复时间会更晚。</p>
+<p>Pittinsky 在信中道歉，并表示在当前网络威胁环境下，不能说风险已经结束。公司还要与第三方专家继续研究，并在服务恢复后向社区说明事件。截至 BleepingComputer 报道时，攻击者身份不明，也没有勒索组织宣称负责。</p>
+<p>Blackboard 被全球 70 多个国家的大学、学院和学校用于发布课程资料、布置作业、组织在线考试和师生沟通。这次事件说明，单点登录配置问题也可能成为进入多个客户环境的入口。受影响院校的具体名单和数据范围，仍待公司进一步披露。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>一致：Blackboard 官方停机更新与 BleepingComputer 均称，入侵源于单点登录配置问题，影响少数客户环境。</li><li>一致：系统于美东时间 12 月 26 日 2:30 下线，12 月 27 日 18:30 起开始恢复，部分客户需先调整认证配置。</li><li>待确认：受影响院校数量、被访问的数据类型和攻击者身份。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/" target="_blank" rel="noopener">BleepingComputer</a><span class="role">主来源</span></li>
+        <li><a href="https://www.blackboard.com/outage-updates" target="_blank" rel="noopener">Blackboard 官方停机更新</a><span class="role">官方</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

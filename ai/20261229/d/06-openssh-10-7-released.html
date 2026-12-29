@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenSSH 10.7 发布：默认生成的密钥类型改为 ECDSA P-384，新增混合后量子签名支持，并因 AI 辅助发现的漏洞增多而计划提高发版频率 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">开发者工具（IDE、CI、包管理，Cursor 以外）</div>
+    <h1>OpenSSH 10.7 发布：默认生成的密钥类型改为 ECDSA P-384，新增混合后量子签名支持，并因 AI 辅助发现的漏洞增多而计划提高发版频率</h1>
+    <p class="lede">OpenSSH 10.7 于 12 月 28 日发布。项目组表示，AI 辅助的安全报告明显增多，因此暂时改为更频繁地发布修复。</p>
+    <div class="meta">
+      <span>2026-12-29</span>
+      <span class="dot"></span>
+      <span>开发者工具（IDE、CI、包管理，Cursor 以外）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>OpenSSH 项目 12 月 28 日发布 10.7 版。官方发布说明写道，对应的可移植版本因为疏忽，把自己标识为“10.7p2”，而不是通常的“10.7p1”。项目组表示，两个名字下发布的是相同的压缩包，git 标签 V_10_7_P1 和 V_10_7_P2 指向同一提交。</p>
+<p>这次发布最受关注的背景，是安全报告数量上升。官方说明称，OpenSSH 团队近期收到大量安全漏洞报告，其中许多是 AI 模型发现的，或借助 AI 完成的。许多 AI 报告放到现实威胁模型中看，并没有安全影响，但项目组欢迎这类报告，尤其是同时附有人工分诊、分析、测试用例和修复建议的报告。</p>
+<p>项目组还观察到，一些由 AI 工具发现的安全漏洞，随后被另一位研究者独立发现。这说明不向开源项目报告漏洞的攻击者，也可能发现同样的问题。因此，OpenSSH 团队表示，至少在现阶段会更频繁地发布版本，让修复更快到达用户，而不是等到下一个计划中的版本再集中发布。Phoronix 当天对此作了报道。</p>
+<p>密码学默认设置也有变化。Linuxiac 报道，ssh-keygen 在不指定密钥类型时，默认生成的密钥从 Ed25519 改为使用 NIST P-384 曲线的 ECDSA。已有的 Ed25519 密钥仍然可用，需要的用户仍可用 ssh-keygen -t ed25519 生成。10.7 还新增对混合 ML-DSA-87 与 ECDSA P-384 签名和证书的支持，混合后量子算法在默认公钥签名偏好顺序中优先。</p>
+<p>面向硬件安全密钥的用户，新版本支持 ES384 FIDO/U2F 密钥和证书，以及 WebAuthn 签名验证。开发者把这看作过渡方案，等待支持后量子算法的硬件令牌和相关库出现。</p>
+<p>安全修复方面，Linuxiac 称 10.7 修复了 SSH 客户端中一个可远程利用的释放后重用漏洞，影响一种非默认的会话复用模式；还修复了 Kerberos 票据替换问题，并把可选的 LDNS 集成降为实验状态，因为存在主机冒充风险。Linux 用户还需要注意，SFTP 服务器现在默认禁止访问 procfs 上的文件和目录，确有需要的管理员可以用新选项 -O allow-procfs 恢复。</p>
+<p>Linuxiac 还提到，从 OpenSSH 10.6 发布后的两个半月里，项目的代码改动比 2025 年全年还多，其中不少来自社区成员和 Anthropic 开源软件扫描工具提交的报告。开发者称这一版包含数量空前的错误修复，其中一些涉及安全。</p>
+<p>官方还预告了后续变化。未来版本将开始移除压缩支持，第一步是在服务器端默认关闭压缩，原因是压缩与 SSH 协议结合的方式带来一些难以可靠修复的密码学问题。下一个版本还将在客户端默认禁用有限域 Diffie-Hellman 密钥交换。管理员升级前，宜核对自己的客户端、密钥类型和自动化脚本是否依赖这些默认行为。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>一致：OpenSSH 官方说明、Phoronix、Linuxiac 均确认 10.7 于 2026 年 12 月 28 日发布，并将因 AI 相关安全报告增多而提高发版频率。</li><li>细节：Linuxiac 称默认密钥类型改为 ECDSA P-384，并新增混合后量子签名；官方说明提到可移植版本误标为 10.7p2。</li><li>待确认：各 Linux 发行版何时打包 10.7，以及默认密钥变化对现有自动化流程的实际影响。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.openssh.org/releasenotes.html" target="_blank" rel="noopener">OpenSSH 官方发布说明</a><span class="role">官方</span></li>
+        <li><a href="https://www.phoronix.com/news/OpenSSH-10.7-Released" target="_blank" rel="noopener">Phoronix</a><span class="role">次要</span></li>
+        <li><a href="https://linuxiac.com/openssh-10-7-released-with-an-unprecedented-number-of-bug-fixes/" target="_blank" rel="noopener">Linuxiac</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

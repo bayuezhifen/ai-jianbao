@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI 为 Codex Cloud 新增 iPhone 和 iPad 应用实时预览，用户可在手机上用自然语言开发 iOS 应用并即时试用 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">OpenAI</div>
+    <h1>OpenAI 为 Codex Cloud 新增 iPhone 和 iPad 应用实时预览，用户可在手机上用自然语言开发 iOS 应用并即时试用</h1>
+    <p class="lede">Codex Cloud 现在能在聊天旁边显示可操作的 iPhone、iPad 应用预览。预览不等于安装，正式构建和签名仍需要 Mac。</p>
+    <div class="meta">
+      <span>2026-12-29</span>
+      <span class="dot"></span>
+      <span>OpenAI</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>OpenAI 开发者团队 12 月 28 日在 X 上宣布，AI 编程工具 Codex Cloud 新增 iPhone 和 iPad 应用的实时预览。用户可以描述想做的 iOS 应用，在聊天旁边直接试用，再继续提出修改。9to5Mac 在美西时间 12 月 28 日上午报道了这一功能，IT之家北京时间 12 月 29 日清晨作了转述。</p>
+<p>OpenAI 开发者团队的原话是：“You can now build and preview iPhone apps from your iPhone”。帖子说明，在桌面或手机上，用户都可以在 Codex Cloud 里描述想做的 iOS 应用，在聊天旁边操作实时预览，并边做边改，不需要配置 Xcode。</p>
+<p>官方演示里，用户输入“为我的 iOS 游戏添加后空翻动作”。Codex 修改 Tricks.swift，给一款名为 Powderline 的单板滑雪游戏加上“Flip”按钮。用户接手试玩，让角色冲上跳台，在空中点下按钮完成后空翻。如果按钮位置不顺手，还可以让 Codex 挪动位置后再试一次。</p>
+<p>今年 5 月，OpenAI 把 Codex 带到 iPhone 版 ChatGPT。当时用户可以用手机启动并查看 Mac 上的 Codex 任务。Codex Cloud 的不同之处在于，运行任务的环境由 OpenAI 提供，因此这次预览不必依赖用户自己的电脑。</p>
+<p>限制也很明确。9to5Mac 援引 OpenAI 支持文档称，预览在浏览器中运行，只支持苹果 SwiftUI 框架的一部分功能。打开聊天里的私密链接，并不会把应用安装到 iPhone 上。要完成原生应用的构建、签名和安装，用户仍然需要一台运行 Xcode 的 Mac。</p>
+<p>功能面向拥有 Codex Cloud 访问权限的 ChatGPT Plus、Pro 和 Business 订阅用户。使用方法是在 iPhone 版 ChatGPT 中打开 Codex，选择云端环境，描述想做的应用，并要求 Codex 显示预览。</p>
+<p>9to5Mac 还回顾了相关背景：The Information 今年早些时候报道，苹果曾对 Replit 等编程应用在 iPhone 上的预览方式提出异议，对至少一名开发者来说，在浏览器中打开预览是一种可能的解决办法。Replit 在间隔四个月后于 5 月恢复发布 iPhone 更新，但没有说明如何与苹果解决这一问题。OpenAI 这次把预览放在浏览器里，是否与这类审核要求有关，报道没有给出结论。</p>
+<p>这项更新降低了在手机上试做 iOS 应用原型的门槛，但没有改变苹果应用分发仍依赖 Mac 和 Xcode 签名的现状。预览支持哪些 SwiftUI 能力、复杂项目能否稳定运行，还要看实际使用。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>一致：9to5Mac 与 IT之家均称 Codex Cloud 新增 iPhone、iPad 应用实时预览，面向 ChatGPT Plus、Pro 和 Business。</li><li>一致：预览在浏览器运行，支持部分 SwiftUI；构建、签名和安装原生应用仍需运行 Xcode 的 Mac。</li><li>待确认：预览具体支持的 SwiftUI 范围，以及免费用户是否可用。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/" target="_blank" rel="noopener">9to5Mac</a><span class="role">主来源</span></li>
+        <li><a href="https://www.ithome.com/1/048/818.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://www.iclarified.com/104781/openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud-video" target="_blank" rel="noopener">iClarified</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

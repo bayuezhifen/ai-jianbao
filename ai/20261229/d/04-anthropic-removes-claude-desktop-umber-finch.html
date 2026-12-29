@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic 从 Claude Desktop 中移除被指“间谍软件”的隐藏设备检测模块 Umber Finch，工程师称这是针对部分账号的反滥用测试，现已关闭 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">Claude / Anthropic</div>
+    <h1>Anthropic 从 Claude Desktop 中移除被指“间谍软件”的隐藏设备检测模块 Umber Finch，工程师称这是针对部分账号的反滥用测试，现已关闭</h1>
+    <p class="lede">研究人员逆向 Claude Desktop 后发现一个加密的设备检测模块。Anthropic 工程师承认模块存在，随后新版本客户端已将其移除。</p>
+    <div class="meta">
+      <span>2026-12-29</span>
+      <span class="dot"></span>
+      <span>Claude / Anthropic</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>Anthropic 已从 Windows 和 macOS 版 Claude Desktop 中移除一个设备检测模块。BleepingComputer 12 月 28 日报道，这一模块在研究人员发现名为 Umber Finch 的数据收集组件后，因隐私争议被停用。SiliconANGLE 和 The Register 也报道了此事，IT之家北京时间 12 月 28 日 14:39 作了转述。</p>
+<p>发现来自中文开发者 Wild Variable 对 Claude Desktop 的逆向分析，以及开源项目 LiteLoaderCC 在 GitHub 发布的技术报告。研究人员在 Windows 客户端中发现加密文件 resources/umber-finch.bin。IT之家称，该文件从较早版本的约 19 万字节增加到 20.3155.1 版的 255,597 字节。</p>
+<p>技术报告描述的流程是：用户登录后，客户端向 device_check_token 接口请求授权，服务端返回的数据中包含解锁本地检测程序的密钥。程序收集系统信息后，以加密形式发回 Anthropic。研究人员在 12 月 25 日记录到一次真实交互，客户端提交了一份 8,291 字节的加密报告。</p>
+<p>在离线测试环境中，Windows 20.3155.1 版执行了 153 次本地系统查询，生成包含 136 个字段的报告。内容包括设备唯一标识、TPM 公钥、安全启动状态、代理和 hosts 文件、监听端口、登录会话，以及调试和虚拟化工具的迹象。模块还会统计按键和鼠标事件次数，但研究人员没有发现它记录具体按键内容或鼠标坐标，也没有发现它读取聊天记录或本地文件。</p>
+<p>报告作者强调，153 次查询和 136 个字段来自离线测试，不等于实际发给服务器的项目数量。他们记录的真实交互中，服务端只请求了 26 项检查。研究人员还指出，在第三方部署模式，或数据保留、合规策略不允许此类收集时，扫描模块可能不会启动。</p>
+<p>Anthropic 旗下 Claude Code 团队工程师 Addy Osmani 在 X 上确认，该模块存在于部分 Claude Desktop 账号，是一项用于识别账号农场和违规转售 Claude 访问权限的测试。他写道：“This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy”。他还说，模块没有读取用户聊天内容，这项测试已经终止。如果公司以后决定把它纳入更大范围的滥用防范措施，会进一步说明其工作原理。</p>
+<p>LiteLoaderCC 项目随后确认，官方 Claude Desktop 20.3155.2 版已不再包含 Umber Finch，Windows 和 macOS 版本均已移除，Linux 版本中没有发现该模块。BleepingComputer 曾联系 Anthropic，询问模块的部署范围和被启用的账号数量，发稿时没有收到回复。</p>
+<p>争议的核心不只是收集了哪些字段，还包括用户事先并不知道这一模块的存在，而且它以加密文件形式打包，普通用户无法直接查看代码。Anthropic 方面目前的公开说明来自工程师个人回应，公司尚未发布正式公告说明测试覆盖了多少账号、收集到的数据保存多久。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>一致：BleepingComputer、SiliconANGLE、IT之家均称 Anthropic 已移除 Claude Desktop 中的隐藏设备检测模块，工程师称其为反滥用测试且已关闭。</li><li>细节：离线测试显示 153 次系统查询、136 个字段；真实交互中服务端请求 26 项。模块统计键鼠活动次数，但未见记录具体输入。</li><li>待确认：测试覆盖的账号数量、数据保存期限，以及 Anthropic 是否发布正式说明。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/" target="_blank" rel="noopener">BleepingComputer</a><span class="role">主来源</span></li>
+        <li><a href="https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/" target="_blank" rel="noopener">SiliconANGLE</a><span class="role">次要</span></li>
+        <li><a href="https://www.ithome.com/1/048/431.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502" target="_blank" rel="noopener">The Register</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
