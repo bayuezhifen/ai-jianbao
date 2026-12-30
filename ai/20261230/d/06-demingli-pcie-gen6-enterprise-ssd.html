@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>德明利推出两款 PCIe Gen6 企业级 SSD，读取速度最高 28GB/s · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">存储与网络硬件（DRAM、SSD、交换机）</div>
+    <h1>德明利推出两款 PCIe Gen6 企业级 SSD，读取速度最高 28GB/s</h1>
+    <p class="lede">德明利正式发布新一代 PCIe Gen6 企业级固态硬盘，面向 AI 训练、推理和分布式存储等以读取为主的场景。</p>
+    <div class="meta">
+      <span>2026-12-30</span>
+      <span class="dot"></span>
+      <span>存储与网络硬件（DRAM、SSD、交换机）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>德明利 12 月 30 日正式推出 TE619A 和 TE61AA 两款企业级固态硬盘，均采用 PCIe Gen6 接口。证券时报援引人民财讯的消息称，公司发布这两款产品，是为了满足新一代 AI 数据中心对不同层级存储的需求。IT之家随后公布了更详细的规格。</p>
+<p>两款产品针对不同的服务器空间设计。TE619A 采用 EDSFF E3.S 7.5 毫米规格，主要面向 2U 等主流服务器平台，兼顾性能和散热；TE61AA 采用更紧凑的 EDSFF E1.S 规格，适合 1U 高密度服务器。</p>
+<p>该系列每天可全盘写入一次，即耐久度为 1DWPD，属于偏重读取的配置，容量有 3.84TB 和 7.68TB 两种。厂商列出的应用包括 AI 训练与推理、云计算和分布式存储。这类任务通常需要反复读取大量训练数据或模型文件，因此顺序读取带宽和随机读取能力比较关键。</p>
+<p>根据 IT之家披露的数据，TE619A 最高顺序读取速度为 28GB/s，最高顺序写入速度为 12.5GB/s，顺序读取速度比德明利上一代 PCIe Gen5 产品提升 100%。其随机读取最高可达 600 万 IOPS，接近 PCIe Gen5 产品的两倍。</p>
+<p>延迟和功耗方面，IT之家称 TE619A 的 4K 随机读取延迟低至 47 微秒，4K 随机写入延迟从上一代的 7 微秒降至 4 微秒。单盘工作时平均功耗为 25W，空闲时平均功耗为 8W。以上均为厂商提供的指标，目前没有第三方测试数据。</p>
+<p>对于准备升级数据中心的用户，新接口能否发挥全部性能，还取决于服务器主板和处理器是否支持相应的 PCIe 规格。德明利此次没有在上述报道中披露售价、量产交付时间或首批客户，因此这些产品何时能大规模部署到实际机房，还需要等待后续消息。</p>
+<p>IT之家的报道还显示，两款产品都定位于读取密集型应用。1DWPD 意味着，在厂商标定的保修期限内，用户平均每天可以把整块硬盘的全部容量写入一遍。对于频繁写入日志或缓存的数据库业务，采购方通常还需要比较其他耐久度更高的产品，而不能只看最高读取速度。</p>
+<p>两款产品同时推出，也让服务器厂商可以在不同尺寸的机型中选用同一代存储设备。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>一致：证券时报和 IT之家均报道，德明利于 12 月 30 日推出 PCIe Gen6 企业级 SSD TE619A 和 TE61AA，分别采用 E3.S 和 E1.S 形态。</li><li>信息补充：证券时报的快讯只介绍了产品定位，容量、性能和功耗数据来自 IT之家，两家媒体的信息都源自德明利。</li><li>待确认：价格、供货时间和独立性能测试尚未公布；IT之家没有单独列出 TE61AA 的性能指标。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/049/660.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://stcn.com/article/detail/4401431.html" target="_blank" rel="noopener">证券时报</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

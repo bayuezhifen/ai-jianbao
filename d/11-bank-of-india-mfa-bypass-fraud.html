@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>印度银行报案称攻击者绕过多因素认证，67 名客户资金被盗 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">身份与访问（SSO、零信任）</div>
+    <h1>印度银行报案称攻击者绕过多因素认证，67 名客户资金被盗</h1>
+    <p class="lede">印度银行向警方提交的报案材料显示，攻击者涉嫌篡改交易信息，使多因素认证未能阻止大额盗转。</p>
+    <div class="meta">
+      <span>2026-12-30</span>
+      <span class="dot"></span>
+      <span>身份与访问（SSO、零信任）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>India Today 12 月 30 日报道，印度银行（Bank of India）已向马哈拉施特拉邦网络警察报案，指控不明网络犯罪分子从其客户账户中盗走 5220 万印度卢比。银行称，攻击者涉嫌绕过了多因素认证系统。警方已经立案，目前尚不清楚攻击者身份。</p>
+<p>据《印度时报》报道，此次事件涉及 67 个客户账户。攻击者尝试了 223 笔交易，其中 175 笔成功。印度银行没有披露具体是哪些账户受到影响。</p>
+<p>报案材料显示，客户先是投诉账户出现不明交易，银行的欺诈风险管理团队随后发现异常。银行的技术调查认为，攻击者使用了两类手段：一是破坏多因素认证与具体交易之间的绑定关系，二是篡改收款人信息。认证系统记录的交易金额是 1 印度卢比，实际转出的金额却大得多，因此这些交易通过了银行的风险检查，没有触发额外验证。</p>
+<p>调查人员还发现，约两小时内有 29 次可疑尝试，分别来自 29 个不同的 IP 地址。被转走的资金集中流入三家银行的收款账户。银行将这次事件定位在其 Universal Application 的交易流程中，并承认部分客户的登录凭据可能已经泄露。</p>
+<p>这并不是该银行近期唯一一起安全事件。就在上周，印度银行因另一起疑似网络攻击，暂时停止了数字平台上的在线转账、添加收款人和二维码支付功能。此前，该银行还发现其肯尼亚和乌干达应用存在可疑活动，并暂停了乌干达分支机构的手机银行服务。</p>
+<p>这起事件反映出，多因素认证不仅要确认操作者身份，还需要确保用户确认的金额、收款人与银行最终执行的交易完全一致。从防护角度看，银行若能把验证码或确认信息与完整交易内容绑定，并在交易要素发生变化时要求重新验证，就可以减少此类风险。目前警方仍在调查，银行是否以及何时赔偿受影响客户，报道中没有说明。</p>
+<p>CNBC 同日的汇总报道也显示，印度多家银行今年都遭遇过资金盗转事件。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>一致：India Today 与其他印度媒体均报道，印度银行报案称 5220 万印度卢比被盗，并指攻击者绕过了多因素认证。</li><li>信息来源：交易笔数和受影响账户数由 India Today 转述《印度时报》的报道，主要依据是银行提交给警方的材料。</li><li>待确认：攻击者身份、客户凭据泄露的具体范围，以及银行的赔偿安排，均有待调查结果公布。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.indiatoday.in/technology/news/story/bank-of-india-reports-rs-522-crore-fraud-mfa-bypass-alleged-as-cyber-police-probe-3071362-2026-12-30" target="_blank" rel="noopener">India Today</a><span class="role">主来源</span></li>
+        <li><a href="https://www.indiatvnews.com/maharashtra/bank-of-india-hit-by-rs-5-22-crore-cyber-fraud-scamsters-bypass-multi-factor-authentication-to-empty-accounts-2026-12-30-1063178" target="_blank" rel="noopener">India TV News</a><span class="role">次要</span></li>
+        <li><a href="https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html" target="_blank" rel="noopener">CNBC</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

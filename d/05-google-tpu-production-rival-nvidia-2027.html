@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>报道称谷歌预计 2027 年 TPU 产量将与英伟达 AI 芯片相当 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">英伟达 / NVIDIA</div>
+    <h1>报道称谷歌预计 2027 年 TPU 产量将与英伟达 AI 芯片相当</h1>
+    <p class="lede">多家机构预测谷歌自研 TPU 明年将迅速扩大产量，英伟达在 AI 芯片领域面临更直接的竞争。</p>
+    <div class="meta">
+      <span>2026-12-30</span>
+      <span class="dot"></span>
+      <span>英伟达 / NVIDIA</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>市场研究机构集邦咨询 12 月 30 日报道，路透社援引多名业内人士消息称，随着美国加强对 AI 芯片的审查，以及大型云计算公司加快自研芯片，谷歌正在缩小与英伟达的差距。谷歌预计，2027 年其在台积电等代工厂生产的芯片数量，将大致与英伟达相当。</p>
+<p>不同机构对具体数量的估计并不相同。分析师郭明錤 11 月考虑到供应链限制后，预计谷歌 TPU 在 2027 年出货 800 万至 900 万颗，2028 年增至 1400 万至 1500 万颗。他认为，OpenAI 和 Anthropic 的新订单使 TPU 的订单能见度延伸到了 2029 年。</p>
+<p>瑞银把对英伟达 2027 年 AI GPU 产量的预测从 820 万颗上调至 880 万颗，原因是看好 Rubin 系列；同时预计谷歌同年 TPU 封装量达到 900 万颗。摩根大通则预计，英伟达 GPU 出货量将从 2026 年的 890 万颗增至 2027 年的 1030 万颗，谷歌 TPU 同期从 460 万颗增至 950 万颗。这些数字的统计口径各异，只能说明差距趋于缩小。</p>
+<p>除了硬件数量，英伟达的软件优势也受到挑战。路透社指出，客户可选择的 AMD 和谷歌产品越来越多，AI 辅助编程也让客户更容易摆脱只能配合英伟达硬件使用的 CUDA 平台。部分分销商近几个月还发现订单取消有所增加，背后涉及英伟达管理层动荡、美国议员对芯片流向中国的审查，以及融资环境收紧。</p>
+<p>短期内，英伟达的经营状况预计不会受到太大影响。由于市场需求依然超过供应，路透社称英伟达预计下一财年收入增长 75%，有可能超过 7000 亿美元。知情人士还表示，英伟达与 Coherent 的光学产品供应协议，以及与英特尔、Marvell 的合作，不太可能生变。</p>
+<p>需要注意的是，芯片数量并不等于算力或收入。谷歌 TPU 与英伟达 GPU 在单颗芯片性能、产品用途和销售方式上存在差异，英伟达的收入还受到网络设备、软件和服务等因素影响。因此，即使谷歌明年的芯片产量接近英伟达，也不能据此直接推断两家公司的市场份额会变得相同。后续可以关注两家公司公布的资本开支、代工订单，以及主要 AI 客户在不同芯片之间分配工作负载的情况。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>一致：路透社和集邦咨询都认为，谷歌等公司的自研芯片正在削弱英伟达的市场优势。</li><li>分歧：瑞银与摩根大通对 2027 年英伟达和谷歌芯片数量的预测不同，两家采用的产量、封装量和出货量口径也不完全一致。</li><li>待确认：上述数字均为预测或匿名消息，谷歌和英伟达未公布可直接对比的 2027 年官方产量。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/" target="_blank" rel="noopener">Reuters</a><span class="role">主来源</span></li>
+        <li><a href="https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/" target="_blank" rel="noopener">TrendForce 集邦咨询</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>澜起科技量产两款 PC 内存电源管理芯片，覆盖 LPCAMM2 与 DDR5 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">存储与网络硬件（DRAM、SSD、交换机）</div>
+    <h1>澜起科技量产两款 PC 内存电源管理芯片，覆盖 LPCAMM2 与 DDR5</h1>
+    <p class="lede">澜起科技将服务器内存配套的电源管理技术带到个人电脑内存上，两款新芯片已经进入量产阶段。</p>
+    <div class="meta">
+      <span>2026-12-30</span>
+      <span class="dot"></span>
+      <span>存储与网络硬件（DRAM、SSD、交换机）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>澜起科技 12 月 30 日宣布，两款面向客户端内存模组的电源管理芯片 M88P5200 和 M88P5120 已成功量产。电源管理芯片负责给内存模组上的 DRAM 颗粒及其他配套芯片供电。澜起此前的这类产品主要服务服务器内存，此次产品线延伸到了个人电脑等客户端平台。</p>
+<p>两款芯片对应两种内存形态。M88P5200 用于 LP5-CAMM2，也就是采用 LPDDR5 的 LPCAMM2 内存模组；M88P5120 用于传统 DDR5 模组，覆盖 UDIMM、SODIMM 以及带时钟驱动的 CUDIMM、CSODIMM。前者常见于对空间和功耗要求较高的新设备，后者则是台式机和笔记本电脑广泛使用的内存条规格。</p>
+<p>据公司介绍，两款芯片都在单颗芯片内集成了多路降压转换器和两路低压差线性稳压器。它们采用恒定导通时间控制，以便在内存负载突然变化时快速调整供电，同时支持灵活设置上电和断电顺序，并提供 I²C 与 I³C Basic 通信接口。</p>
+<p>安全监测方面，芯片可以实时上报电压、电流、功率和温度，并在过压、欠压、过流或过温时发出警报和启动保护。这些功能有助于系统及时发现内存供电异常，降低因供电不稳定导致死机或数据错误的风险。</p>
+<p>澜起科技总裁 Stephen Tai 表示，随着客户端内存性能不断提高、模组形态持续变化，电源管理芯片对内存稳定运行和供电效率的影响越来越大。公司希望借此把在服务器领域积累的技术用于更多场景。</p>
+<p>从本次发布的产品组合看，澜起同时覆盖了新型 LPCAMM2 和传统 DDR5，意味着内存模组厂商更换不同形态的产品时，仍可选用同一家供应商的电源管理芯片。不过，公司尚未公布两款芯片的出货规模、具体客户，以及与竞品相比的能效数据。</p>
+<p>内存电源管理芯片通常安装在内存模组上，直接决定内存颗粒能否获得稳定电压。随着 DDR5 等新一代内存的传输速率提高，客户端设备对供电效率和监测能力的要求也随之上升。如果这两款芯片被更多笔记本电脑采用，澜起在内存配套芯片市场的收入来源也会更加多元。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>一致：IT之家和快科技均报道澜起科技于 12 月 30 日宣布两款客户端内存 PMIC 量产，型号和适用的内存类型相同。</li><li>信息补充：IT之家还披露了通信接口、供电保护功能以及澜起科技总裁的表态。</li><li>待确认：两家媒体的信息均来自澜起科技，尚无独立测试；客户名单和出货量也未披露。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.ithome.com/1/049/652.htm" target="_blank" rel="noopener">IT之家</a><span class="role">主来源</span></li>
+        <li><a href="https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfwunk5208129.shtml" target="_blank" rel="noopener">快科技（新浪科技转载）</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>deepin 27 正式版发布，内置 AI 助手升级并可离线语音输入 · IT 行业简报</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f1ec;
+    --paper: #fffcf7;
+    --ink: #1a1916;
+    --muted: #6b6560;
+    --line: #ece7de;
+    --chip: #f4eee4;
+    --accent: #c2410c;
+    --ok: #3f6212;
+    --quiet: #78716c;
+    --link: #1d4ed8;
+    --shadow: 0 1px 2px rgba(28,25,23,.04), 0 8px 24px rgba(28,25,23,.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 400px at 50% -80px, #fde68a33, transparent),
+      var(--bg);
+    color: var(--ink);
+    font: 16px/1.7 "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Source Han Sans SC", ui-sans-serif, system-ui, sans-serif;
+  }
+  .wrap {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .back:hover { color: var(--accent); }
+  .sec-label {
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+    margin: 0 0 .55rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    margin: 0 0 .55rem;
+  }
+  .lede {
+    margin: 0 0 .85rem;
+    color: #3f3a36;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    font-weight: 450;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem .6rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: .86rem;
+    margin-bottom: 1.1rem;
+  }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: #d6d3d1; }
+  .badge-gap {
+    display: inline-flex;
+    align-items: center;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    background: #ffedd5;
+    color: var(--accent);
+  }
+  .paper {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.2rem 1.35rem;
+    box-shadow: var(--shadow);
+  }
+  .body {
+    color: #3f3a36;
+    font-size: 1.02rem;
+    line-height: 1.85;
+  }
+  .body p { margin: 0 0 1rem; }
+  .body p:last-child { margin-bottom: 0; }
+  .cross-check {
+    margin-top: 1.35rem;
+    padding: 1rem 1.05rem;
+    background: #faf7f2;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .cross-check h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .cross-check ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: #3f3a36;
+    font-size: .92rem;
+    line-height: 1.7;
+  }
+  .cross-check li { margin: 0 0 .35rem; }
+  .cross-check li:last-child { margin-bottom: 0; }
+  .sources {
+    margin-top: 1.35rem;
+  }
+  .sources h2 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    font-weight: 650;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+  .sources ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sources li {
+    margin: 0 0 .45rem;
+    font-size: .9rem;
+  }
+  .sources a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .sources a:hover { text-decoration: underline; }
+  .sources a::after { content: "↗"; font-size: .75em; opacity: .7; margin-left: .2rem; }
+  .sources .role {
+    margin-left: .4rem;
+    font-size: .72rem;
+    font-weight: 600;
+    padding: .1rem .4rem;
+    border-radius: 999px;
+    background: var(--chip);
+    color: var(--quiet);
+  }
+  .note {
+    margin-top: 1.5rem;
+    color: var(--quiet);
+    font-size: .78rem;
+    line-height: 1.55;
+  }
+  footer {
+    margin-top: 1.75rem;
+    color: var(--quiet);
+    font-size: .78rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← 返回本期简报</a>
+    <div class="sec-label">操作系统与桌面（Windows、macOS、Linux 发行）</div>
+    <h1>deepin 27 正式版发布，内置 AI 助手升级并可离线语音输入</h1>
+    <p class="lede">国产 Linux 发行版 deepin 发布 27 正式版，主要更新集中在桌面界面、内置人工智能助手和本地隐私相关功能。</p>
+    <div class="meta">
+      <span>2026-12-30</span>
+      <span class="dot"></span>
+      <span>操作系统与桌面（Windows、macOS、Linux 发行）</span>
+      
+    </div>
+    <div class="paper">
+      <div class="body"><p>deepin 12 月 30 日发布 deepin 27.0.0 正式版。此前社区用户呼声较高的“时尚模式”任务栏在这一版回归，采用三段式悬浮布局，将功能卡片、应用图标和系统托盘分开显示，并支持把应用和文件分组收纳，或将启动器中的应用组固定到任务栏。</p>
+<p>内置 AI 助手“小 U 同学”升级为可以在桌面上执行操作的智能体。新版本加入了内置浏览器，用户可以在对话侧栏中查阅和操作网页，也可以通过插件连接 Chrome 等浏览器。助手还增加了全局记忆、技能复用、推理程度调节和联网回答的引用来源标注。</p>
+<p>部分常用功能改为在本地完成。新的语音输入可使用本地模型离线运行，官方称音频和文字不会离开设备，支持中英文实时转写、断句润色和降噪。截图工具也新增离线文字和表格识别，提取出的表格会保留原有行列结构，可以直接粘贴到 Excel 或 WPS 中继续编辑。</p>
+<p>Treeland 桌面环境在本版正式可用，改进了多显示器显示和录屏的稳定性，并补齐了窗口切换、多任务视图、滚动截图等功能。系统底层同时更新到 6.6.166 和 6.18.70 两个内核，主要修复安全问题并提高稳定性，覆盖 x86_64、ARM64、Loong64 和 RISC-V 64 架构。x86_64、ARM64 和 Loong64 用户还可以试用 7.3.6 体验内核。</p>
+<p>硬件支持方面，英伟达显卡驱动更新至 615.71.09 系列，并清理了已停止维护的旧驱动。系统管理上，整机备份可以保存到用户主目录，新的备份镜像改用 SHA-256 校验；下载系统更新时，如果镜像文件缺失或大小不符，会自动切换到其他镜像或官方源。</p>
+<p>此外，日历加入了 2027 年中国节假日安排，多个内置应用增加了屏幕阅读提示。对依赖特定显卡驱动或外设的用户来说，升级前先做一次整机备份会更稳妥。</p>
+<p>这次更新也修复了一批日常使用中的问题，包括部分设备更新后无法自动重启、无线网络企业认证兼容性异常，以及合上笔记本电脑盖子后内置屏幕状态处理错误等。对于使用企业无线网络或需要依赖系统备份恢复设备的用户，这些修复与新增功能同样值得关注。</p></div>
+    </div>
+    <div class="cross-check">
+      <h2>交叉核对</h2>
+      <ul><li>一致：deepin 官方发布说明、IT之家和 DistroWatch 均确认 deepin 27.0.0 于 12 月 30 日发布。</li><li>信息补充：IT之家列出了更完整的内核版本和驱动更新内容，与官方概述中的任务栏、AI 助手、截图和语音功能相符。</li><li>待确认：语音输入等本地功能对硬件配置的具体要求，以及旧版本用户分批收到升级推送的时间安排。</li></ul>
+    </div>
+    <div class="sources">
+      <h2>参考来源</h2>
+      <ul>
+        <li><a href="https://www.deepin.org/en/deepin-27-0-0-release/" target="_blank" rel="noopener">deepin 官方发布说明</a><span class="role">官方</span></li>
+        <li><a href="https://www.ithome.com/1/049/594.htm" target="_blank" rel="noopener">IT之家</a><span class="role">次要</span></li>
+        <li><a href="https://distrowatch.com/deepin" target="_blank" rel="noopener">DistroWatch</a><span class="role">次要</span></li>
+      </ul>
+    </div>
+    <p class="note">本页为搜打撤原创整理报道，基于公开多方信息交叉核对；非原文转载。</p>
+    <footer>搜打撤 · IT 行业简报</footer>
+  </div>
+</body>
+</html>
